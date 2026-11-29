@@ -28,6 +28,7 @@
 #include "03_Files/Unite_01_Kosul_Yapilari/10_okunabilirlik_ve_kisa_devre.typ"
 #include "03_Files/Unite_01_Kosul_Yapilari/11_Uygulama_Sorulari.typ"
 #include "03_Files/Unite_01_Kosul_Yapilari/12_Uygulama_Sorulari_Cevaplari.typ"
+#include "03_Files/Unite_01_Kosul_Yapilari/13_infografik_kosul_yapilari.typ"
 #pagebreak()
 
 // Unite 02 Dongu Yapilari ve Liste Islemleri
