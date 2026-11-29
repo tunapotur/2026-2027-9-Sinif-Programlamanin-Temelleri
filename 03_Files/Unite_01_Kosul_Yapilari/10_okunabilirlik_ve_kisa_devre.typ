@@ -14,12 +14,13 @@ Python, `and` ve `or` operatörlerini içeren mantıksal ifadeleri soldan sağa 
 
 Kısa devre mantığı hem gereksiz işlemleri önleyerek performans sağlar hem de olası çalışma zamanı hatalarını (örneğin sıfıra bölme hatasını) engellemek için güvenlik kalkanı olarak kullanılır.
 
-#kod-cikti(baslik: "Sıfıra Bölme Hatasını Kısa Devre ile Önleme", columns: (31em, auto))[
+#kod-cikti(baslik: [Sıfıra Bölme Hatasını Kısa Devre ile \ Önleme], columns: (31em, auto),baslik-yeri: "sag")[
   ```python
   bolen = int(input("Bölen sayıyı giriniz: "))
   bolunen = 100
 
-  # bolen != 0 False ise sağdaki (bolunen / bolen) hiç çalışmaz!
+  # bolen != 0 False ise sağdaki 
+  # (bolunen / bolen) hiç çalışmaz!
   if bolen != 0 and bolunen / bolen > 10:
       print("Bölüm 10'dan büyüktür.")
   else:

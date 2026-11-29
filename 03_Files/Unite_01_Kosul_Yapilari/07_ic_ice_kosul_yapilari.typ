@@ -11,24 +11,26 @@ Yazılım dünyasında bazı problemlerde bir koşulun kontrol edilebilmesi, ken
 
 Günlük hayatta ehliyet alma süreci, bu mimariye verilebilecek somut örneklerden biridir. Bir adayın sürücü belgesi alabilmesi için öncelikle 18 yaşını doldurmuş olması şartı aranır. Bu ilk (dış) koşul sağlanmazsa diğer aşamalara geçilmesine izin verilmez ve süreç doğrudan sonlandırılır. Yaş şartı sağlandığında ise adayın karşısına yazılı sınavı geçme ve ardından direksiyon sınavında başarılı olma gibi iç koşullar çıkar.
 
-#kod-cikti(baslik: "Ehliyet Başvuru Kontrolü", columns: (31em, auto))[
+#kod-cikti(baslik: "Ehliyet Başvuru Kontrolü", columns: (34em, auto),baslik-yeri: "sag")[
   ```python
   yas = int(input("Yaşınız: "))
 
   if yas >= 18:
       yazili = input("Yazılı sınavı geçtiniz mi? (evet/hayır): ")
+
       if yazili.lower() == "evet":
           print("Tebrikler, direksiyon sınavına girebilirsiniz!")
       else:
           print("Önce yazılı sınavı geçmelisiniz.")
+          
   else:
       print("18 yaşından küçükler başvuru yapamaz.")
   ```
 ][
   ```text
   Yaşınız: 19
-  Yazılı sınavı geçtiniz mi? (evet/hayır): evet
-  Tebrikler, direksiyon sınavına girebilirsiniz!
+  Yazılı...? (evet/hayır): evet
+  Tebrikler, direksiyon sına...
   ```
 ]
 

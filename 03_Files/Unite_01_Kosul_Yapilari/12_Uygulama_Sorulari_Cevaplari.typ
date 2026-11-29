@@ -4,7 +4,7 @@
 #import "/lib/icerik-tablo.typ": *
 #import "/lib/yardimcilar.typ": *
 
-#pagebreak()
+// #pagebreak()
 === Uygulama Soruları Cevapları
 
 *Soru 1: Pozitif / Negatif Kontrolü*

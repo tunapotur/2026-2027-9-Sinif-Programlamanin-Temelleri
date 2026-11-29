@@ -15,13 +15,13 @@
   sutun_basliklari: ("Operatör", "Karar Koşulundaki Anlamı", "Örnek Koşul"),
   icerik_hizalama: (center + horizon, left + horizon, left + horizon),
   sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon),
-  dikey-bosluk: 6pt,
-  [`and`], [Her iki koşul da `True` ise blok çalışır (VE).], [`yas >= 18 and puan >= 70`],
-  [`or`], [Koşullardan en az biri `True` ise blok çalışır (VEYA).], [`gun == "Cumartesi" or gun == "Pazar"`],
-  [`not`], [Koşulun sonucunu tersine çevirir (DEĞİL).], [`not sistem_kilitli`],
+  dikey-bosluk: 9pt,
+  [*`and`*], [Her iki koşul da `True` ise blok çalışır (VE).], [`yas >= 18 and puan >= 70`],
+  [*`or`*], [Koşullardan en az biri `True` ise blok çalışır (VEYA).], [`gun == "Cumartesi" or gun == "Pazar"`],
+  [*`not`*], [Koşulun sonucunu tersine çevirir (DEĞİL).], [`not sistem_kilitli`],
 )
 
-#kod-cikti(baslik: "Giriş Doğrulama ve İndirim Kontrolü", columns: (31em, auto))[
+#kod-cikti(baslik: "Giriş Doğrulama ve İndirim Kontrolü", columns: (31em, auto), baslik-yeri: "sag")[
   ```python
   kullanici = input("Kullanıcı adı: ")
   sifre = input("Şifre: ")
@@ -41,7 +41,7 @@
 
 Aynı ifadede hem `and` hem de `or` kullanıldığında işlem önceliği sırası `not` > `and` > `or` şeklindedir. Karışıklığı önlemek ve niyeti açıkça göstermek için parantez `( )` kullanmak en iyi pratiktir:
 
-#kod-blok(width: 100%)[
+#kod-cikti(baslik: "İşlem Önceliği", columns: (31em, auto), baslik-yeri: "sag")[
   ```python
   yas = 68
   ogrenci = False
@@ -49,4 +49,9 @@ Aynı ifadede hem `and` hem de `or` kullanıldığında işlem önceliği sıras
   if yas < 18 or (yas >= 65 and not ogrenci):
       print("İndirimli bilet tanımlandı.")
   ```
+][
+  ```text
+  İndirimli bilet tanımlandı.
+  ```
 ]
+

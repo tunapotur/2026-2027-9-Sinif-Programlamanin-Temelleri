@@ -12,10 +12,11 @@ Birçok problem hem iç içe `if` yapılarıyla hem de `and` / `or` mantıksal o
 - *Mantıksal Operatörler (`and`, `or`) Tercih Edilir:* Tüm şartların aynı anda sağlanması veya sağlanmadığında tek bir ortak mesaj verilmesi yeterliyse, tek satırda `and`/`or` kullanmak kodu sadeleştirir ve gereksiz girinti derinliğini önler.
 - *İç İçe Koşul Tercih Edilir:* İlk koşulun sonucuna göre kullanıcıdan *yeni bir veri alınacaksa* veya her aşamanın başarısızlık nedeni kullanıcıya *ayrı ayrı bildirilecekse* iç içe yapı daha uygundur.
 
-#kod-cikti(baslik: "Yöntem A: İç İçe Koşul (Ayrı geri bildirim)", columns: (30em, auto))[
+#kod-cikti(baslik: "Yöntem A: İç İçe Koşul (Ayrı geri bildirim)", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   yas = 20
   bakiye = 50
+
   if yas >= 18:
       if bakiye >= 100:
           print("Sipariş onaylandı.")
@@ -30,10 +31,11 @@ Birçok problem hem iç içe `if` yapılarıyla hem de `and` / `or` mantıksal o
   ```
 ]
 
-#kod-cikti(baslik: "Yöntem B: Mantıksal Operatör (Ortak karar)", columns: (30em, auto))[
+#kod-cikti(baslik: "Yöntem B: Mantıksal Operatör (Ortak karar)", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   yas = 20
   bakiye = 50
+  
   if yas >= 18 and bakiye >= 100:
       print("Sipariş onaylandı.")
   else:

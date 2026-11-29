@@ -11,7 +11,7 @@
 
 Bir sayının başka bir sayıya tam bölünüp bölünmediğini anlamak için mod alma operatörü (`%`) kullanılır. İki sayının bölümünden kalan `0` ise sayı tam bölünüyor demektir. Özellikle bir sayının 2'ye bölümünden kalan `0` ise sayı *çift*, aksi halde *tektir*.
 
-#kod-cikti(baslik: "Tek / Çift Sayı Kontrolü", columns: (30em, auto))[
+#kod-cikti(baslik: "Tek / Çift Sayı Kontrolü", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   sayi = int(input("Bir tam sayı giriniz: "))
 
@@ -27,7 +27,7 @@ Bir sayının başka bir sayıya tam bölünüp bölünmediğini anlamak için m
   ```
 ]
 
-#kod-cikti(baslik: "5'e Tam Bölünebilme", columns: (30em, auto))[
+#kod-cikti(baslik: "5'e Tam Bölünebilme", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   sayi = int(input("Sayı giriniz: "))
 
@@ -46,18 +46,19 @@ Bir sayının başka bir sayıya tam bölünüp bölünmediğini anlamak için m
 
 ==== Büyük / Küçük Harf Duyarlılığı: `.lower()` ve `.upper()`
 
-Bilgisayarlar, kullanıcıların girdilerini işlerken karakterlerin biçimsel özelliklerine karşı son derece katıdır. Python programlama dili büyük/küçük harf duyarlılığına (case-sensitive) sahip bir mimariyle çalışır. Bu durum, bellek düzeyinde `"A"` karakteri ile `"a"` karakterinin tamamen farklı iki veri olarak kabul edilmesi anlamına gelir.
+Python programlama dili büyük/küçük harf duyarlılığına (case-sensitive) sahip bir mimariyle çalışır. Bu durum, bellek düzeyinde `"A"` karakteri ile `"a"` karakterinin tamamen farklı iki veri olarak kabul edilmesi anlamına gelir.
 
 Kullanıcılardan metinsel veri alırken harf duyarlılığından kaynaklanan mantıksal hataları engellemek ve programın kararlılığını korumak için string metotlarından yararlanılır. Kullanıcının klavyeden metni nasıl yazdığından (hepsi büyük, hepsi küçük veya karışık) bağımsız olarak veriyi standart bir forma dönüştürmek amacıyla en sık kullanılan iki metot şunlardır:
 
 - *`.lower()` Metodu:* Uygulandığı metinsel ifadedeki tüm büyük harfleri küçük harfe dönüştürür.
 - *`.upper()` Metodu:* Uygulandığı metinsel ifadedeki tüm küçük harfleri büyük harfe dönüştürür.
 
-#kod-cikti(baslik: "Harf Duyarlılığını Önleme", columns: (31em, auto))[
+#kod-cikti(baslik: "Harf Duyarlılığını Önleme", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
-  cevap = input("İşleme devam edilsin mi? (Evet/Hayır): ")
+  cevap = input("Devam edilsin mi? (Evet/Hayır): ")
 
-  # Kullanıcının girdiği metni küçük harfe çevirip karşılaştırıyoruz
+  # Kullanıcının girdiği metni
+  # küçük harfe çevirip karşılaştırıyoruz
   if cevap.lower() == "evet":
       print("İşlem başarıyla onaylandı.")
   else:
@@ -65,7 +66,7 @@ Kullanıcılardan metinsel veri alırken harf duyarlılığından kaynaklanan ma
   ```
 ][
   ```text
-  İşleme devam edilsin mi? (Evet/Hayır): EvEt
+  Devam edilsin mi? (Evet/Hayır): EvEt
   İşlem başarıyla onaylandı.
   ```
 ]
