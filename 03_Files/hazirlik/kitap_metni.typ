@@ -32,7 +32,7 @@
 
 == Koşul Yapıları
 
-Programlama dillerinde, belirlenen bir mantıksal koşulun sonucuna [Doğru (True) veya Yanlış (False)] göre program akışının farklı dallara ayrılmasını sağlayan kontrol mekanizmalarına karar yapıları denir. Python dilinde bu süreç `if`, `else` ve `elif` anahtar kelimeleri ile yönetilir.
+Programlama dillerinde, belirlenen bir mantıksal koşulun sonucuna [Doğru (True) veya Yanlış (False)] göre program akışının farklı dallara ayrılmasını sağlayan kontrol mekanizmalarına karar yapıları denir. Python dilinde bu süreç `if`, `elif` ve `else` anahtar kelimeleri ile yönetilir.
 
 === Programın Akışı: Sıralı Çalışma ve Karar Verme
 
