@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 168pt, 1fr, 1fr, 95pt, auto),
+  (auto, 165pt, 118pt, 132pt, 95pt, auto, 1fr),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
@@ -110,4 +110,24 @@
   ozet("Özet", [
     Koşul yapıları programın duruma göre karar vermesini sağlar: *tek şart* için #kod("if"), *iki seçenek* için #kod("if-else"), *çoklu durum* için #kod("if-elif-else") kullanılır; girinti, #kod("==") operatörü ve koşul sırası daima kontrol edilmelidir.
   ]),
+
+  // ---------- ÖRNEK KOD (if-else) ----------
+  bolum(none, [Örnek Uygulama: Tek / Çift Sayı Kontrolü], ipucu: [Mod operatörü (%) ve if-else ile karar verme], grid(
+    columns: (1.35fr, 1fr), column-gutter: 8pt, align: horizon,
+    kodblok(c: c_mavi, boy: 8pt,
+      "sayi = int(input(\"Bir tam sayı giriniz: \"))",
+      "if sayi % 2 == 0:",
+      "    print(f\"{sayi} bir ÇİFT sayıdır.\")",
+      "else:",
+      "    print(f\"{sayi} bir TEK sayıdır.\")",
+    ),
+    kart(c_yesil, [Çalışma Mantığı ve Örnek Çıktı], [
+      `sayi % 2 == 0` koşulu *Doğru* ise `if`, *Yanlış* ise `else` bloku çalışır.
+      #v(3pt)
+      #kodblok(c: c_yesil, boy: 7.8pt,
+        "Bir tam sayı giriniz: 17",
+        "17 bir TEK sayıdır.",
+      )
+    ]),
+  )),
 )
