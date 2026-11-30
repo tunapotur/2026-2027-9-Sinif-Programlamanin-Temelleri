@@ -46,6 +46,3 @@ Döngü her adımında (iterasyonunda) sıradaki elemanı `degisken` içine koya
   ```
 ]
 
-#not_block(title: "İpucu:")[
-  Döngü değişkeninin adını (`i`, `sayi`, `harf` vb.) yaptığınız işe uygun seçmek kodun anlaşılmasını kolaylaştırır. Sayaç değerini kod içinde hiç kullanmayacak, yalnızca bir işlemi `n` kez tekrar edeceksek değişken adı olarak alt çizgi (`_`) kullanmak yaygın bir Python alışkanlığıdır: `for _ in range(5):`.
-]

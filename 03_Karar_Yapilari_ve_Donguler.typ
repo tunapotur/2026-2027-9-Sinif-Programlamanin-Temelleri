@@ -34,6 +34,7 @@
 // Unite 02 Dongu Yapilari ve Liste Islemleri
 #include "03_Files/Unite_02_Dongu_Yapilari/01_donguye_neden_ihtiyac_duyariz.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/02_range_fonksiyonu.typ"
+#include "03_Files/Unite_02_Dongu_Yapilari/02_01_indekslerin_0_dan_baslamasi.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/03_for_dongusu.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/04_baslangic_bitis_adim.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/05_while_dongusu.typ"

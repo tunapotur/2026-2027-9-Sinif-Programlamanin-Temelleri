@@ -7,7 +7,7 @@
 
 == Döngü Yapıları ve Liste İşlemleri
 
-Bilgisayarları insanlardan ayıran en güçlü özelliklerden biri, aynı işlemi yorulmadan, sıkılmadan ve hatasız şekilde binlerce kez tekrarlayabilmeleridir. Programlamada belirli bir kod blokunun arka arkaya birden fazla kez çalıştırılmasını sağlayan kontrol yapılarına *döngü (loop)* adı verilir.
+Programlamada belirli bir kod blokunun arka arkaya birden fazla kez çalıştırılmasını sağlayan kontrol yapılarına *döngü (loop)* adı verilir.
 
 === Döngüye Neden İhtiyaç Duyarız?
 
@@ -44,11 +44,4 @@ Ekrana 5 kez `"Merhaba Dünya"` yazdırmak istediğimizde `print()` komutunu 5 k
   4. Öğrenci yoklaması alındı.
   5. Öğrenci yoklaması alındı.
   ```
-]
-
-#not_block(title: "Özet:")[
-  Döngüler sayesinde:
-  - Kod tekrarı ortadan kalkar, programlar kısalır ve okunabilirliği artar.
-  - Tekrar sayısı değiştiğinde (örneğin `6` yerine `100` yapıldığında) yalnızca tek bir sayıyı güncellemek yeterli olur.
-  - Kullanıcının girdiği verilere göre çalışma sayısı dinamik olarak belirlenebilir.
 ]
