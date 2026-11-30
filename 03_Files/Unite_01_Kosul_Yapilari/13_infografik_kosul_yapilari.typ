@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 165pt, 118pt, 132pt, 95pt, auto, 1fr),
+  (auto, 150pt, 1fr, 160pt, 95pt, 112pt, auto),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
@@ -50,7 +50,7 @@
   )),
 
   // ---------- 2. SÖZDİZİMİ, GİRİNTİ VE KISA DEVRE ----------
-  bolum(2, [Sözdizimi, Girinti Kuralı ve Değerlendirme Mantığı], ipucu: [Python blokları süslü parantez yerine girinti ile ayırır], grid(
+  bolum(2, [Sözdizimi, Girinti Kuralı ve Değerlendirme Mantığı], grid(
     columns: (1fr, 1fr), column-gutter: 6pt,
     kart(c_turuncu, [İki Nokta (`:`) ve 4 Boşluk Girinti], ikon_: ikon("!", c_turuncu.main), [
       - #kod("if", c: c_turuncu, boy: 8pt), #kod("elif", c: c_turuncu, boy: 8pt) ve #kod("else", c: c_turuncu, boy: 8pt) satırları mutlaka #kod(":", c: c_turuncu, boy: 8pt) ile biter.
@@ -66,14 +66,14 @@
 
   // ---------- 3. KARŞILAŞTIRMA, MANTIK VE İÇ İÇE YAPI ----------
   bolum(3, [Koşul Oluşturma: Operatörler ve İç İçe Yapılar], grid(
-    columns: (1.1fr, 1fr), column-gutter: 6pt,
+    columns: (0.9fr, 1fr), column-gutter: 6pt,
     kart(c_yesil, [Karşılaştırma ve Mantıksal Operatörler], [
       #rozet("==  !=  <  >  <=  >=", c_yesil, boy: 7.8pt)\
       #v(4pt)
       Sonucu daima #kod("True", c: c_yesil, boy: 7.8pt) veya #kod("False", c: c_yesil, boy: 7.8pt) olur.
       #v(4pt)
       #grid(
-        columns: (auto, 1fr), column-gutter: 6pt, row-gutter: 5pt, align: horizon,
+        columns: (auto, 1fr), column-gutter: 6pt, row-gutter: 9pt, align: horizon,
         rozet("and", c_turuncu, boy: 8pt), [Her iki koşul da #kod("True", c: c_turuncu, boy: 7.8pt) ise sonuç #kod("True", c: c_turuncu, boy: 7.8pt).],
         rozet("or", c_mavi, boy: 8pt), [En az bir koşul #kod("True", c: c_mavi, boy: 7.8pt) ise sonuç #kod("True", c: c_mavi, boy: 7.8pt).],
         rozet("not", c_mor, boy: 8pt), [Mantıksal sonucu tersine çevirir.],
@@ -106,13 +106,8 @@
     ]),
   )),
 
-  // ---------- ÖZET ----------
-  ozet("Özet", [
-    Koşul yapıları programın duruma göre karar vermesini sağlar: *tek şart* için #kod("if"), *iki seçenek* için #kod("if-else"), *çoklu durum* için #kod("if-elif-else") kullanılır; girinti, #kod("==") operatörü ve koşul sırası daima kontrol edilmelidir.
-  ]),
-
   // ---------- ÖRNEK KOD (if-else) ----------
-  bolum(none, [Örnek Uygulama: Tek / Çift Sayı Kontrolü], ipucu: [Mod operatörü (%) ve if-else ile karar verme], grid(
+  bolum(none, [Örnek Uygulama: Tek / Çift Sayı Kontrolü], grid(
     columns: (1.35fr, 1fr), column-gutter: 8pt, align: horizon,
     kodblok(c: c_mavi, boy: 8pt,
       "sayi = int(input(\"Bir tam sayı giriniz: \"))",
@@ -130,4 +125,9 @@
       )
     ]),
   )),
+
+  // ---------- ÖZET ----------
+  ozet("Özet", [
+    Koşul yapıları programın duruma göre karar vermesini sağlar: *tek şart* için #kod("if"), \ *iki seçenek* için #kod("if-else"), *çoklu durum* için #kod("if-elif-else") kullanılır.
+  ]),
 )
