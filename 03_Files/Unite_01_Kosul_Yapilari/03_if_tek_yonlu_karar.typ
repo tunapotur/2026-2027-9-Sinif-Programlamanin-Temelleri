@@ -50,7 +50,7 @@ En temel karar yapısı `if` (eğer) yapısıdır. Belirtilen koşulun mantıksa
   ```
 ]
 
-#kod-cikti(baslik: "Koşul Sağlanmadığında (False)", columns: (30em, auto))[
+#kod-cikti(baslik: "Koşul Sağlanmadığında (False)", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   sicaklik = 12
   if sicaklik < 0:
