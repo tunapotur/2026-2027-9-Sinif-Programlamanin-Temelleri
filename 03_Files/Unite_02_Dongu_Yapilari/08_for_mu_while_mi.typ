@@ -15,7 +15,7 @@ Python'da `for` ile yapılan pek çok işlem `while` ile de yazılabilir; ancak 
   sutun_basliklari: ("Kriter", "for Döngüsü", "while Döngüsü"),
   icerik_hizalama: (left + horizon, left + horizon, left + horizon),
   sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon),
-  dikey-bosluk: 6pt,
+  dikey-bosluk: 7pt,
   [*Tekrar Sayısı*], [Başlangıçta bellidir veya bir koleksiyonun boyutu kadardır.], [Başlangıçta belli değildir; çalışma anındaki koşula bağlıdır.],
   [*Kullanım Alanı*], [`range()`, liste, metin gibi sıralı veriler üzerinde gezinme.], [Kullanıcı çıkana kadar bekleme, şifre/girdi doğrulama, oyun döngüsü.],
   [*Sayaç Yönetimi*], [Sayaç veya eleman geçişi Python tarafından otomatik yönetilir.], [Sayaç veya koşul değişkeni yazılımcı tarafından güncellenir.],

@@ -12,7 +12,7 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
 - *`break` (döngüyü kır):* Döngü bloku içerisinde `break` ifadesiyle karşılaşıldığı an, döngü koşulunun ne olduğuna bakılmaksızın döngü tamamen sonlandırılır ve döngüden sonraki ilk satıra geçilir.
 - *`continue` (turu atla):* Döngü bloku içerisinde `continue` ifadesiyle karşılaşıldığı zaman o turun geri kalan kod satırları çalıştırılmaz; döngü doğrudan bir sonraki turun başına atlar.
 
-#kod-cikti(baslik: "break ve continue Mantığının Gösterimi", columns: (30em, auto))[
+#kod-cikti(baslik: "break ve continue Mantığının Gösterimi", columns: (31em, auto),baslik-yeri: "sag")[
   ```python
   for sayi in range(1, 10):
       if sayi == 3:
@@ -38,7 +38,7 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
 
 `break` yerine döngü koşulunu kontrol eden bir *bayrak (flag) değişkeni* (`devam = True`), `continue` yerine ise atlanacak durumun tersini kontrol eden bir *`if` koşulu* kullanmak daha temiz ve öngörülebilir kod üretir.
 
-#kod-cikti(baslik: "continue Yerine if Kullanımı", columns: (30em, auto))[
+#kod-cikti(baslik: "continue Yerine if Kullanımı", columns: (31em, auto))[
   ```python
   for sayi in range(1, 6):
       if sayi != 3:
@@ -53,7 +53,7 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
   ```
 ]
 
-#kod-cikti(baslik: "break Yerine Bayrak Değişkeni", columns: (30em, auto))[
+#kod-cikti(baslik: "break Yerine Bayrak Değişkeni", columns: (31em, auto), baslik-yeri: "sag")[
   ```python
   bulundu = False
   sayac = 1

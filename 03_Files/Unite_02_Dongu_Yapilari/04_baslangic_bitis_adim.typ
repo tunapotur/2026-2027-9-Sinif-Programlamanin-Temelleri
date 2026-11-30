@@ -21,6 +21,7 @@ Sayacın kaçar kaçar artacağını veya azalacağını belirleyen üçüncü b
 #kod-cikti(baslik: "İkişer İleri Sayma", columns: (30em, auto))[
   ```python
   # 2'den 9'a kadar (9 hariç) 2'şer artır
+  
   for sayi in range(2, 9, 2):
       print(sayi, end=" ")
   ```
@@ -33,12 +34,26 @@ Sayacın kaçar kaçar artacağını veya azalacağını belirleyen üçüncü b
 #kod-cikti(baslik: "Geriye Doğru Sayma", columns: (30em, auto))[
   ```python
   # 8'den 2'ye kadar (2 hariç) 2'şer azalt
+
   for sayi in range(8, 2, -2):
       print(sayi, end=" ")
   ```
 ][
   ```text
   8 6 4
+  ```
+]
+
+#kod-cikti(baslik: "Beşer Beşer İleri Sayma", columns: (30em, auto))[
+  ```python
+  # 0'dan 21'e kadar (21 hariç) 5'er artır
+
+  for sayi in range(0, 21, 5):
+      print(sayi, end=" ")
+  ```
+][
+  ```text
+  0 5 10 15 20
   ```
 ]
 

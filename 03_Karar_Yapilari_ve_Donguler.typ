@@ -43,8 +43,9 @@
 #include "03_Files/Unite_02_Dongu_Yapilari/08_for_mu_while_mi.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/09_dongu_kontrol_ifadeleri.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/10_ic_ice_donguler.typ"
-#include "03_Files/Unite_02_Dongu_Yapilari/11_Uygulama_Sorulari.typ"
-#include "03_Files/Unite_02_Dongu_Yapilari/12_Uygulama_Sorulari_Cevaplari.typ"
+#include "03_Files/Unite_02_Dongu_Yapilari/11_degiskenlerin_omru.typ"
+#include "03_Files/Unite_02_Dongu_Yapilari/12_Uygulama_Sorulari.typ"
+#include "03_Files/Unite_02_Dongu_Yapilari/13_Uygulama_Sorulari_Cevaplari.typ"
 #pagebreak()
 
 // Unite 03 Liste Islemleri

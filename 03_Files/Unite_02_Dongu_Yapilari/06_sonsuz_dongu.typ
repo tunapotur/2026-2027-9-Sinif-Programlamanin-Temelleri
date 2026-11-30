@@ -21,7 +21,8 @@
 #kod-cikti(baslik: "DOĞRU: sayac her adımda güncellenir", columns: (30em, auto))[
   ```python
   sayac = 1
-  while sayac <= 5:
+  
+  while sayac <= 7:
       print(sayac)
       sayac += 1
   ```
@@ -32,11 +33,13 @@
   3
   4
   5
+  6
+  7
   ```
 ]
 
 Bazen de sunucu dinleme, oyun döngüsü veya ana menü ekranları gibi durumlarda programın kullanıcı çıkmak isteyene kadar sürekli çalışması bilinçli olarak istenir. Bu tür senaryolarda `while True:` yapısı tercih edilebilir; ancak döngü içinde mutlaka bir çıkış koşulu (örneğin bir bayrak değişkeni veya `break`) bulunmalıdır.
 
 #not_block(title: "Dikkat:")[
-  Programınız yanlışlıkla sonsuz döngüye girdiğinde terminal veya editör donmuş gibi görünür ve sürekli çıktı üretir. Böyle bir durumda terminalde *`Ctrl + C`* tuş bileşimine basarak çalışan programı durdurabilirsiniz.
+  Programınız yanlışlıkla sonsuz döngüye girdiğinde terminal veya editör donmuş gibi görünür ve sürekli çıktı üretir. Böyle bir durumda terminalde *`Ctrl+C`* tuş bileşimine basarak çalışan programı durdurun.
 ]
