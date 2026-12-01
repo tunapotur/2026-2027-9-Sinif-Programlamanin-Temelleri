@@ -30,9 +30,7 @@ Bir döngü blokunun içine başka bir döngünün yerleştirilmesine *iç içe 
   ```
 ]
 
-==== Örnek: Çarpım Tablosu ve Yıldızlarla Desenler
-
-İç içe döngülerin en klasik iki uygulaması çarpım tablosu üretmek ve ekrana yıldız (`*`) karakterleriyle geometrik şekiller çizmektir. Yıldız desenlerinde dış döngü *satır sayısını*, iç döngü ise o satırdaki *sütun (yıldız) sayısını* belirler.
+==== İç İçe Döngü Örnekleri
 
 #kod-cikti(baslik: "1–3 Arası Çarpım Tablosu", columns: (30em, auto))[
   ```python
@@ -62,5 +60,21 @@ Bir döngü blokunun içine başka bir döngünün yerleştirilmesine *iç içe 
   * * 
   * * * 
   * * * * 
+  ```
+]
+
+#kod-cikti(baslik: "Yıldızlarla Ters Dik Üçgen Deseni", columns: (30em, auto))[
+  ```python
+  for satir in range(4, 0, -1):
+      for sutun in range(satir):
+          print("*", end=" ")
+      print()
+  ```
+][
+  ```text
+  * * * * 
+  * * * 
+  * * 
+  * 
   ```
 ]

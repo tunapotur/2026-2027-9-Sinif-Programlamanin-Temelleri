@@ -57,6 +57,7 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
   ```python
   bulundu = False
   sayac = 1
+  
   while sayac <= 10 and not bulundu:
       if sayac == 4:
           bulundu = True
