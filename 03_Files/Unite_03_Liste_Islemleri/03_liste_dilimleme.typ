@@ -11,7 +11,7 @@ Bir listenin tek bir elemanını değil, belirli bir aralıktaki *alt bölümün
 
 Tıpkı `range()` fonksiyonunda olduğu gibi `baslangic` indeksi dilime dâhil edilir, `bitis` indeksi ise *dâhil edilmez*. Dilimleme işlemi orijinal listeyi bozmaz; seçilen elemanlardan oluşan *yeni bir liste* döndürür.
 
-#kod-cikti(baslik: "Liste Dilimleme Örnekleri", columns: (31em, auto))[
+#kod-cikti(baslik: "Liste Dilimleme Örnekleri", columns: (30em, auto))[
   ```python
   sayilar = [10, 20, 30, 40, 50, 60]
 
@@ -32,5 +32,5 @@ Tıpkı `range()` fonksiyonunda olduğu gibi `baslangic` indeksi dilime dâhil e
 ]
 
 #not_block(title: "İpucu:")[
-  Dilimlemede başlangıç veya bitiş değeri boş bırakılırsa Python başlangıcı `0`, bitişi ise listenin sonu olarak kabul eder. `sayilar[::-1]` yazımı, listeyi değiştirmeden ters çevrilmiş yeni bir kopyasını elde etmenin en kısa yoludur.
+  Dilimlemede başlangıç veya bitiş değeri boş bırakılırsa Python başlangıcı `0`, bitişi ise listenin sonu olarak kabul eder. `sayilar[::-1]` yazımı, listeyi değiştirmeden ters çevirmenin en kısa yoludur.
 ]

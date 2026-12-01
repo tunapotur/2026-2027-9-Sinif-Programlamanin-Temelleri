@@ -19,7 +19,7 @@ Python'da indeksleme iki şekilde yapılabilir:
   sutun_basliklari: ("İndeks Türü", "Eleman 1", "Eleman 2", "Eleman 3", "Eleman 4"),
   icerik_hizalama: (left + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
   sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
-  dikey-bosluk: 5pt,
+  dikey-bosluk: 7pt,
   [*Pozitif İndis*], [`0`], [`1`], [`2`], [`3`],
   [*Değer*], [`"Elma"`], [`"Armut"`], [`"Muz"`], [`"Çilek"`],
   [*Negatif İndis*], [`-4`], [`-3`], [`-2`], [`-1`],
@@ -27,10 +27,11 @@ Python'da indeksleme iki şekilde yapılabilir:
 
 Listeler değiştirilebilir yapıda olduğu için belirli bir indisteki elemana atama operatörü (`=`) ile yeni bir değer yazılabilir.
 
-#kod-cikti(baslik: "Eleman Erişimi ve Güncelleme", columns: (30em, auto))[
+#kod-cikti(baslik: "Eleman Erişimi ve Güncelleme", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   meyveler = ["Elma", "Armut", "Muz", "Çilek"]
   print(meyveler[0])    # İlk eleman
+  print(meyveler[2])    # Üçüncü eleman
   print(meyveler[-1])   # Son eleman
 
   meyveler[1] = "Kiraz" # 1. indisteki eleman değiştirildi
@@ -40,6 +41,7 @@ Listeler değiştirilebilir yapıda olduğu için belirli bir indisteki elemana 
   ```text
   Elma
   Çilek
+  Muz
   ['Elma', 'Kiraz', 'Muz', 'Çilek']
   ```
 ]

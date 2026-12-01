@@ -59,6 +59,7 @@
 #include "03_Files/Unite_03_Liste_Islemleri/07_liste_metotlari.typ"
 #include "03_Files/Unite_03_Liste_Islemleri/08_Uygulama_Sorulari.typ"
 #include "03_Files/Unite_03_Liste_Islemleri/09_Uygulama_Sorulari_Cevaplari.typ"
+#include "03_Files/Unite_03_Liste_Islemleri/10_infografik_liste_islemleri.typ"
 #pagebreak()
 
 // Unite 04 Grafiksel Gorsellestirme

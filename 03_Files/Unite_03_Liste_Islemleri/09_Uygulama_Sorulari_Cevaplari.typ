@@ -4,7 +4,6 @@
 #import "/lib/icerik-tablo.typ": *
 #import "/lib/yardimcilar.typ": *
 
-#pagebreak()
 === Uygulama Soruları Cevapları
 
 *Soru 1: Liste Oluşturma ve İndis Güncelleme*

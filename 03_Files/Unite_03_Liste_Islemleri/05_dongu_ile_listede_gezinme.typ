@@ -26,7 +26,7 @@ Listelerin gerçek gücü, `for` döngüsüyle birleştirildiklerinde ortaya ç�
   ```
 ]
 
-#kod-cikti(baslik: "İndis ile Gezinme ve Güncelleme", columns: (30em, auto))[
+#kod-cikti(baslik: "İndis ile Gezinme ve Güncelleme", columns: (30em, auto),baslik-yeri: "sag")[
   ```python
   notlar = [60, 70, 80]
   for i in range(len(notlar)):

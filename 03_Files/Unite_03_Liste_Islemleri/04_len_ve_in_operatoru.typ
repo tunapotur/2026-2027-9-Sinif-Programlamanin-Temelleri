@@ -12,7 +12,7 @@ Bir veri kümesi üzerinde işlem yapmadan önce o kümenin içinde kaç eleman 
 - *`len(liste)` Fonksiyonu:* Listenin toplam eleman sayısını (`int`) döndürür. Boş bir liste için `0` değerini verir. Son elemanın pozitif indisi her zaman `len(liste) - 1`'dir.
 - *`in` ve `not in` Operatörleri:* Bir değerin listede bulunup bulunmadığını kontrol eder ve sonuç olarak `True` ya da `False` döndürür. Özellikle `if` karar yapılarıyla birlikte çok sık kullanılır.
 
-#kod-cikti(baslik: "len() ve in Kullanımı", columns: (31em, auto))[
+#kod-cikti(baslik: "len() ve in Kullanımı", columns: (30em, auto),baslik-yeri: "sag")[
   ```python
   moduller = ["Menü", "Hesaplama", "Raporlama"]
   print(f"Toplam modül sayısı: {len(moduller)}")
