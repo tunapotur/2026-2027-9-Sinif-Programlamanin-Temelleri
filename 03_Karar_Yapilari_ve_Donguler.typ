@@ -46,6 +46,7 @@
 #include "03_Files/Unite_02_Dongu_Yapilari/11_degiskenlerin_omru.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/12_Uygulama_Sorulari.typ"
 #include "03_Files/Unite_02_Dongu_Yapilari/13_Uygulama_Sorulari_Cevaplari.typ"
+#include "03_Files/Unite_02_Dongu_Yapilari/14_infografik_dongu_yapilari.typ"
 #pagebreak()
 
 // Unite 03 Liste Islemleri

@@ -5,7 +5,7 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-== Döngü Yapıları ve Liste İşlemleri
+== Döngü Yapıları
 
 Programlamada belirli bir kod blokunun arka arkaya birden fazla kez çalıştırılmasını sağlayan kontrol yapılarına *döngü (loop)* adı verilir.
 

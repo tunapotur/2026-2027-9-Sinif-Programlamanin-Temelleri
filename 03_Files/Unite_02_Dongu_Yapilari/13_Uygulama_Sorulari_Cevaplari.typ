@@ -4,7 +4,6 @@
 #import "/lib/icerik-tablo.typ": *
 #import "/lib/yardimcilar.typ": *
 
-#pagebreak()
 === Uygulama Soruları Cevapları
 
 *Soru 1: `for` Döngüsü ile Sayı Aralığı Yazdırma*
@@ -19,10 +18,10 @@
 #kod-blok(width: 100%)[
   ```python
   for i in range(0, 11, 2):
-      print(i, end=" ")
+    print(f"{i:>2}", end=" ")
   print()
   for i in range(10, 1, -2):
-      print(i, end=" ")
+    print(f"{i:>2}", end=" ")
   ```
 ]
 
@@ -50,6 +49,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 5: `while` ile Geri Sayım*
 #kod-blok(width: 100%)[
   ```python
