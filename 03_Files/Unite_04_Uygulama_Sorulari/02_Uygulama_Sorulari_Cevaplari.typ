@@ -90,6 +90,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 7: Alışveriş Sepeti Yönetimi*
 #kod-blok(width: 100%)[
   ```python
@@ -165,6 +166,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 12: Günlük Harcama Takibi ve Bütçe Uyarısı*
 #kod-blok(width: 100%)[
   ```python

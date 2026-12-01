@@ -8,79 +8,104 @@
 == Bölüm Kod Uygulamaları
 === Genel Uygulama Soruları (Ünite 1–3)
 
-#[
-*Soru 1: Elektrik Faturası Kademe Hesabı*\
+#grid(
+  columns: (auto, 16em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 1: Elektrik Faturası Kademe Hesabı*\
 #soru_bilgi[Ünite 1 (Koşul Yapıları) · Konu: `if-elif-else`, aralık kontrolü · Zorluk: Orta]
 
 Bir evde aylık tüketilen elektrik miktarına (kWh) göre birim fiyat şu şekildedir: `0–150` kWh arası `1.50 TL`, `151–300` kWh arası `2.20 TL`, `300` kWh üzeri `3.00 TL`. Kullanıcıdan tüketim miktarını alıp toplam fatura tutarını yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Aylık tüketim (kWh): 220
 Birim fiyat: 2.20 TL
 Fatura tutarı: 484.00 TL
 ```
 ]
-]
+)
 
-#[
-*Soru 2: İndirim Kuponu ve Üyelik Kontrolü*\
+#grid(
+  columns: (auto, 23em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 2: İndirim Kuponu ve Üyelik Kontrolü*\
 #soru_bilgi[Ünite 1 (Koşul Yapıları) · Konu: `.upper()`, iç içe `if` / `and` · Zorluk: Orta]
 
 Kullanıcıdan alışveriş tutarını ve kupon kodunu isteyin. Kupon kodu `"INDIRIM20"` (büyük/küçük harf duyarsız) ise ve alışveriş tutarı 250 TL veya üzerindeyse `%20` indirim uygulayın; aksi halde indirimsiz tutarı yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Alışveriş tutarı (TL): 400
 Kupon kodu: indirim20
 İndirim uygulandı! Ödenecek tutar: 320.00 TL
 ```
 ]
-]
+)
 
-#[
-*Soru 3: Artık Yıl (Leap Year) Kontrolü*\
+#grid(
+  columns: (auto, 16em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 3: Artık Yıl (Leap Year) Kontrolü*\
 #soru_bilgi[Ünite 1 (Koşul Yapıları) · Konu: `%`, `and`, `or` mantıksal operatörleri · Zorluk: Orta]
 
 Bir yılın artık yıl olması için `4`'e tam bölünüp `100`'e bölünmemesi veya doğrudan `400`'e tam bölünmesi gerekir. Kullanıcıdan alınan yılın artık yıl olup olmadığını yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Yıl giriniz: 2024
 2024 bir artık yıldır.
 ```
 ]
-]
+)
 
-#[
-*Soru 4: Faktöriyel Hesaplama*\
+#grid(
+  columns: (auto, 19em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 4: Faktöriyel Hesaplama*\
 #soru_bilgi[Ünite 2 (Döngü Yapıları) · Konu: `for`, `range()`, `*=` · Zorluk: Kolay]
 
 Kullanıcıdan alınan pozitif tam sayının faktöriyelini ($n! = 1 times 2 times dots times n$) `for` döngüsü kullanarak hesaplayıp yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Faktöriyeli hesaplanacak sayı: 5
 5! = 120
 ```
 ]
-]
+)
 
-#[
-*Soru 5: Sayı Tahmin Hakkı (3 Hak)*\
+#grid(
+  columns: (auto, 18em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 5: Sayı Tahmin Hakkı (3 Hak)*\
 #soru_bilgi[Ünite 2 (Döngü Yapıları) · Konu: `while`, sayaç ve bayrak değişkeni · Zorluk: Orta]
 
 Gizli sayıyı `42` olarak belirleyin. Kullanıcıya en fazla 3 tahmin hakkı tanıyın. Doğru bilirse `"Tebrikler, bildiniz!"` yazdırıp döngüyü sonlandırın; 3 hakta da bilemezse `"Hakkınız bitti, sayı 42 idi."` yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Tahmininiz (Kalan hak 3): 25
 Tahmininiz (Kalan hak 2): 42
 Tebrikler, bildiniz!
 ```
 ]
-]
+)
 
-#[
-*Soru 6: İç İçe Döngü ile Ters Yıldız Üçgeni*\
+ *Soru 6: İç İçe Döngü ile Ters Yıldız Üçgeni*\
 #soru_bilgi[Ünite 2 (Döngü Yapıları) · Konu: iç içe `for`, geriye `range()` · Zorluk: Orta]
 
 İç içe `for` döngüsü kullanarak ilk satırda 5 yıldız, son satırda 1 yıldız olacak şekilde ters dik üçgen çizin.
+
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 * * * * * 
@@ -90,45 +115,59 @@ Tebrikler, bildiniz!
 * 
 ```
 ]
-]
 
-#[
-*Soru 7: Alışveriş Sepeti Yönetimi*\
+#grid(
+  columns: (auto, 23em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 7: Alışveriş Sepeti Yönetimi*\
 #soru_bilgi[Ünite 3 (Liste İşlemleri) · Konu: `append()`, `remove()`, `len()` · Zorluk: Kolay]
 
 `sepet = ["Ekmek", "Süt", "Yumurta"]` listesine `"Peynir"` ekleyin, `"Süt"` ürününü listeden çıkarın ve sepetin son hâli ile ürün sayısını yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Güncel sepet: ['Ekmek', 'Yumurta', 'Peynir']
 Sepetteki ürün sayısı: 3
 ```
 ]
-]
+)
 
-#[
-*Soru 8: En Yüksek 3 Notu Bulma*\
+#grid(
+  columns: (auto, 16em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 8: En Yüksek 3 Notu Bulma*\
 #soru_bilgi[Ünite 3 (Liste İşlemleri) · Konu: `sort(reverse=True)`, liste dilimleme · Zorluk: Kolay]
 
 `notlar = [55, 92, 74, 88, 63, 98, 70]` listesini büyükten küçüğe sıralayın ve dilimleme kullanarak en yüksek 3 notu ekrana yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 En yüksek 3 not: [98, 92, 88]
 ```
 ]
-]
+)
 
-#[
-*Soru 9: Tekrar Eden Kelimeyi Sayma*\
+#grid(
+  columns: (auto, 18em),
+  gutter: 10pt,
+  align: top,
+  [
+    *Soru 9: Tekrar Eden Kelimeyi Sayma*\
 #soru_bilgi[Ünite 3 (Liste İşlemleri) · Konu: `count()`, `in`, `index()` · Zorluk: Orta]
 
 `kelimeler = ["python", "kod", "python", "veri", "python", "döngü"]` listesinde `"python"` kelimesinin kaç kez geçtiğini ve ilk hangi indiste yer aldığını yazdırın.
-#output-box(title: "Örnek Ekran Çıktısı")[
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 'python' kelimesi 3 kez geçiyor.
 İlk bulunduğu indis: 0
 ```
 ]
-]
+)
 
 === Karma Uygulamalar (Ünite 1, 2 ve 3 Birlikte)
 
