@@ -7,7 +7,7 @@
 
 === Hareket ve Yön Komutları
 
-Turtle imlecini hareket ettirmek için iki temel komut grubu kullanılır: *ileri/geri hareket komutları* ve *dönme (açı) komutları*.
+İmlecin hareketi için iki temel komut grubu kullanılır: *ileri/geri hareket komutları* ve *dönme (açı) komutları*.
 
 - `forward(px)` / `fd(px)`: İmleci baktığı yöne doğru `px` piksel ilerletir.
 - `backward(px)` / `bk(px)`: İmlecin yönünü değiştirmeden geriye doğru `px` piksel taşır.

@@ -62,21 +62,6 @@
 #include "03_Files/Unite_03_Liste_Islemleri/10_infografik_liste_islemleri.typ"
 #pagebreak()
 
-// Unite 04 Grafiksel Gorsellestirme
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/01_turtle_nedir.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/02_turtle_dahil_etme.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/03_cizim_ekrani_ve_koordinat_sistemi.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/04_hareket_ve_yon_komutlari.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/05_kalem_renk_ve_dolgu.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/06_dongulerle_duzgun_cokgen.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/07_ic_ice_dongulerle_desenler.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/08_sekli_dondurerek_tekrarlama.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/09_izgara_desenleri.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/10_kosul_ve_listelerle_renkli_desenler.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/11_Uygulama_Sorulari.typ"
-#include "03_Files/Unite_04_Grafiksel_Gorsellestirme/12_Uygulama_Sorulari_Cevaplari.typ"
-#pagebreak()
-
-// Unite 05 Bolum Kod Uygulamalari
-#include "03_Files/Unite_05_Uygulama_Sorulari/01_Uygulama_Sorulari.typ"
-#include "03_Files/Unite_05_Uygulama_Sorulari/02_Uygulama_Sorulari_Cevaplari.typ"
+// Unite 04 Bolum Kod Uygulamalari
+#include "03_Files/Unite_04_Uygulama_Sorulari/01_Uygulama_Sorulari.typ"
+#include "03_Files/Unite_04_Uygulama_Sorulari/02_Uygulama_Sorulari_Cevaplari.typ"

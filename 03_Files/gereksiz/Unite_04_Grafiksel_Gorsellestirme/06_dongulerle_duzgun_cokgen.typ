@@ -13,7 +13,11 @@ $ "Dönüş Açısı" = frac(360, "Kenar Sayısı") $
 
 formülüyle hesaplanır. Aynı `forward()` ve `right()` komutlarını `for` döngüsü içinde `kenar_sayisi` kez tekrarlayarak herhangi bir düzgün çokgeni yalnızca 3 satır kodla çizebiliriz.
 
-#kod-blok(width: 100%)[
+#grid(
+  columns: (auto, auto),
+  gutter: 10pt,
+  align: top,
+  kod-blok(width: 100%)[
   ```python
   import turtle
 
@@ -25,9 +29,8 @@ formülüyle hesaplanır. Aynı `forward()` ve `right()` komutlarını `for` dö
 
   turtle.done()
   ```
-]
-
-#kod-blok(width: 100%)[
+],
+kod-blok(width: 100%)[
   ```python
   import turtle
 
@@ -42,3 +45,6 @@ formülüyle hesaplanır. Aynı `forward()` ve `right()` komutlarını `for` dö
   turtle.done()
   ```
 ]
+)
+
+

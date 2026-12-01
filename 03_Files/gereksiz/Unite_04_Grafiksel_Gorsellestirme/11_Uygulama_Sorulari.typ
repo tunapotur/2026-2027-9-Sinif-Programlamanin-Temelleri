@@ -5,6 +5,7 @@
 #import "/lib/yardimcilar.typ": *
 #import "/lib/sorular.typ": soru_bilgi
 
+#pagebreak()
 === Uygulama Soruları
 
 #[
