@@ -7,15 +7,11 @@
 
 #show: conf
 
-// #set document(title: "2026-2027 9. Sınıf Programlamanın Temelleri")
-
-#icindekiler()
+/* #icindekiler()
 #pagebreak(to: "odd")
 #counter(page).update(1)
 
-#set page(numbering: "1")
-
-// #title()
+#set page(numbering: "1") */
 
 = Algoritmik Düşünme ve Tasarım
 

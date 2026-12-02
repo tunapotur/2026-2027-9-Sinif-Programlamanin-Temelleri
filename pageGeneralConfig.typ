@@ -45,6 +45,7 @@
 
 // 1. Seviye (Bölüm Başlığı): Ortalı, "Bölüm X: Başlık" biçiminde
 #show heading.where(level: 1): it => {
+  pagebreak(weak: true, to: "odd")
   set align(center)
   set text(size: 22pt, weight: "bold")
   block(above: 1.2em, below: 0.75em)[

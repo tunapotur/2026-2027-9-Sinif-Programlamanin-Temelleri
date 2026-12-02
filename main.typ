@@ -13,7 +13,6 @@
 // #title()
 
 #include "01_Algoritmik_Dusunme_ve_Tasarim.typ"
-#pagebreak() 
-#pagebreak() 
 #include "02_Temel_Programlama_Yapilari.typ"
+#include "03_Karar_Yapilari_ve_Donguler.typ"
 

@@ -67,11 +67,11 @@
       grid(
         columns: (1fr, 18pt, 1fr, 1fr), column-gutter: 8pt, row-gutter: 4pt, align: center + horizon,
         rozet("sonuc", c_gri, boy: 13pt),
-        text(font: mono, size: 13pt, weight: "bold", fill: navy)[=],
+        [],
         rozet("round", c_mor, boy: 13pt),
         rozet("( 3.14159, 2 )", c_mavi, boy: 13pt),
         belirt(c_gri, [Değişken], [sonuç burada saklanır]),
-        [],
+        align(center + top, move(dy: -0.65em, text(font: mono, size: 13pt, weight: "bold", fill: navy)[=])),
         belirt(c_mor, [Fonksiyon adı], [çağrılacak araç]),
         belirt(c_mavi, [Argümanlar], [girdi değerleri]),
       ),
