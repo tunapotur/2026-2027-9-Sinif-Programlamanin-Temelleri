@@ -1,0 +1,214 @@
+#import "/pageGeneralConfig.typ": *
+#import "../../lib/not-block.typ": *
+#import "../../lib/kod-bloklari.typ": *
+#import "../../lib/icerik-tablo.typ": *
+#import "../../lib/yardimcilar.typ": *
+
+#pagebreak()
+=== Genel Uygulama Soruları Cevapları
+
+*Soru 1: Güvenli Vücut Kitle İndeksi (VKİ) Hesaplayıcı*
+#kod-blok(width: 100%)[
+  ```python
+  def vki_hesapla(kilo, boy):
+      return kilo / (boy ** 2)
+
+  try:
+      kilo = float(input("Kilonuz (kg): "))
+      boy = float(input("Boyunuz (m): "))
+      vki = vki_hesapla(kilo, boy)
+  except ValueError:
+      print("Hata: Lütfen sayısal değer giriniz.")
+  except ZeroDivisionError:
+      print("Hata: Boy 0 olamaz.")
+  else:
+      if vki < 18.5:
+          durum = "Zayıf"
+      elif vki < 25:
+          durum = "Normal"
+      else:
+          durum = "Fazla Kilolu"
+      print(f"VKİ: {vki:.2f} - Durum: {durum}")
+  ```
+]
+
+*Soru 2: Güvenli Sayı Tahmin Oyunu*
+#kod-blok(width: 100%)[
+  ```python
+  import random
+
+  def oyun_baslat():
+      gizli = random.randint(1, 50)
+      hak = 5
+      deneme = 0
+      while hak > 0:
+          try:
+              tahmin = int(input("Tahmin (1-50): "))
+          except ValueError:
+              print("Hata: Geçerli bir tam sayı giriniz!")
+              continue
+          deneme += 1
+          hak -= 1
+          if tahmin == gizli:
+              print(f"Tebrikler! {deneme}. denemede bildiniz.")
+              break
+          elif tahmin < gizli:
+              print("Daha büyük bir sayı deneyin.")
+          else:
+              print("Daha küçük bir sayı deneyin.")
+      else:
+          print(f"Hakkınız bitti! Sayı: {gizli}")
+
+  oyun_baslat()
+  ```
+]
+
+*Soru 3: Öğrenci Not Listesi Analiz Fonksiyonu*
+#kod-blok(width: 100%)[
+  ```python
+  def not_ozeti(notlar):
+      if len(notlar) == 0:
+          raise ValueError("Not listesi boş olamaz!")
+      toplam = 0
+      en_yuksek = notlar[0]
+      en_dusuk = notlar[0]
+      for n in notlar:
+          toplam += n
+          if n > en_yuksek:
+              en_yuksek = n
+          if n < en_dusuk:
+              en_dusuk = n
+      ortalama = toplam / len(notlar)
+      print(f"Sınıf Ortalaması: {ortalama:.2f}")
+      print(f"En Yüksek Not: {en_yuksek}")
+      print(f"En Düşük Not: {en_dusuk}")
+
+  try:
+      not_ozeti([70, 95, 55, 85])
+  except ValueError as e:
+      print(f"Hata: {e}")
+  ```
+]
+
+*Soru 4: Alışveriş Sepeti ve İndirim Motoru*
+#kod-blok(width: 100%)[
+  ```python
+  def sepet_tutari(fiyatlar, indirim_orani=10):
+      toplam = sum(fiyatlar)
+      return toplam - (toplam * indirim_orani / 100)
+
+  sepet = []
+  while True:
+      try:
+          fiyat = float(input("Ürün fiyatı (Çıkış 0): "))
+      except ValueError:
+          print("Geçersiz fiyat! Sayı giriniz.")
+          continue
+      if fiyat == 0:
+          break
+      sepet.append(fiyat)
+
+  print(f"İndirimli Toplam: {sepet_tutari(sepet):.2f} TL")
+  ```
+]
+
+*Soru 5: Modüler ATM Simülasyonu*
+#kod-blok(width: 100%)[
+  ```python
+  def para_cek(mevcut_bakiye, miktar):
+      if miktar <= 0:
+          raise ValueError("Çekilecek tutar 0'dan büyük olmalıdır!")
+      if miktar > mevcut_bakiye:
+          raise ValueError("Yetersiz bakiye!")
+      return mevcut_bakiye - miktar
+
+  bakiye = 1000.0
+  while True:
+      secim = input("1-Bakiye  2-Para Çek  3-Çıkış: ")
+      if secim == "1":
+          print(f"Mevcut bakiye: {bakiye:.2f} TL")
+      elif secim == "2":
+          try:
+              tutar = float(input("Çekilecek tutar: "))
+              bakiye = para_cek(bakiye, tutar)
+              print(f"Yeni bakiye: {bakiye:.2f} TL")
+          except ValueError as hata:
+              print(f"İşlem Hatası: {hata}")
+      elif secim == "3":
+          print("İyi günler dileriz.")
+          break
+      else:
+          print("Geçersiz seçim!")
+  ```
+]
+
+*Soru 6: Güvenli Çarpım Tablosu Üretici*
+#kod-blok(width: 100%)[
+  ```python
+  def carpim_tablosu(n):
+      if n < 1 or n > 10:
+          raise ValueError("1-10 arası değer girin.")
+      for i in range(1, n + 1):
+          satir = ""
+          for j in range(1, n + 1):
+              satir += f"{i}x{j}={i * j}  "
+          print(satir)
+
+  try:
+      boyut = int(input("Tablo boyutu (1-10): "))
+      carpim_tablosu(boyut)
+  except ValueError as e:
+      print(f"Hata: {e}")
+  ```
+]
+
+*Soru 7: Şifre Gücü ve Rastgele Parola Önerici*
+#kod-blok(width: 100%)[
+  ```python
+  import random
+
+  def parola_uret(uzunluk=8):
+      karakterler = "abcdefghijkmnopqrstuvwxyz0123456789"
+      parola = ""
+      for _ in range(uzunluk):
+          parola += random.choice(karakterler)
+      return parola
+
+  try:
+      boy = int(input("Parola uzunluğu: "))
+      if boy <= 0:
+          raise ValueError("Uzunluk pozitif olmalıdır!")
+      print(f"Önerilen Parola: {parola_uret(boy)}")
+  except ValueError as e:
+      print(f"Hata: {e}")
+  ```
+]
+
+*Soru 8: Tek-Çift Ayırıcı ve Matematiksel Özet*
+#kod-blok(width: 100%)[
+  ```python
+  import math
+
+  def sayilari_ayir(liste):
+      ciftler = []
+      tekler = []
+      for s in liste:
+          if s % 2 == 0:
+              ciftler.append(s)
+          else:
+              tekler.append(s)
+      print(f"Çiftler: {ciftler}")
+      print(f"Tekler: {tekler}")
+      print(f"Çiftler toplamının karekökü: {math.sqrt(sum(ciftler)):.2f}")
+
+  sayilar = []
+  while len(sayilar) < 5:
+      try:
+          deger = int(input(f"{len(sayilar) + 1}. tam sayı: "))
+          sayilar.append(deger)
+      except ValueError:
+          print("Lütfen tam sayı giriniz!")
+
+  sayilari_ayir(sayilar)
+  ```
+]
