@@ -7,11 +7,11 @@
 
 #show: conf
 
-/* #icindekiler()
+#icindekiler()
 #pagebreak(to: "odd")
 #counter(page).update(1)
 
-#set page(numbering: "1") */
+#set page(numbering: "1")
 
 = Algoritmik Düşünme ve Tasarım
 
