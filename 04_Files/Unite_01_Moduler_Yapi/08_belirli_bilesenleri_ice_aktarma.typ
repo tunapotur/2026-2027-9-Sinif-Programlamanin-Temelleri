@@ -6,9 +6,9 @@
 
 === Belirli Bileşenleri İçe Aktarma (from ... import)
 
-Bir modülün içindeki tüm fonksiyonları değil de yalnızca ihtiyacımız olan bir veya birkaç fonksiyonun adını mevcut programa dâhil etmek için `from modul_adi import fonksiyon_adi` yapısı kullanılır. Birden fazla isim virgülle ayrılarak yazılabilir. Bu yöntemle içe aktarılan fonksiyonlar, başına modül adı ve nokta (`.`) yazılmadan doğrudan kendi adlarıyla çağrılabilir. Bu yazım, modül dosyasının yalnızca seçilen satırlarının yüklendiği anlamına gelmez; seçilen *isimlerin* mevcut programda kullanılabilir hâle gelmesini sağlar.
+Bir modülün içindeki tüm fonksiyonları değil de yalnızca ihtiyacımız kullanmak istiyorsanız `from modul_adi import fonksiyon_adi` yapısı kullanılır. Birden fazla isim virgülle ayrılarak yazılabilir. Bu yöntemle fonksiyonlar doğrudan kendi adlarıyla çağrılabilir.
 
-#kod-cikti(columns: (60%, 40%), baslik: "Seçici İçe Aktarma", baslik-yeri: "sag")[
+#kod-cikti(columns: (62%, 38%), baslik: "Seçici İçe Aktarma", baslik-yeri: "sag")[
   #kod-blok(width: 100%)[
   ```python
   # Gereken fonksiyon adlarını virgülle ayırarak içe aktarma

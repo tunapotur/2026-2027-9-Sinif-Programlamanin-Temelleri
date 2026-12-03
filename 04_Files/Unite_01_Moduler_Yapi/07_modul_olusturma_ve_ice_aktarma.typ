@@ -7,15 +7,14 @@
 === Kodun Fiziksel Parçalanması: Modül Oluşturma ve İçe Aktarma
 
 Büyüyen projelerde kod karmaşasını önlemek için ilişkili fonksiyonlar bağımsız `.py` dosyalarına bölünür; bu dosyalara *modül* denir. Başka bir dosyadaki modülü kullanmak için `import` komutu kullanılır:
-
 + Fonksiyonlar ayrı bir dosyaya (örneğin `hesaplama_motoru.py`) kaydedilir.
 + Aynı klasördeki ana dosyanın en üstüne `import hesaplama_motoru` yazılır.
 + Fonksiyon, modül adı ve nokta (`.`) operatörü ile çağrılır (`hesaplama_motoru.indirim_yap()`).
 
-Bu yapı, kodun farklı projelerde yeniden kullanılabilmesini (*reusability*) sağlar. Aşağıdaki örnekte `hesaplama_motoru.py` ve `main.py` aynı klasörde bulunur; programı başlatmak için çalıştırılan dosya `main.py` olur.
+Bu yapı, kodun farklı projelerde yeniden kullanılabilmesini (*reusability*) sağlar. Aşağıdaki örnekte `hesaplama_motoru.py` ve `main.py` aynı klasörde bulunur; programı başlatmak için `main.py` dosyası çalıştırılır.
 
 #grid(
-  columns: (1fr, 1fr),
+  columns: (1fr, 1.1fr),
   gutter: 10pt,
   kod-blok(width: 100%)[
   ```python
@@ -46,5 +45,5 @@ Bu yapı, kodun farklı projelerde yeniden kullanılabilmesini (*reusability*) s
 ]
 
 #not_block(title: "Dikkat:")[
-  Modül içe aktarılırken dosya adı `.py` uzantısı olmadan yazılır (`import hesaplama_motoru`). Modül ile onu kullanan ana program aynı klasörde değilse Python modülü bulamayabilir ve `ModuleNotFoundError` hatası oluşabilir. Modül ve fonksiyon adlarında Türkçe karakter, boşluk veya tire kullanılmamalıdır.
+Modül ile onu kullanan ana program aynı klasörde değilse Python, modülü bulamayabilir ve `ModuleNotFoundError` hatası oluşabilir.
 ]

@@ -55,5 +55,6 @@ Argümanlar parametre sırasına göre değil, parametre adıyla eşleştirilere
 ]
 
 #not_block(title: "Dikkat:")[
-  Varsayılan değeri olmayan her parametreye argüman verilmelidir; varsayılan değerli parametrelerde argüman vermek isteğe bağlıdır. Zorunlu bir argümanın eksik bırakılması veya parametre sayısından fazla argüman gönderilmesi `TypeError` hatasına yol açar. Konumsal ve isimli argümanlar birlikte kullanılacaksa konumsal argümanlar önce yazılmalıdır.
+  - Fonksiyon kaç parametre bekliyorsa çağrılırken de o sayıda argüman gönderilmelidir; eksik veya fazla argüman `TypeError` hatasına yol açar.
+  - Sıralı ve isimli argümanlar aynı çağrıda birlikte kullanılacaksa, sıralı argümanlar her zaman önce yazılmalıdır (örneğin `ogrenci_bilgi("Zeynep", puan=92, sinif="9-A")`).
 ]

@@ -6,7 +6,7 @@
 
 === Modüllere ve Fonksiyonlara Takma İsim Vermek
 
-Uzun modül veya fonksiyon adlarını kısaltmak ya da isim çakışmalarını önlemek için `as` anahtar kelimesiyle takma isim (*aliasing*) verilir: `import modul_adi as yeni_isim`. Bu durumda modüle yalnızca yeni takma isimle erişilir.
+Uzun modül veya fonksiyon adlarını kısaltmak ya da isim çakışmalarını önlemek için `as` anahtar kelimesiyle takma isim (*aliasing*) verilir: `import modul_adi as yeni_isim`.
 
 #kod-blok(width: 100%)[
 ```python

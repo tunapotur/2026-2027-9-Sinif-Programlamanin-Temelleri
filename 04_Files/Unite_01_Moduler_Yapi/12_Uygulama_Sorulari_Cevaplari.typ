@@ -4,7 +4,7 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-=== Uygulama Soruları Cevapları
+=== Modüler Yapı Ünitesi Uygulama Soruları Cevapları
 
 *Soru 1: Selamlama Fonksiyonu*
 #kod-blok(width: 100%)[

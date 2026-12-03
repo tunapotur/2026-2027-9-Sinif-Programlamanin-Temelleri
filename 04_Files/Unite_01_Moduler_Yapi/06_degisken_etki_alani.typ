@@ -8,8 +8,8 @@
 
 Program içinde tanımlanan bir değişkenin hangi satırlardan erişilebilir olduğunu belirleyen sınırlara *etki alanı (scope)* denir. Bu ünitede değişkenleri bulundukları yere göre *yerel* ve *küresel* olarak inceleyeceğiz:
 
-- *Küresel Değişkenler (Global Variables):* Fonksiyon dışında tanımlanır; aynı modüldeki fonksiyonlar tarafından okunabilir.
-- *Yerel Değişkenler (Local Variables):* Fonksiyon içinde (4 boşluk girintili alanda) tanımlanır. Yerel değişken adına yalnızca tanımlandığı fonksiyon içinden erişilebilir; fonksiyon dışında bu ad kullanılamaz. Fonksiyon dışından yerel değişkene erişmeye çalışmak `NameError` hatasına yol açar.
+- *Küresel Değişkenler (Global Variables):* Fonksiyon dışında tanımlanır; aynı modüldeki tüm fonksiyonlar tarafından kullanılabilir.
+- *Yerel Değişkenler (Local Variables):* Fonksiyon içinde tanımlanır; yalnızca tanımlandığı fonksiyon içinden erişilebilir. Fonksiyon dışından yerel değişkene erişmeye çalışmak `NameError` hatasına yol açar.
 
 #kod-cikti(columns: (60%, 40%), baslik: "Yerel ve Küresel Değişken", baslik-yeri: "sag")[
   #kod-blok(width: 100%)[
@@ -33,5 +33,5 @@ Program içinde tanımlanan bir değişkenin hangi satırlardan erişilebilir ol
 ]
 
 #not_block(title: "Not:")[
-  Bir fonksiyonun içinde, dışarıdaki küresel değişkenle *aynı isimde* yeni bir değişken tanımlanırsa Python fonksiyon içinde yerel olanı kullanır; dışarıdaki küresel değişkenin değeri değişmez (*gizleme / shadowing*). Küresel değişkeni fonksiyon içinden değiştirmek için `global degisken_adi` ifadesi gerekir, ancak temiz kod için değerleri `return` ile döndürmek tercih edilir.
+  Bir fonksiyonun içinde, dışarıdaki küresel değişkenle *aynı isimde* yeni bir değişken tanımlanırsa Python fonksiyon içinde yerel olanı kullanır.
 ]

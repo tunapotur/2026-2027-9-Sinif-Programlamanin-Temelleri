@@ -5,12 +5,17 @@
 #import "../../lib/yardimcilar.typ": *
 #import "../../lib/sorular.typ": soru_bilgi
 
-=== Uygulama Soruları
+#let soru-genislik = 1fr
+#let cikti-genislik = 18em
+#let ara-bosluk = 12pt
+#let hizalama = horizon
+
+=== Modüler Yapı Ünitesi Uygulama Soruları
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 1: Selamlama Fonksiyonu*\
 #soru_bilgi[Konu: `def`, parametresiz fonksiyon · Zorluk: Kolay]
@@ -30,9 +35,9 @@ Ders: Programlamanın Temelleri
 )
 
 #grid(
-  columns: (auto, 16em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 2: Dikdörtgen Alan Fonksiyonu*\
 #soru_bilgi[Konu: Parametreler, `return` · Zorluk: Kolay]
@@ -49,9 +54,9 @@ Dikdörtgenin alanı: 60
 )
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 3: Kargo Ücreti Hesaplama (Varsayılan Parametre)*\
 #soru_bilgi[Konu: Varsayılan değerli parametre, `return` · Zorluk: Orta]
@@ -69,9 +74,9 @@ Sınır (500 TL): 500.00 TL
 )
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 4: İki Sayıdan Büyüğünü Bulma*\
 #soru_bilgi[Konu: Parametreler, koşullu `return` · Zorluk: Kolay]
@@ -89,9 +94,9 @@ Eşitlik durumu (8, 8): 8
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 5: Yerel ve Küresel Değişken Takibi*\
 #soru_bilgi[Konu: Değişken etki alanı (scope) · Zorluk: Orta]
@@ -107,9 +112,9 @@ Fonksiyon dışı (küresel) puan: 100
 )
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 6: Kendi Matematik Modülünü Oluşturma*\
 #soru_bilgi[Konu: Modül oluşturma, `import`, `as` · Zorluk: Orta]
@@ -125,9 +130,9 @@ Fonksiyon dışı (küresel) puan: 100
 )
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 7: Hipotenüs Hesaplama (`math` Modülü)*\
 #soru_bilgi[Konu: `from math import sqrt`, üs alma · Zorluk: Orta]
@@ -144,9 +149,9 @@ Hipotenüs: 5.0
 )
 
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 8: Çekiliş Fonksiyonu (`random` Modülü)*\
 #soru_bilgi[Konu: `random.choice()`, liste parametresi · Zorluk: Orta]
@@ -160,10 +165,11 @@ Hipotenüs: 5.0
 ]
 )
 
+#pagebreak()
 #grid(
-  columns: (auto, 21em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 9: Ders Kaydı Kartı (İsimli Argümanlar)*\
 #soru_bilgi[Konu: İsimli argüman, `return` · Zorluk: Kolay]
@@ -178,9 +184,9 @@ Ad: Zeynep | Ders: Programlamanın Temelleri | Sınıf: 9-A
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (soru-genislik, cikti-genislik),
+  gutter: ara-bosluk,
+  align: hizalama,
   [
     *Soru 10: Modüler Not Değerlendirme Programı*\
 #soru_bilgi[Konu: Modül, seçici içe aktarma, takma isim, varsayılan parametre · Zorluk: Orta]
