@@ -6,10 +6,10 @@
 
 === Değişken Etki Alanı
 
-Program içinde tanımlanan bir değişkenin hangi satırlardan erişilebilir olduğunu belirleyen sınırlara *etki alanı (scope)* denir. Python'da değişkenler tanımlandıkları yere göre ikiye ayrılır:
+Program içinde tanımlanan bir değişkenin hangi satırlardan erişilebilir olduğunu belirleyen sınırlara *etki alanı (scope)* denir. Bu ünitede değişkenleri bulundukları yere göre *yerel* ve *küresel* olarak inceleyeceğiz:
 
-- *Küresel Değişkenler (Global Variables):* Fonksiyon dışında tanımlanır; aynı modüldeki tüm fonksiyonlar tarafından okunabilir.
-- *Yerel Değişkenler (Local Variables):* Fonksiyon içinde (4 boşluk girintili alanda) tanımlanır. Yalnızca fonksiyon çalıştığı sürece RAM'de tutulur; fonksiyon bittiğinde bellekten silinir. Fonksiyon dışından yerel değişkene erişmeye çalışmak `NameError` hatasına yol açar.
+- *Küresel Değişkenler (Global Variables):* Fonksiyon dışında tanımlanır; aynı modüldeki fonksiyonlar tarafından okunabilir.
+- *Yerel Değişkenler (Local Variables):* Fonksiyon içinde (4 boşluk girintili alanda) tanımlanır. Yerel değişken adına yalnızca tanımlandığı fonksiyon içinden erişilebilir; fonksiyon dışında bu ad kullanılamaz. Fonksiyon dışından yerel değişkene erişmeye çalışmak `NameError` hatasına yol açar.
 
 #kod-cikti(columns: (60%, 40%), baslik: "Yerel ve Küresel Değişken", baslik-yeri: "sag")[
   #kod-blok(width: 100%)[

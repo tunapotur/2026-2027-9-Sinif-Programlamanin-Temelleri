@@ -10,11 +10,11 @@ Uzun modül veya fonksiyon adlarını kısaltmak ya da isim çakışmalarını �
 
 #kod-blok(width: 100%)[
 ```python
-# Standart içe aktarma yerine takma isim (alias) kullanımı
-import asistan_finans as finans
+# Önceki örnekte oluşturulan hesaplama_motoru.py modülü
+import hesaplama_motoru as hm
 
-# Fonksiyon artık kısa ad alanı üzerinden çağrılır:
-finans.net_tutar_hesapla(1000, 10)
+son_fiyat = hm.indirim_yap(1000, 10)
+print(f"İndirimli Fiyat: {son_fiyat:.2f} TL")
 ```
 ]
 
@@ -22,9 +22,15 @@ Modülün tamamı yerine yalnızca tek bir fonksiyonu takma isimle almak için `
 
 #kod-blok(width: 100%)[
 ```python
-from asistan_finans import net_tutar_hesapla as net_hesap
+from hesaplama_motoru import indirim_yap as indirim
 
-odeme = net_hesap(1000, 10)
-print(f"Net Ödeme: {odeme:.2f} TL")
+son_fiyat = indirim(1000, 10)
+print(f"İndirimli Fiyat: {son_fiyat:.2f} TL")
+```
+]
+
+#output-box(title: "Terminal Çıktısı")[
+```text
+İndirimli Fiyat: 900.00 TL
 ```
 ]

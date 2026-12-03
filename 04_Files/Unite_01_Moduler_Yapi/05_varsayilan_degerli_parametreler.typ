@@ -8,7 +8,7 @@
 
 Fonksiyon tanımlanırken parametreye `=` ile başlangıç (varsayılan) değeri atanabilir. Bu sayede fonksiyon çağrılırken o parametre için argüman gönderilmezse Python otomatik olarak varsayılan değeri kullanır; yeni bir argüman gönderilirse varsayılan değerin yerine yeni değer geçer.
 
-Varsayılan değerli parametreler her zaman parantezin *en sağında* yer almalıdır; aksi hâlde Python `SyntaxError` hatası verir.
+Varsayılan değerli bir parametreden sonra varsayılan değeri olmayan bir parametre yazılamaz. Örneğin `def fatura_kes(tutar, indirim_orani=10)` tanımı geçerlidir; ancak `def fatura_kes(tutar=1000, indirim_orani)` tanımı `SyntaxError` hatasına yol açar.
 
 #ornek_baslik[Örnek 2: Varsayılan Parametreli Fatura Hesaplama]
 

@@ -33,7 +33,7 @@ Hata: Lütfen yalnızca tam sayı giriniz!
     *Soru 2: Güvenli Liste Elemanı Seçimi*\
 #soru_bilgi[Konu: `IndexError`, `ValueError`, çoklu `except` · Zorluk: Orta]
 
-`dersler = ["Matematik", "Fizik", "Bilişim", "Tarih"]` listesi tanımlayın. Kullanıcıdan bir indeks numarası isteyip ilgili dersi yazdırın. Geçersiz sayı girilirse `ValueError`, sınır dışı indeks girilirse `IndexError` yakalayıp kullanıcıyı bilgilendirin.
+`dersler = ["Matematik", "Fizik", "Bilişim", "Tarih"]` listesi tanımlayın. Kullanıcıdan bir indeks numarası isteyip ilgili dersi yazdırın. Geçersiz sayı girilirse `ValueError`, `0–3` aralığının dışında bir indeks girilirse `IndexError` yakalayıp kullanıcıyı bilgilendirin. Negatif indekslerin de bu uygulamada kabul edilmediğine dikkat edin.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
@@ -119,3 +119,32 @@ Sonuç 3: Liste yalnızca sayılardan oluşmalıdır.
 ```
 ]
 )
+
+#block(breakable: false)[
+  *Soru 7: Hata Türlerini Ayırt Etme*\
+  #soru_bilgi[Konu: Sözdizimi, çalışma zamanı ve mantık hataları · Zorluk: Kolay]
+
+  Aşağıdaki durumların her biri hangi hata türüne aittir?
+  + `if yas >= 18` satırında koşulun sonundaki `:` işaretinin unutulması
+  + Program çalışırken `10 / 0` işleminin yapılması
+  + İki notun ortalamasını hesaplayan programın hata vermeden çalışmasına rağmen `(vize + final) / 2` yerine `(vize + final) / 3` formülünü kullanması
+]
+
+#block(breakable: false)[
+  *Soru 8: Try-Except-Else-Finally Akışını İzleme*\
+  #soru_bilgi[Konu: `except`, `else`, `finally` · Zorluk: Orta]
+
+  Aşağıdaki program kullanıcı `4` girdiğinde ve `abc` girdiğinde ekrana hangi satırları, hangi sırayla yazdırır?
+  #kod-blok(width: 100%)[
+  ```python
+  try:
+      sayi = int(input("Sayı: "))
+  except ValueError:
+      print("Hata")
+  else:
+      print("Kare:", sayi ** 2)
+  finally:
+      print("Bitti")
+  ```
+  ]
+]

@@ -6,7 +6,7 @@
 
 === Try-Except Yapısı
 
-Hata oluşturabilecek riskli kodlar `try`, hata yakalandığında çalışacak kurtarma kodları `except` blokuna yazılır. İsteğe bağlı olarak hata oluşsa da oluşmasa da en sonda çalışacak temizlik kodları `finally` blokuna eklenebilir:
+Hata oluşturabilecek riskli kodlar `try`, hata yakalandığında çalışacak kurtarma kodları ise `except` blokuna yazılır:
 
 #kod-blok(width: 100%)[
 ```python
@@ -15,33 +15,65 @@ try:
     riskli_gorev_satiri_2
 except BeklenenHataTuru as e:
     hata_uyarisi_ve_kurtarma_satiri
-finally:
-    temizlik_ve_kapanis_satiri
 ```
 ]
 
-#ornek_baslik[Örnek 3: Çoklu İstisna Yönetimi (Güvenli Bölme İşlemi)]
+==== Çalışma Akışı ve Hata Nesnesi
 
-Kullanıcının sayı yerine harf girmesi (`ValueError`) veya böleni `0` girmesi (`ZeroDivisionError`) durumlarını yöneten örnek:
++ Python önce `try` blokundaki satırları sırayla çalıştırır.
++ Hata oluşmazsa `except` blokları atlanır ve program yoluna devam eder.
++ Hata oluşursa `try` içindeki kalan satırlar atlanır; oluşan hatayla eşleşen ilk `except` bloku çalışır.
++ Hiçbir `except` bloku hatayla eşleşmezse istisna yakalanmamış olur ve program hata iletisiyle durur.
+
+`except BeklenenHataTuru as e:` yazımındaki `e`, yakalanan istisnayı temsil eden değişkendir. `print(e)` ile Python'un ürettiği hata mesajı görüntülenebilir. Bu değişkene `e`, `hata` veya `hata_mesaji` gibi anlamlı bir ad verilebilir. `try` blokunda yalnızca hata riski taşıyan satırların tutulması, beklenmeyen başka hataların yanlışlıkla yakalanmasını önler.
+
+==== Temel Try-Except Kullanımı
+
+Aşağıdaki programda yalnızca `ValueError` hatası yakalanır. Giriş geçerliyse sonuç yazdırılır; giriş sayıya dönüştürülemiyorsa kullanıcıya anlaşılır bir uyarı gösterilir:
+
+#kod-blok(width: 100%)[
+```python
+try:
+    yas = int(input("Yaşınız: "))
+    print(f"Kayıt başarılı. Yaş: {yas}")
+except ValueError:
+    print("Geçersiz giriş! Lütfen tam sayı giriniz.")
+```
+]
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 10pt,
+  output-box(title: "Terminal Çıktısı (Geçerli Giriş)")[
+  ```text
+  Yaşınız: 15
+  Kayıt başarılı. Yaş: 15
+  ```
+  ],
+  output-box(title: "Terminal Çıktısı (Hatalı Giriş)")[
+  ```text
+  Yaşınız: on beş
+  Geçersiz giriş! Lütfen tam sayı giriniz.
+  ```
+  ],
+)
+
+#ornek_baslik[Örnek 3: Birden Fazla except ile Farklı Hataları Yönetme]
+
+Kullanıcının sayı yerine harf girmesi (`ValueError`) veya böleni `0` girmesi (`ZeroDivisionError`) durumları farklı `except` bloklarıyla ele alınabilir. Yalnızca oluşan hatayla eşleşen `except` bloku çalışır:
 
 #kod-blok(width: 100%)[
 ```python
 print("--- GÜVENLİ BÖLME İŞLEMİ MODÜLÜ ---")
 try:
-    # Hata riski taşıyan veri alma ve matematiksel işlem blokları
     bolunen = int(input("Bölünecek sayıyı giriniz: "))
     bolen = int(input("Bölen sayıyı giriniz: "))
     sonuc = bolunen / bolen
     print(f"İşlem Başarılı! Sonuç: {sonuc:.2f}")
-# 1. Kalkan: Kullanıcı sayı yerine metin girerse devreye girer.
 except ValueError as e:
-    print(f"[SİSTEM UYARISI] Lütfen geçerli bir tam sayı giriniz! Detay: {e}")
-# 2. Kalkan: Kullanıcı bölen olarak 0 (sıfır) girerse devreye girer.
+    print(f"Lütfen geçerli bir tam sayı giriniz! Detay: {e}")
 except ZeroDivisionError as e:
-    print(f"[SİSTEM UYARISI] Bir sayı sıfıra bölünemez! Detay: {e}")
-# Ne olursa olsun en son çalışacak temizlik bloku
-finally:
-    print("Bölme işlemi denemesi sonlandı.")
+    print(f"Bir sayı sıfıra bölünemez! Detay: {e}")
 ```
 ]
 
@@ -52,8 +84,7 @@ finally:
   ```text
   --- GÜVENLİ BÖLME İŞLEMİ MODÜLÜ ---
   Bölünecek sayıyı giriniz: on beş
-  [SİSTEM UYARISI] Lütfen geçerli bir tam sayı giriniz! Detay: invalid literal for int() with base 10: 'on beş'
-  Bölme işlemi denemesi sonlandı.
+  Lütfen geçerli bir tam sayı giriniz! Detay: invalid literal for int() with base 10: 'on beş'
   ```
   ],
   output-box(title: "Terminal Çıktısı (Bölen 0 Girildiğinde)")[
@@ -61,8 +92,7 @@ finally:
   --- GÜVENLİ BÖLME İŞLEMİ MODÜLÜ ---
   Bölünecek sayıyı giriniz: 12
   Bölen sayıyı giriniz: 0
-  [SİSTEM UYARISI] Bir sayı sıfıra bölünemez! Detay: division by zero
-  Bölme işlemi denemesi sonlandı.
+  Bir sayı sıfıra bölünemez! Detay: division by zero
   ```
   ],
 )

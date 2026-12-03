@@ -18,6 +18,7 @@ Hataları doğru şekilde yakalayabilmek için Python'da en sık karşılaşıla
   [`TypeError`], [Uyumsuz veri türleri arasında işlem yapıldığında], [`"yas: " + 15`],
   [`IndexError`], [Listede olmayan bir indekse erişilmek istendiğinde], [`liste[99]`],
   [`NameError`], [Tanımlanmamış bir değişken veya fonksiyon çağrıldığında], [`print(bilinmeyen)`],
+  [`ModuleNotFoundError`], [İçe aktarılmak istenen modül bulunamadığında], [`import olmayan_modul`],
 )
 
 #not_block(title: "Dikkat:")[

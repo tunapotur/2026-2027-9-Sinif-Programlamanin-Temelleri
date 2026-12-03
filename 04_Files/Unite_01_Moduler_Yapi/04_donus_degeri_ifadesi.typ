@@ -4,7 +4,7 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-=== Dönüş Değeri İfadesinin Veri Aktarma Rolü (Çıktı)
+=== Fonksiyondan Sonuç Döndürme (`return`)
 
 Fonksiyonun ürettiği sonucu çağrıldığı yere geri döndürmek için `return` anahtar kelimesi kullanılır. `return` ile döndürülen değer bir değişkene atanabilir, matematiksel bir işlemde kullanılabilir veya doğrudan ekrana yazdırılabilir.
 
@@ -30,6 +30,27 @@ Fonksiyonun ürettiği sonucu çağrıldığı yere geri döndürmek için `retu
   ```
 ]
 
+==== `print()` ile `return` Arasındaki Fark
+
+`print()` bir değeri yalnızca ekranda gösterir; `return` ise değeri fonksiyonu çağıran koda geri verir. Ekranda görünen bir yazı, fonksiyonun mutlaka değer döndürdüğü anlamına gelmez:
+
+#kod-cikti(columns: (60%, 40%), baslik: "Dönüş Değeri Olmayan Fonksiyon", baslik-yeri: "sag")[
+  #kod-blok(width: 100%)[
+  ```python
+  def selam_ver():
+      print("Merhaba")
+
+  sonuc = selam_ver()
+  print(f"Fonksiyonun dönüş değeri: {sonuc}")
+  ```
+  ]
+][
+  ```text
+  Merhaba
+  Fonksiyonun dönüş değeri: None
+  ```
+]
+
 #not_block(title: "Not:")[
-  İçinde `return` ifadesi bulunmayan fonksiyonlar yalnızca ekrana çıktı yazar veya bir görev yapar; çağrıldıkları yere otomatik olarak `None` (boş değer) döndürürler.
+  `return` ifadesi bulunmayan veya değer belirtmeden yalnızca `return` yazan fonksiyonlar, çağrıldıkları yere `None` (boş değer) döndürür. `print()` ekrana yazdırır; `return` ise sonucu başka bir değişkende veya işlemde kullanılabilir hâle getirir.
 ]

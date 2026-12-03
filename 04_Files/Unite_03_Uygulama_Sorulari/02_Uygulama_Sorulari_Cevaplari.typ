@@ -41,22 +41,27 @@
       gizli = random.randint(1, 50)
       hak = 5
       deneme = 0
+      kazandi = False
       while hak > 0:
           try:
               tahmin = int(input("Tahmin (1-50): "))
           except ValueError:
               print("Hata: Geçerli bir tam sayı giriniz!")
               continue
+          if tahmin < 1 or tahmin > 50:
+              print("Lütfen 1-50 arasında bir sayı girin.")
+              continue
           deneme += 1
           hak -= 1
           if tahmin == gizli:
+              kazandi = True
               print(f"Tebrikler! {deneme}. denemede bildiniz.")
               break
           elif tahmin < gizli:
               print("Daha büyük bir sayı deneyin.")
           else:
               print("Daha küçük bir sayı deneyin.")
-      else:
+      if not kazandi:
           print(f"Hakkınız bitti! Sayı: {gizli}")
 
   oyun_baslat()
@@ -85,6 +90,7 @@
 
   try:
       not_ozeti([70, 95, 55, 85])
+      not_ozeti([])  # Boş liste için raise yolunu test etme
   except ValueError as e:
       print(f"Hata: {e}")
   ```
@@ -106,6 +112,9 @@
           continue
       if fiyat == 0:
           break
+      if fiyat < 0:
+          print("Geçersiz fiyat! Negatif değer giremezsiniz.")
+          continue
       sepet.append(fiyat)
 
   print(f"İndirimli Toplam: {sepet_tutari(sepet):.2f} TL")
@@ -162,7 +171,7 @@
   ```
 ]
 
-*Soru 7: Şifre Gücü ve Rastgele Parola Önerici*
+*Soru 7: Rastgele Parola Önerici*
 #kod-blok(width: 100%)[
   ```python
   import random
@@ -181,6 +190,8 @@
       print(f"Önerilen Parola: {parola_uret(boy)}")
   except ValueError as e:
       print(f"Hata: {e}")
+
+  print(f"Varsayılan uzunluk (8): {parola_uret()}")
   ```
 ]
 
@@ -199,7 +210,12 @@
               tekler.append(s)
       print(f"Çiftler: {ciftler}")
       print(f"Tekler: {tekler}")
-      print(f"Çiftler toplamının karekökü: {math.sqrt(sum(ciftler)):.2f}")
+      try:
+          karekok = math.sqrt(sum(ciftler))
+      except ValueError:
+          print("Çiftler toplamı negatif; karekök alınamaz.")
+      else:
+          print(f"Çiftler toplamının karekökü: {karekok:.2f}")
 
   sayilar = []
   while len(sayilar) < 5:
@@ -209,6 +225,7 @@
       except ValueError:
           print("Lütfen tam sayı giriniz!")
 
+  print(f"Sayılar: {sayilar}")
   sayilari_ayir(sayilar)
   ```
 ]

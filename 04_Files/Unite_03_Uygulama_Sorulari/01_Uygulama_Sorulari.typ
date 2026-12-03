@@ -16,7 +16,7 @@
     *Soru 1: Güvenli Vücut Kitle İndeksi (VKİ) Hesaplayıcı*\
 #soru_bilgi[Bölüm 2 (Tür Dönüşümü, Operatörler) + Bölüm 3 (`if-elif-else`) + Bölüm 4 (Fonksiyon, `try-except`) · Zorluk: Orta]
 
-Boy (metre) ve kilo (kg) bilgisini parametre olarak alan `vki_hesapla(kilo, boy)` fonksiyonunu yazın ($"VKİ" = "kilo" / "boy"^2$). Ana programda kullanıcıdan verileri `try-except` içinde alın; harf girilirse `ValueError`, boy `0` girilirse `ZeroDivisionError` yakalayın. Geçerli değerlerde VKİ sonucuna göre `"Zayıf"` (`< 18.5`), `"Normal"` (`18.5–24.9`) veya `"Fazla Kilolu"` (`>= 25`) durumunu yazdırın.
+Boy (metre) ve kilo (kg) bilgisini parametre olarak alan `vki_hesapla(kilo, boy)` fonksiyonunu yazın ($"VKİ" = "kilo" / "boy"^2$). Ana programda kullanıcıdan verileri `try-except` içinde alın; harf girilirse `ValueError`, boy `0` girilirse `ZeroDivisionError` yakalayın. Geçerli değerlerde VKİ sonucuna göre `"Zayıf"` (`< 18.5`), `"Normal"` (`18.5 ≤ VKİ < 25`) veya `"Fazla Kilolu"` (`>= 25`) durumunu yazdırın.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
@@ -35,7 +35,7 @@ VKİ: 22.20 - Durum: Normal
     *Soru 2: Güvenli Sayı Tahmin Oyunu*\
 #soru_bilgi[Bölüm 3 (`while`, `if-elif-else`, `break`) + Bölüm 4 (`random`, `try-except`) · Zorluk: Orta]
 
-`random.randint(1, 50)` ile 1–50 arası gizli bir sayı tutan `oyun_baslat()` fonksiyonunu yazın. Kullanıcıya 5 tahmin hakkı verin. Kullanıcı sayı yerine metin girerse `ValueError` yakalayıp hak kaybetmeden tekrar giriş isteyin. Tahmin küçükse `"Daha büyük"`, büyükse `"Daha küçük"`, doğruysa `"Tebrikler!"` yazdırıp oyunu bitirin.
+`random.randint(1, 50)` ile 1–50 arası gizli bir sayı tutan `oyun_baslat()` fonksiyonunu yazın. Kullanıcıya 5 tahmin hakkı verin. Kullanıcı sayı yerine metin girerse `ValueError` yakalayıp hak kaybetmeden tekrar giriş isteyin. `1–50` aralığı dışındaki tahminleri de hak düşürmeden yeniden isteyin. Tahmin küçükse `"Daha büyük"`, büyükse `"Daha küçük"`, doğruysa `"Tebrikler!"` yazdırıp oyunu bitirin.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
@@ -76,7 +76,7 @@ En Düşük Not: 55
     *Soru 4: Alışveriş Sepeti ve İndirim Motoru*\
 #soru_bilgi[Bölüm 2 (Operatörler, `f-string`) + Bölüm 3 (`while`, Listeler) + Bölüm 4 (Varsayılan Parametre, `try-except`) · Zorluk: Orta]
 
-`sepet_tutari(fiyatlar, indirim_orani=10)` fonksiyonu listedeki tüm ürün fiyatlarını toplayıp indirim oranını düşerek net tutarı `return` ile döndürsün. Ana programda kullanıcı `"0"` girene kadar ürün fiyatlarını bir listeye ekleyin; geçersiz girişleri `ValueError` ile engelleyin ve sonunda `%10` varsayılan indirimli tutarı yazdırın.
+`sepet_tutari(fiyatlar, indirim_orani=10)` fonksiyonu listedeki tüm ürün fiyatlarını toplayıp indirim oranını düşerek net tutarı `return` ile döndürsün. Ana programda kullanıcı `"0"` girene kadar ürün fiyatlarını bir listeye ekleyin; geçersiz girişleri `ValueError` ile, negatif fiyatları ise ayrıca kontrol ederek engelleyin ve sonunda `%10` varsayılan indirimli tutarı yazdırın.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
@@ -137,15 +137,16 @@ Tablo boyutu (1-10): 3
   gutter: 10pt,
   align: top,
   [
-    *Soru 7: Şifre Gücü ve Rastgele Parola Önerici*\
+    *Soru 7: Rastgele Parola Önerici*\
 #soru_bilgi[Bölüm 3 (`for`, `in`, `len`) + Bölüm 4 (`random`, Fonksiyon) · Zorluk: Orta]
 
-Kullanıcıya istenen uzunlukta (varsayılan `8` karakter) rastgele bir parola üreten `parola_uret(uzunluk=8)` fonksiyonunu yazın. Fonksiyon harf ve rakamlardan oluşan bir karakter havuzundan `random.choice()` ve `for` döngüsüyle parola oluşturup `return` etsin. Ana programda kullanıcı geçersiz uzunluk girerse `try-except` ile uyarın.
+Kullanıcıya istenen uzunlukta (varsayılan `8` karakter) rastgele bir parola üreten `parola_uret(uzunluk=8)` fonksiyonunu yazın. Fonksiyon harf ve rakamlardan oluşan bir karakter havuzundan `random.choice()` ve `for` döngüsüyle parola oluşturup `return` etsin. Ana programda kullanıcı geçersiz uzunluk girerse `try-except` ile uyarın. Ayrıca `parola_uret()` biçimindeki çağrıyla varsayılan uzunluğu da test edin.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Parola uzunluğu: 10
 Önerilen Parola: k7m2p9a4x1
+Varsayılan uzunluk (8): m3k8p2a9
 ```
 ]
 )
@@ -158,7 +159,7 @@ Parola uzunluğu: 10
     *Soru 8: Tek-Çift Ayırıcı ve Matematiksel Özet*\
 #soru_bilgi[Bölüm 2 (`%`) + Bölüm 3 (Listeler, `for`, `.append()`) + Bölüm 4 (`math.sqrt`, Fonksiyon, `try-except`) · Zorluk: Zor]
 
-Kullanıcıdan `5` adet tam sayı alarak bir listeye ekleyen (hatalı girişlerde `ValueError` yakalayıp tekrar soran) ve ardından `sayilari_ayir(liste)` fonksiyonu ile çift sayılar ile tek sayıları ayrı listelere ayırıp çift sayıların toplamının karekökünü (`math.sqrt`) ekrana yazdıran programı yazın.
+Kullanıcıdan `5` adet tam sayı alarak bir listeye ekleyen (hatalı girişlerde `ValueError` yakalayıp tekrar soran) ve ardından `sayilari_ayir(liste)` fonksiyonu ile çift sayılar ile tek sayıları ayrı listelere ayıran bir program yazın. Program girilen listeyi, tek ve çift listelerini ve çift sayıların toplamının karekökünü (`math.sqrt`) ekrana yazdırsın. Çiftlerin toplamı negatifse karekök almak yerine `"Çiftler toplamı negatif; karekök alınamaz."` uyarısını versin.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text

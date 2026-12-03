@@ -19,7 +19,7 @@
   ```
 ]
 
-*Soru 2: Dikdörtgen Alan ve Çevre Fonksiyonu*
+*Soru 2: Dikdörtgen Alan Fonksiyonu*
 #kod-blok(width: 100%)[
   ```python
   def dikdortgen_alan(kisa, uzun):
@@ -41,6 +41,7 @@
 
   print(f"Standart kargo (350 TL): {kargo_hesapla(350):.2f} TL")
   print(f"Özel kargo (350 TL): {kargo_hesapla(350, 60):.2f} TL")
+  print(f"Sınır (500 TL): {kargo_hesapla(500):.2f} TL")
   print(f"Ücretsiz kargo (600 TL): {kargo_hesapla(600):.2f} TL")
   ```
 ]
@@ -56,6 +57,7 @@
   s1 = int(input("1. sayı: "))
   s2 = int(input("2. sayı: "))
   print(f"Büyük olan sayı: {en_buyuk_bul(s1, s2)}")
+  print(f"Eşitlik durumu (8, 8): {en_buyuk_bul(8, 8)}")
   ```
 ]
 
@@ -64,11 +66,11 @@
   ```python
   puan = 100
 
-  def bonus_ekle():
+  def yerel_puan_goster():
       puan = 20
       print(f"Fonksiyon içi (yerel) puan: {puan}")
 
-  bonus_ekle()
+  yerel_puan_goster()
   print(f"Fonksiyon dışı (küresel) puan: {puan}")
   ```
 ]
@@ -118,5 +120,41 @@
 
   ogrenciler = ["Ahmet", "Elif", "Mehmet", "Zeynep"]
   print(f"Çekiliş Kazananı: {kazanan_sec(ogrenciler)}")
+  ```
+]
+
+*Soru 9: Ders Kaydı Kartı (İsimli Argümanlar)*
+#kod-blok(width: 100%)[
+  ```python
+  def ders_karti(ad, ders, sinif):
+      return f"Ad: {ad} | Ders: {ders} | Sınıf: {sinif}"
+
+  print(ders_karti(ders="Programlamanın Temelleri", sinif="9-A", ad="Zeynep"))
+  ```
+]
+
+*Soru 10: Modüler Not Değerlendirme Programı*
+#kod-blok(width: 100%)[
+  ```python
+  # not_araclari.py
+  def ortalama_hesapla(vize, final):
+      return vize * 0.40 + final * 0.60
+
+  def durum_belirle(ortalama, gecme_notu=50):
+      if ortalama >= gecme_notu:
+          return "Geçti"
+      return "Kaldı"
+  ```
+]
+#kod-blok(width: 100%)[
+  ```python
+  # ana_program.py
+  from not_araclari import ortalama_hesapla as ort, durum_belirle
+
+  vize = float(input("Vize: "))
+  final = float(input("Final: "))
+  ortalama = ort(vize, final)
+  print(f"Ortalama: {ortalama:.1f}")
+  print(f"Durum: {durum_belirle(ortalama)}")
   ```
 ]

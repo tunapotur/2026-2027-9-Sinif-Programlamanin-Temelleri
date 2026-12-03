@@ -31,3 +31,13 @@
   Form kontrolü tamamlandı.
   ```
 ]
+
+Hatalı girişte `else` blokunun atlandığına, ancak `finally` blokunun yine çalıştığına dikkat edin:
+
+#output-box(title: "Terminal Çıktısı (Hatalı Giriş)")[
+```text
+Yaşınız: on beş
+Geçersiz giriş! Tam sayı yazın.
+Form kontrolü tamamlandı.
+```
+]

@@ -31,3 +31,7 @@ Python kurulumuyla birlikte gelen ve ek kurulum gerektirmeden doğrudan `import`
   Atılan Zar: 4
   ```
 ]
+
+#not_block(title: "Not:")[
+  `random.randint(a, b)` her iki sınırı da dâhil eder; `random.randint(1, 6)` için sonuç 1, 2, 3, 4, 5 veya 6 olabilir. `random.choice(liste)` listenin indeksini değil, rastgele seçtiği *elemanı* döndürür. Bu nedenle `random` içeren örneklerin çıktısı her çalıştırmada farklı olabilir; yukarıdaki zar değeri yalnızca örnek bir çıktıdır.
+]

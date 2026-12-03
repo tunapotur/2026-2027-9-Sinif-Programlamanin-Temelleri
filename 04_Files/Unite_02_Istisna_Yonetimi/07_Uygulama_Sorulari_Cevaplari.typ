@@ -23,6 +23,8 @@
   dersler = ["Matematik", "Fizik", "Bilişim", "Tarih"]
   try:
       indeks = int(input("Ders indeksi (0-3): "))
+      if indeks < 0 or indeks >= len(dersler):
+          raise IndexError
       print(f"Seçilen ders: {dersler[indeks]}")
   except ValueError:
       print("Hata: Lütfen tam sayı giriniz!")
@@ -94,3 +96,23 @@
   print("Sonuç 3:", liste_ortalama([10, "yirmi", 30]))
   ```
 ]
+
+*Soru 7: Hata Türlerini Ayırt Etme*
++ İki nokta işaretinin unutulması *sözdizimi hatasıdır*; program çalışmaya başlamadan düzeltilmelidir.
++ `10 / 0` işlemi *çalışma zamanı hatasıdır* ve `ZeroDivisionError` istisnasını oluşturur.
++ Yanlış bölenle ortalama hesaplama *mantık hatasıdır*; program hata vermez fakat yanlış sonuç üretir.
+
+*Soru 8: Try-Except-Else-Finally Akışını İzleme*
+#kod-blok(width: 100%, satir-no: false)[
+  ```text
+  Sayı: 4
+  Kare: 16
+  Bitti
+
+  Sayı: abc
+  Hata
+  Bitti
+  ```
+]
+
+Geçerli girişte `except` atlanır ve `else` çalışır. Hatalı girişte `else` atlanır ve `except` çalışır. Her iki durumda da `finally` blokundaki `Bitti` yazısı en sonda görünür.
