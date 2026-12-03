@@ -2,10 +2,10 @@
 
 #show: conf
 
-#set document(title: "2026-2027 9. Sınıf Programlamanın Temelleri")
+/* #set document(title: "2026-2027 9. Sınıf Programlamanın Temelleri")
 #align(center)[
   #title()
-]
+]*/
 
 #outline(title: "İçindekiler", indent: 12pt)
 #pagebreak(to: "odd")
