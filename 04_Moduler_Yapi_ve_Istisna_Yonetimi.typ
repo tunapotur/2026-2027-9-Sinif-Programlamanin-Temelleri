@@ -27,6 +27,7 @@
 #include "04_Files/Unite_01_Moduler_Yapi/10_standart_kutuphane_modulleri.typ"
 #include "04_Files/Unite_01_Moduler_Yapi/11_Uygulama_Sorulari.typ"
 #include "04_Files/Unite_01_Moduler_Yapi/12_Uygulama_Sorulari_Cevaplari.typ"
+#include "04_Files/Unite_01_Moduler_Yapi/13_infografik_moduler_yapi.typ"
 #pagebreak()
 
 // Unite 02 Istisna Yonetimi
