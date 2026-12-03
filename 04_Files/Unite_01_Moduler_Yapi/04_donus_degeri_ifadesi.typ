@@ -51,5 +51,5 @@ Fonksiyonun ürettiği sonucu çağrıldığı yere geri döndürmek için `retu
 ]
 
 #not_block(title: "Not:")[
-  `return` ifadesi bulunmayan veya değer belirtmeden yalnızca `return` yazan fonksiyonlar, çağrıldıkları yere `None` (boş değer) döndürür.
+  `return` ifadesi bulunmayan veya değer belirtmeden yalnızca `return` yazılan fonksiyonlar, çağrıldıkları yere `None` (boş değer) döndürür.
 ]

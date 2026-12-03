@@ -4,7 +4,7 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-=== Modüler Yapı Ünitesi Uygulama Soruları Cevapları
+=== Uygulama Soruları Cevapları
 
 *Soru 1: Selamlama Fonksiyonu*
 #kod-blok(width: 100%)[
@@ -76,25 +76,30 @@
 ]
 
 *Soru 6: Kendi Matematik Modülünü Oluşturma*
-#kod-blok(width: 100%)[
-  ```python
-  # sayisal.py
-  def kare_al(sayi):
-      return sayi ** 2
+#grid(
+  columns: (0.8fr, 1.2fr),
+  gutter: 10pt,
+  align: bottom,
+  kod-blok(width: 100%)[
+    ```python
+    # sayisal.py
+    def kare_al(sayi):
+        return sayi ** 2
 
-  def kup_al(sayi):
-      return sayi ** 3
-  ```
-]
-#kod-blok(width: 100%)[
-  ```python
-  # ana_program.py
-  import sayisal as s
+    def kup_al(sayi):
+        return sayi ** 3
+    ```
+  ],
+  kod-blok(width: 100%)[
+    ```python
+    # ana_program.py
+    import sayisal as s
 
-  print(f"4 sayısının karesi: {s.kare_al(4)}")
-  print(f"4 sayısının küpü: {s.kup_al(4)}")
-  ```
-]
+    print(f"4 sayısının karesi: {s.kare_al(4)}")
+    print(f"4 sayısının küpü: {s.kup_al(4)}")
+    ```
+  ]
+)
 
 *Soru 7: Hipotenüs Hesaplama (`math` Modülü)*
 #kod-blok(width: 100%)[

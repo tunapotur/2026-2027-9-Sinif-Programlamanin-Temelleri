@@ -192,8 +192,8 @@ Ad: Zeynep | Ders: Programlamanın Temelleri | Sınıf: 9-A
 #soru_bilgi[Konu: Modül, seçici içe aktarma, takma isim, varsayılan parametre · Zorluk: Orta]
 
 İki dosyadan oluşan bir program yazın:
-+ `not_araclari.py` dosyasında `ortalama_hesapla(vize, final)` fonksiyonu vizenin `%40`ı ve finalin `%60`ı ile ortalamayı döndürsün; `durum_belirle(ortalama, gecme_notu=50)` fonksiyonu ortalama sınıra eşit veya büyükse `"Geçti"`, küçükse `"Kaldı"` döndürsün.
-+ `ana_program.py` dosyasında bu iki fonksiyonu seçici olarak içe aktarın; `ortalama_hesapla` fonksiyonuna `ort` takma adını verin. Kullanıcıdan vize ve final notlarını alıp ortalamayı bir basamaklı ve durumu ekrana yazdırın.
++ `not_araclari.py` dosyasında `ortalama_hesapla(vize, final)` fonksiyonu vizenin `%40`'ı ve finalin `%60`'ı ile ortalamayı döndürsün; `durum_belirle(ortalama, gecme_notu=50)` fonksiyonu ortalama sınıra eşit veya büyükse `"Geçti"`, küçükse `"Kaldı"` döndürsün.
++ `ana_program.py` dosyasında bu iki fonksiyonu seçici olarak içe aktarın; `ortalama_hesapla` fonksiyonuna `ort` takma adını verin. Kullanıcıdan vize ve final notlarını alıp ortalamayı (virgülden sonra 1 basamaklı olarak) ve durumu ekrana yazdırın.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
