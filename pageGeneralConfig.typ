@@ -88,7 +88,7 @@
 
   // İçindekiler: bölüm satırları ortalı, büyük ve aralıklı; sayfa numarası yok
   #show outline.entry.where(level: 1): it => block(
-    above: 0.8em,
+    above: 2em,
     below: 1.2em,
     width: 100%,
   )[

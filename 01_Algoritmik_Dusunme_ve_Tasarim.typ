@@ -5,12 +5,12 @@
 #import "lib/akis-sembolleri.typ": *
 #import "lib/not-block.typ":*
 
-#show: conf
+/* #show: conf
 
 #outline(title: "İçindekiler", indent: 12pt)
 #pagebreak(to: "odd")
 #counter(page).update(1)
-#set page(numbering: "1")
+#set page(numbering: "1") */
 
 #include "01_Files/bolum_baslik.typ"
 
