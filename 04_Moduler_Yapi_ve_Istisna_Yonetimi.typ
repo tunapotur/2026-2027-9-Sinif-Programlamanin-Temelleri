@@ -1,18 +1,13 @@
 #import "pageGeneralConfig.typ": *
 
-#show: conf
-
-/* #set document(title: "2026-2027 9. Sınıf Programlamanın Temelleri")
-#align(center)[
-  #title()
-]*/
+/* #show: conf
 
 #outline(title: "İçindekiler", indent: 12pt)
 #pagebreak(to: "odd")
 #counter(page).update(1)
-#set page(numbering: "1")
+#set page(numbering: "1") */
 
-= Modüler Yapı ve İstisna Yönetimi
+#include "04_Files/bolum_baslik.typ"
 
 // Unite 01 Moduler Yapi
 #include "04_Files/Unite_01_Moduler_Yapi/01_kullanici_tanimli_fonksiyon.typ"

@@ -1,17 +1,12 @@
 #import "pageGeneralConfig.typ": *
-// #import "lib/qr_code.typ": *
 
-#show: conf
-
-#set document(title: "2026-2027 9. Sınıf Programlamanın Temelleri")
-#align(center)[
-  #title()
-]
+/* #show: conf
 
 #outline(title: "İçindekiler", indent: 12pt)
 #pagebreak(to: "odd")
 #counter(page).update(1)
-#set page(numbering: "1")
+#set page(numbering: "1") */
+
 
 #include "03_Files/bolum_baslik.typ"
 
