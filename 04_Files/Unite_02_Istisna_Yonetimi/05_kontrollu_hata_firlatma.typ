@@ -10,7 +10,7 @@ Bazı durumlarda Python sözdizimsel veya matematiksel bir hata üretmese bile, 
 
 Bu gibi durumlarda `raise` anahtar kelimesi kullanılarak istenen türde bir istisna fırlatılır. `raise` çalıştığında o anki işlem yolu sonlandırılır ve istisna çağıran koda iletilir. Uygun bir `except` blokunda yakalanmazsa program bu istisnayla sona erer:
 
-#kod-cikti(columns: (60%, 40%), baslik: "raise ile Veri Doğrulama", baslik-yeri: "sag")[
+#kod-cikti(columns: (1.8fr, 1fr), baslik: "raise ile Veri Doğrulama", baslik-yeri: "sag")[
   #kod-blok(width: 100%)[
   ```python
   def not_kaydet(puan):

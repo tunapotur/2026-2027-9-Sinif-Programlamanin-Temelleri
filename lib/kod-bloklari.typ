@@ -89,6 +89,7 @@
 
 #let kod-cikti(
   baslik: none,
+  aciklama: none,
   baslik-yeri: "sol",   // "sol" veya "sag"
   columns: (auto, auto),
   gutter: 10pt,
@@ -97,7 +98,13 @@
   cikti,
 ) = {
   let baslik-var = baslik != none and baslik != ""
-  let baslik-icerik = if baslik-var { _align(center)[*#baslik*] } else { none }
+  let aciklama-var = aciklama != none and aciklama != ""
+  let baslik-icerik = if baslik-var or aciklama-var {
+    [
+      #if baslik-var { _align(center)[*#baslik*] }
+      #if aciklama-var { block(above: 6pt, below: 6pt)[#text(size: 0.9em)[#aciklama]] }
+    ]
+  } else { none }
 
   block(breakable: false)[
     #grid(

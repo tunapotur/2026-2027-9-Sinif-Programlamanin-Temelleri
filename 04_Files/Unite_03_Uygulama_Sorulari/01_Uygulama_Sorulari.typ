@@ -8,10 +8,15 @@
 == Bölüm Kod Uygulamaları
 === Genel Uygulama Soruları (Bölüm 2–4)
 
+#let sol-sutun = 2fr
+#let sag-sutun = 1fr
+#let aralik = 10pt
+#let hizala = top
+
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 1: Güvenli Vücut Kitle İndeksi (VKİ) Hesaplayıcı*\
 #soru_bilgi[Bölüm 2 (Tür Dönüşümü, Operatörler) + Bölüm 3 (`if-elif-else`) + Bölüm 4 (Fonksiyon, `try-except`) · Zorluk: Orta]
@@ -28,12 +33,12 @@ VKİ: 22.20 - Durum: Normal
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun+0.2fr),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 2: Güvenli Sayı Tahmin Oyunu*\
-#soru_bilgi[Bölüm 3 (`while`, `if-elif-else`, `break`) + Bölüm 4 (`random`, `try-except`) · Zorluk: Orta]
+#soru_bilgi[Bölüm 3 (`while`, `if-elif-else`) + Bölüm 4 (`random`, `try-except`) · Zorluk: Orta]
 
 `random.randint(1, 50)` ile 1–50 arası gizli bir sayı tutan `oyun_baslat()` fonksiyonunu yazın. Kullanıcıya 5 tahmin hakkı verin. Kullanıcı sayı yerine metin girerse `ValueError` yakalayıp hak kaybetmeden tekrar giriş isteyin. `1–50` aralığı dışındaki tahminleri de hak düşürmeden yeniden isteyin. Tahmin küçükse `"Daha büyük"`, büyükse `"Daha küçük"`, doğruysa `"Tebrikler!"` yazdırıp oyunu bitirin.
   ],
@@ -50,9 +55,9 @@ Tebrikler! 2. denemede bildiniz.
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 3: Öğrenci Not Listesi Analiz Fonksiyonu*\
 #soru_bilgi[Bölüm 3 (Listeler, `for`, `if`) + Bölüm 4 (Fonksiyon, `return`, `raise`) · Zorluk: Orta]
@@ -69,9 +74,9 @@ En Düşük Not: 55
 )
 
 #grid(
-  columns: (auto, 20em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 4: Alışveriş Sepeti ve İndirim Motoru*\
 #soru_bilgi[Bölüm 2 (Operatörler, `f-string`) + Bölüm 3 (`while`, Listeler) + Bölüm 4 (Varsayılan Parametre, `try-except`) · Zorluk: Orta]
@@ -91,9 +96,9 @@ Geçersiz fiyat! Sayı giriniz.
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun+0.1fr),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 5: Modüler ATM Simülasyonu*\
 #soru_bilgi[Bölüm 2 (`float`, `f-string`) + Bölüm 3 (`while`, `if-elif-else`) + Bölüm 4 (Fonksiyon, `global`/parametre, `raise`, `try-except`) · Zorluk: Zor]
@@ -113,9 +118,9 @@ Yeni bakiye: 750.00 TL
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 6: Güvenli Çarpım Tablosu Üretici*\
 #soru_bilgi[Bölüm 3 (İç içe `for`, `range`) + Bölüm 4 (Fonksiyon, `try-except`, `raise`) · Zorluk: Orta]
@@ -133,9 +138,9 @@ Tablo boyutu (1-10): 3
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun+0.04fr),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 7: Rastgele Parola Önerici*\
 #soru_bilgi[Bölüm 3 (`for`, `in`, `len`) + Bölüm 4 (`random`, Fonksiyon) · Zorluk: Orta]
@@ -152,9 +157,9 @@ Varsayılan uzunluk (8): m3k8p2a9
 )
 
 #grid(
-  columns: (auto, 20em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun+0.25fr),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 8: Tek-Çift Ayırıcı ve Matematiksel Özet*\
 #soru_bilgi[Bölüm 2 (`%`) + Bölüm 3 (Listeler, `for`, `.append()`) + Bölüm 4 (`math.sqrt`, Fonksiyon, `try-except`) · Zorluk: Zor]

@@ -25,7 +25,7 @@ except BeklenenHataTuru as e:
 + Hata oluşursa `try` içindeki kalan satırlar atlanır; oluşan hatayla eşleşen ilk `except` bloku çalışır.
 + Hiçbir `except` bloku hatayla eşleşmezse istisna yakalanmamış olur ve program hata iletisiyle durur.
 
-`except BeklenenHataTuru as e:` yazımındaki `e`, yakalanan istisnayı temsil eden değişkendir. `print(e)` ile Python'un ürettiği hata mesajı görüntülenebilir. Bu değişkene `e`, `hata` veya `hata_mesaji` gibi anlamlı bir ad verilebilir. `try` blokunda yalnızca hata riski taşıyan satırların tutulması, beklenmeyen başka hataların yanlışlıkla yakalanmasını önler.
+`except BeklenenHataTuru as e:` yazımındaki `e`, yakalanan istisnayı temsil eden değişkendir. `print(e)` ile Python'ın ürettiği hata mesajı görüntülenebilir. `try` blokunda yalnızca hata riski taşıyan satırların tutulması, beklenmeyen başka hataların yanlışlıkla yakalanmasını önler.
 
 ==== Temel Try-Except Kullanımı
 
@@ -58,7 +58,7 @@ except ValueError:
   ],
 )
 
-#ornek_baslik[Örnek 3: Birden Fazla except ile Farklı Hataları Yönetme]
+*Birden Fazla except ile Farklı Hataları Yönetme*
 
 Kullanıcının sayı yerine harf girmesi (`ValueError`) veya böleni `0` girmesi (`ZeroDivisionError`) durumları farklı `except` bloklarıyla ele alınabilir. Yalnızca oluşan hatayla eşleşen `except` bloku çalışır:
 

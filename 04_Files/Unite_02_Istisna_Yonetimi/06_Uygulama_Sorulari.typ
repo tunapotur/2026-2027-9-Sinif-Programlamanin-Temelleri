@@ -7,10 +7,15 @@
 
 === Uygulama Soruları
 
+#let sol-sutun = 2fr
+#let sag-sutun = 1fr
+#let aralik = 10pt
+#let hizala = horizon
+
 #grid(
-  columns: (auto, 18em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 1: Güvenli Tam Sayı Girişi*\
 #soru_bilgi[Konu: `try-except`, `ValueError` · Zorluk: Kolay]
@@ -26,9 +31,9 @@ Hata: Lütfen yalnızca tam sayı giriniz!
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 2: Güvenli Liste Elemanı Seçimi*\
 #soru_bilgi[Konu: `IndexError`, `ValueError`, çoklu `except` · Zorluk: Orta]
@@ -44,9 +49,9 @@ Hata: Geçersiz indeks! 0 ile 3 arası girin.
 )
 
 #grid(
-  columns: (auto, 19em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 3: Kişi Başı Maliyet Hesabı*\
 #soru_bilgi[Konu: `ZeroDivisionError`, `else`, `finally` · Zorluk: Orta]
@@ -64,9 +69,9 @@ Hesaplama oturumu kapatıldı.
 )
 
 #grid(
-  columns: (auto, 20em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 4: Geçerli Sayı Alana Kadar Tekrarlama*\
 #soru_bilgi[Konu: `while True`, `try-except`, `break` · Zorluk: Orta]
@@ -84,9 +89,9 @@ Sayı giriniz: 9
 )
 
 #grid(
-  columns: (auto, 20em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 5: Şifre Uzunluğu Doğrulama (`raise`)*\
 #soru_bilgi[Konu: `raise ValueError`, fonksiyon · Zorluk: Orta]
@@ -102,9 +107,9 @@ Uyarı: Şifre en az 8 karakter olmalıdır!
 )
 
 #grid(
-  columns: (auto, 20em),
-  gutter: 10pt,
-  align: top,
+  columns: (sol-sutun, sag-sutun),
+  gutter: aralik,
+  align: hizala,
   [
     *Soru 6: Güvenli Ortalama Fonksiyonu*\
 #soru_bilgi[Konu: Fonksiyon, `ZeroDivisionError`, `TypeError` · Zorluk: Zor]

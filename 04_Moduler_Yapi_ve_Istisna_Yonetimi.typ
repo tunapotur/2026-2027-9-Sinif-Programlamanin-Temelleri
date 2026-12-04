@@ -38,6 +38,7 @@
 #include "04_Files/Unite_02_Istisna_Yonetimi/05_kontrollu_hata_firlatma.typ"
 #include "04_Files/Unite_02_Istisna_Yonetimi/06_Uygulama_Sorulari.typ"
 #include "04_Files/Unite_02_Istisna_Yonetimi/07_Uygulama_Sorulari_Cevaplari.typ"
+#include "04_Files/Unite_02_Istisna_Yonetimi/08_infografik_istisna_yonetimi.typ"
 #pagebreak()
 
 // Unite 03 Bolum Kod Uygulamalari

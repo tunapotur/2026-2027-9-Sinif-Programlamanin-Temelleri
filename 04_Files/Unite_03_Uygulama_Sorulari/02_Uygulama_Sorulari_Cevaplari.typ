@@ -4,7 +4,6 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-#pagebreak()
 === Genel Uygulama Soruları Cevapları
 
 *Soru 1: Güvenli Vücut Kitle İndeksi (VKİ) Hesaplayıcı*
@@ -68,6 +67,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 3: Öğrenci Not Listesi Analiz Fonksiyonu*
 #kod-blok(width: 100%)[
   ```python
@@ -87,7 +87,6 @@
       print(f"Sınıf Ortalaması: {ortalama:.2f}")
       print(f"En Yüksek Not: {en_yuksek}")
       print(f"En Düşük Not: {en_dusuk}")
-
   try:
       not_ozeti([70, 95, 55, 85])
       not_ozeti([])  # Boş liste için raise yolunu test etme
@@ -116,7 +115,6 @@
           print("Geçersiz fiyat! Negatif değer giremezsiniz.")
           continue
       sepet.append(fiyat)
-
   print(f"İndirimli Toplam: {sepet_tutari(sepet):.2f} TL")
   ```
 ]
@@ -130,7 +128,6 @@
       if miktar > mevcut_bakiye:
           raise ValueError("Yetersiz bakiye!")
       return mevcut_bakiye - miktar
-
   bakiye = 1000.0
   while True:
       secim = input("1-Bakiye  2-Para Çek  3-Çıkış: ")
