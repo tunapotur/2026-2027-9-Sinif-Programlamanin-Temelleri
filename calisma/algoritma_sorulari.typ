@@ -214,7 +214,7 @@ print(f"P({n}, {r}) = {fakt // bolum}")
 *Soru:* Kullanıcının girdiği `n` üst sınırına kadar *Fibonacci sayılarını* ekrana yazdıran programı yazınız. `a = 0`, `b = 1` ile başlayın; `a < n` koşulu sağlandığı sürece `a` değerini yazdırın ve `temp = a`, `a = b`, `b = temp + b` adımlarıyla seriyi üretin. Aşağıdaki görsel, Fibonacci sayılarıyla oluşturulan altın spiralin karelerini ve her karenin kenar uzunluğunu göstermektedir.
 
 #align(center)[
-  #image("fibonacci.png", width: 52%)
+  #image("fibonacci.png", width: 100%)
 ]
 
 #output-box(title: "Örnek Ekran Çıktısı")[
