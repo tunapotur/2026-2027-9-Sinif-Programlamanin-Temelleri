@@ -6,7 +6,7 @@
 #import "../../lib/sorular.typ": soru_bilgi
 
 == Bölüm Kod Uygulamaları
-=== Genel Uygulama Soruları (Bölüm 2–4)
+=== Genel Uygulama Soruları
 
 #let sol-sutun = 2fr
 #let sag-sutun = 1fr
