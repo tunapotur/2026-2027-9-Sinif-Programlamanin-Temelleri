@@ -31,6 +31,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 2: Güvenli Sayı Tahmin Oyunu*
 #kod-blok(width: 100%)[
   ```python
@@ -67,7 +68,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 3: Öğrenci Not Listesi Analiz Fonksiyonu*
 #kod-blok(width: 100%)[
   ```python
@@ -95,6 +95,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 4: Alışveriş Sepeti ve İndirim Motoru*
 #kod-blok(width: 100%)[
   ```python
@@ -168,6 +169,7 @@
   ```
 ]
 
+#pagebreak()
 *Soru 7: Rastgele Parola Önerici*
 #kod-blok(width: 100%)[
   ```python
@@ -224,5 +226,78 @@
 
   print(f"Sayılar: {sayilar}")
   sayilari_ayir(sayilar)
+  ```
+]
+
+*Soru 9: Asal Sayı Kontrolü (Fonksiyon ile)*
+#kod-blok(width: 100%)[
+  ```python
+  def asal_mi(sayi):
+      toplam = 0
+      for i in range(1, sayi + 1):
+          if sayi % i == 0:
+              toplam += 1
+      return toplam == 2
+
+  sayi = int(input("Bir sayı giriniz: "))
+  if asal_mi(sayi):
+      print("Asal Sayı")
+  else:
+      print("Asal Sayı Değil")
+  ```
+]
+
+#pagebreak()
+*Soru 10: Permütasyon Hesabı (Fonksiyon ile)*
+#kod-blok(width: 100%)[
+  ```python
+  def faktoriyel(sayi):
+      sonuc = 1
+      for i in range(1, sayi + 1):
+          sonuc *= i
+      return sonuc
+
+  def permutasyon(n, r):
+      return faktoriyel(n) // faktoriyel(n - r)
+
+  n = int(input("n değeri: "))
+  r = int(input("r değeri: "))
+  print(f"P({n}, {r}) = {permutasyon(n, r)}")
+  ```
+]
+
+*Soru 11: Fibonacci Sayıları (Fonksiyon ile)*
+#kod-blok(width: 100%)[
+  ```python
+  def fibonacci_yazdir(n):
+      a = 0
+      b = 1
+      while a < n:
+          print(a, end=" ")
+          temp = a
+          a = b
+          b = temp + b
+      print()
+
+  n = int(input("Üst sınır (n): "))
+  fibonacci_yazdir(n)
+  ```
+]
+
+*Soru 12: Mükemmel Sayı Kontrolü (Fonksiyon ile)*
+#kod-blok(width: 100%)[
+  ```python
+  def mukemmel_mi(sayi):
+      bolen_toplam = 0
+      for i in range(1, sayi):
+          if sayi % i == 0:
+              bolen_toplam += i
+      return sayi == bolen_toplam
+
+  sayi = int(input("Bir sayı giriniz: "))
+  if mukemmel_mi(sayi):
+      print("Mükemmel Sayı")
+  else:
+      print("Mükemmel Sayı Değil")
   ```
 ]

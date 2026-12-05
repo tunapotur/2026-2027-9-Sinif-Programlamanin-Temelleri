@@ -175,3 +175,80 @@ Tekler: [7, 9]
 ```
 ]
 )
+
+=== Önceki Bölümden Fonksiyonla Yeniden Çözülecek Uygulamalar
+
+Aşağıdaki sorular, *Bölüm 3 (Karar Yapıları ve Döngüler)* içindeki *Bölüm Kod Uygulamaları* başlığında yer alan *Soru 14–17* problemlerinin fonksiyon tanımlanarak yeniden çözülmesi için hazırlanmıştır.
+
+#grid(
+  columns: (sol-sutun, sag-sutun+0.15fr),
+  gutter: aralik,
+  align: hizala,
+  [
+    *Soru 9: Asal Sayı Kontrolü (Fonksiyon ile)*\
+#soru_bilgi[Bölüm 3 (Soru 14) + Bölüm 4 (Fonksiyon, `return`) · Zorluk: Orta]
+
+Bölüm 3'teki *Soru 14*'te yer alan asal sayı kontrolü problemini, `asal_mi(sayi)` fonksiyonu tanımlayarak yeniden çözün.
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Bir sayı giriniz: 7
+Asal Sayı
+```
+]
+)
+
+#grid(
+  columns: (sol-sutun, sag-sutun+0.15fr),
+  gutter: aralik,
+  align: hizala,
+  [
+    *Soru 10: Permütasyon Hesabı (Fonksiyon ile)*\
+#soru_bilgi[Bölüm 3 (Soru 15) + Bölüm 4 (Fonksiyon, `return`) · Zorluk: Orta]
+
+Bölüm 3'teki *Soru 15*'te yer alan permütasyon hesabı problemini, fonksiyon (`faktoriyel` / `permutasyon`) tanımlayarak yeniden çözün.
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
+```text
+n değeri: 5
+r değeri: 2
+P(5, 2) = 20
+```
+]
+)
+
+#grid(
+  columns: (sol-sutun, sag-sutun+0.15fr),
+  gutter: aralik,
+  align: hizala,
+  [
+    *Soru 11: Fibonacci Sayıları (Fonksiyon ile)*\
+#soru_bilgi[Bölüm 3 (Soru 16) + Bölüm 4 (Fonksiyon) · Zorluk: Orta]
+
+Bölüm 3'teki *Soru 16*'da yer alan Fibonacci sayılarını bulan kodu, `fibonacci_yazdir(n)` fonksiyonu tanımlayarak yeniden çözün.
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Üst sınır (n): 150
+0 1 1 2 3 5 8 13 21 34 55 89 144
+```
+]
+)
+
+#grid(
+  columns: (sol-sutun, sag-sutun+0.15fr),
+  gutter: aralik,
+  align: hizala,
+  [
+    *Soru 12: Mükemmel Sayı Kontrolü (Fonksiyon ile)*\
+#soru_bilgi[Bölüm 3 (Soru 17) + Bölüm 4 (Fonksiyon, `return`) · Zorluk: Orta]
+
+Bölüm 3'teki *Soru 17*'de yer alan mükemmel sayı kontrolü problemini, `mukemmel_mi(sayi)` fonksiyonu tanımlayarak yeniden çözün.
+  ],
+  output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Bir sayı giriniz: 6
+Mükemmel Sayı
+```
+]
+)
