@@ -11,6 +11,7 @@
 #kod-blok(width: 100%)[
   ```python
   tuketim = float(input("Aylık tüketim (kWh): "))
+
   if tuketim <= 150:
       birim = 1.50
   elif tuketim <= 300:
@@ -53,8 +54,10 @@
   ```python
   n = int(input("Faktöriyeli hesaplanacak sayı: "))
   faktoriyel = 1
+
   for i in range(1, n + 1):
       faktoriyel *= i
+
   print(f"{n}! = {faktoriyel}")
   ```
 ]
@@ -218,4 +221,77 @@
 
   print("Programdan çıkılıyor.")
   ```
+]
+
+
+
+*Soru 14: Asal Sayı Kontrolü*
+#kod-blok(width: 100%)[
+```python
+sayi = int(input("Bir sayı giriniz: "))
+toplam = 0
+
+for i in range(1, sayi + 1):
+    if sayi % i == 0:
+        toplam += 1
+
+if toplam == 2:
+    print("Asal Sayı")
+else:
+    print("Asal Sayı Değil")
+```
+]
+
+#pagebreak()
+*Soru 15 Permütasyon Hesabı Cevabı*
+
+#kod-blok(width: 100%)[
+```python
+n = int(input("n değeri: "))
+r = int(input("r değeri: "))
+fakt = 1
+bolum = 1
+
+for i in range(1, n + 1):
+    fakt *= i
+
+for j in range(1, n - r + 1):
+    bolum *= j
+
+print(f"P({n}, {r}) = {fakt // bolum}")
+```
+]
+
+*Soru 16: Fibonacci Sayıları Cevabı*
+#kod-blok(width: 100%)[
+```python
+n = int(input("Üst sınır (n): "))
+a = 0
+b = 1
+
+while a < n:
+    print(a, end=" ")
+    temp = a
+    a = b
+    b = temp + b
+
+print()
+```
+]
+
+*Soru 17 Mükemmel Sayı Kontrolü Cevabı*
+#kod-blok(width: 100%)[
+```python
+sayi = int(input("Bir sayı giriniz: "))
+bolen_toplam = 0
+
+for i in range(1, sayi):
+    if sayi % i == 0:
+        bolen_toplam += i
+
+if sayi == bolen_toplam:
+    print("Mükemmel Sayı")
+else:
+    print("Mükemmel Sayı Değil")
+```
 ]

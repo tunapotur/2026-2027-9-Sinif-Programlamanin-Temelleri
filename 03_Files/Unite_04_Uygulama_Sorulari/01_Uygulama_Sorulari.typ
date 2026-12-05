@@ -72,7 +72,7 @@ Yıl giriniz: 2024
     *Soru 4: Faktöriyel Hesaplama*\
 #soru_bilgi[Ünite 2 (Döngü Yapıları) · Konu: `for`, `range()`, `*=` · Zorluk: Kolay]
 
-Kullanıcıdan alınan pozitif tam sayının faktöriyelini ($n! = 1 times 2 times dots times n$) `for` döngüsü kullanarak hesaplayıp yazdırın.
+Kullanıcıdan alınan pozitif tam sayının faktöriyelini\ ($n! = 1 times 2 times dots times n$) `for` döngüsü kullanarak hesaplayıp yazdırın.
   ],
   output-box(title: "Örnek Ekran Çıktısı")[
 ```text
@@ -238,3 +238,77 @@ Programdan çıkılıyor.
 ```
 ]
 ]
+
+#[
+*Soru 14: Asal Sayı Kontrolü*\
+#soru_bilgi[Ünite 1 + 2 · Konu: `for`, `%`, sayaç, `if-else` · Zorluk: Orta]
+
+Kullanıcının girdiği pozitif tam sayının asal sayı olup olmadığını bulan programı yazın. Program, `i = 1`'den sayıya kadar tüm değerler için `sayi % i == 0` koşulunu kontrol ederek tam bölünenlerin adedini `toplam` değişkeninde saysın; `toplam == 2` ise `"Asal Sayı"`, aksi hâlde `"Asal Sayı Değil"` yazdırsın.
+
+#not_block()[Yalnızca 1'e ve kendisine bölünebilen, 1'den büyük tam sayılara asal sayı denir.]
+#output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Bir sayı giriniz: 7
+Asal Sayı
+
+Bir sayı giriniz: 12
+Asal Sayı Değil
+```
+]
+]
+
+#[
+*Soru 15: Permütasyon Hesabı*\
+#soru_bilgi[Ünite 2 (Döngü Yapıları) · Konu: `for`, `range()`, `*=`, `/` · Zorluk: Orta]
+
+Kullanıcıdan `n` ve `r` değerlerini alarak $P(n, r) = n! / (n - r)!$ permütasyonunu hesaplayan programı yazın. `n!` için `fakt`, `(n - r)!` için `bolum` değişkenlerini iki ayrı döngüyle hesaplayın ve `fakt / bolum` sonucunu ekrana yazdırın.
+#output-box(title: "Örnek Ekran Çıktısı")[
+```text
+n değeri: 5
+r değeri: 2
+P(5, 2) = 20
+```
+]
+]
+
+#grid(
+  columns: (50%, 1fr),
+  gutter: 10pt,
+  align: horizon,
+  image("../fibonacci.png"),
+  [
+*Soru 16: Fibonacci Sayıları*
+
+Kullanıcının girdiği `n` üst sınırına kadar *Fibonacci sayılarını* ekrana yazdıran programı yazınız. `a = 0`, `b = 1` ile başlayın; `a < n` koşulu sağlandığı sürece `a` değerini yazdırın ve `temp = a`, `a = b`, `b = temp + b` adımlarıyla seriyi üretin. Aşağıdaki görsel, Fibonacci sayılarıyla oluşturulan altın spiralin karelerini ve her karenin kenar uzunluğunu göstermektedir.
+
+#output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Üst sınır (n): 150
+0 1 1 2 3 5 8 13 21 34 55 89 144
+```
+]
+
+  ]
+)
+
+#[
+*Soru 17: Mükemmel Sayı Kontrolü*\
+#soru_bilgi[Ünite 1 + 2 · Konu: `for` / `while`, `%`, `+=`, `if-else` · Zorluk: Orta]
+
+Kullanıcının girdiği sayının mükemmel sayı olup olmadığını bulan programı yazın. (Kendisi hariç pozitif bölenlerinin toplamı kendisine eşit olan sayılara mükemmel sayı denir; `6 = 1 + 2 + 3` ve `28 = 1 + 2 + 4 + 7 + 14` örneklerindeki gibi.) `i = 1`'den `sayi - 1`'e kadar tüm değerleri kontrol edip tam bölünenleri `bolen_toplam` değişkeninde toplayın. `sayi == bolen_toplam` ise `"Mükemmel Sayı"`, aksi hâlde `"Mükemmel Sayı Değil"` yazdırın.
+
+#not_block(title: "Dikkat:")[
+  Toplama sayının *kendisi* dâhil edilmemelidir; aksi hâlde toplam her zaman sayıdan büyük olur ve hiçbir sayı mükemmel çıkmaz. Bu nedenle döngü `i < sayi` koşuluyla kurulur.
+]
+#output-box(title: "Örnek Ekran Çıktısı")[
+```text
+Bir sayı giriniz: 6
+Mükemmel Sayı
+
+Bir sayı giriniz: 12
+Mükemmel Sayı Değil
+```
+]
+]
+
+
