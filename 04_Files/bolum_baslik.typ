@@ -1,6 +1,6 @@
 #import "/02_Files/infografik_ortak.typ": *
 
-= Fonksiyon Tanımlama, Modüler Yapı ve İstisna Yönetimi
+= Modüler Programlama ve Veri Yönetimi
 
 #v(2pt)
 

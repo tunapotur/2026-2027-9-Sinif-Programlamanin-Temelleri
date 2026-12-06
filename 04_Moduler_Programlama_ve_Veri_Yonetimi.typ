@@ -9,7 +9,7 @@
 
 #include "04_Files/bolum_baslik.typ"
 
-// Unite 01 Moduler Yapi
+// Unite 01 Fonksiyon Tanımı ve Moduler Yapi
 #include "04_Files/Unite_01_Moduler_Yapi/01_kullanici_tanimli_fonksiyon.typ"
 #include "04_Files/Unite_01_Moduler_Yapi/02_fonksiyon_tanimlama_standartlari.typ"
 #include "04_Files/Unite_01_Moduler_Yapi/03_parametre_yonetimi_ve_veri_aktarimi.typ"
