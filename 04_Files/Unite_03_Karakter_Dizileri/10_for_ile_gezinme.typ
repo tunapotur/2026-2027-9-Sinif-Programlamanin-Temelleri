@@ -6,11 +6,11 @@
 
 === Karakter Dizileri Üzerinde for Döngüsü ile Gezinmek
 
-Karakter dizileri sıralı yapılar olduğu için `for` döngüsüyle baştan sona kadar karakter karakter gezilebilir. `for karakter in metin:` yazımında döngü değişkeni her turda metindeki sıradaki karakteri alır. Yalnızca karakterlerin değeri gerektiğinde bu doğrudan gezinme biçimi en sade ve okunaklı yöntemdir.
+Karakter dizileri sıralı yapılar olduğu için `for` döngüsüyle baştan sona kadar karakter karakter gezilebilir. `for karakter in metin:` yazımında döngü değişkeni her turda metindeki sıradaki karakteri alır.
 
-Karakterle birlikte indeks numarası da gerekiyorsa `range(len(metin))` kullanılabilir. Bu yapı `0` ile `len(metin) - 1` arasındaki indeksleri üretir; karaktere `metin[indeks]` ile ulaşılır. Döngü içinde sayaç tutmak, belirli karakterleri saymak veya koşula uyan karakterlerden yeni metin oluşturmak mümkündür.
+Karakterle birlikte indeks numarası da gerekiyorsa `range(len(metin))` kullanılabilir. Bu yapı `0` ile `len(metin) - 1` arasındaki indeksleri üretir; karaktere `metin[indeks]` ile ulaşılır.
 
-#kod-cikti(baslik: "Doğrudan ve İndeks Kullanarak Gezinme", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Doğrudan ve İndeks Kullanarak Gezinme", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 kelime = "KOD"
 

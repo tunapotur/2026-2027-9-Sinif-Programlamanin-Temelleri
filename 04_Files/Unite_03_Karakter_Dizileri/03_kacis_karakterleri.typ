@@ -13,7 +13,7 @@ Karakter dizilerinde ters eğik çizgi (`\`), kendisinden sonra gelen karaktere 
 - *`\\`:* Metnin içinde tek bir `\` karakteri gösterir. Dosya yollarında özellikle önemlidir.
 - *`\'` ve `\"`:* Tırnak işaretinin karakter dizisini sonlandırmadan metnin içinde yer almasını sağlar.
 
-#kod-cikti(baslik: "Kaçış Karakterlerinin Ekrana Etkisi", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Kaçış Karakterlerinin Ekrana Etkisi", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("Ad: Ece\nSınıf: 9-A")
 print("Ders\tNot\nMatematik\t90")

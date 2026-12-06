@@ -6,11 +6,9 @@
 
 === casefold() ile Karşılaştırmaya Uygun Metin Normalizasyonu
 
-`casefold()` metodu, bir karakter dizisini Unicode kurallarına göre *büyük/küçük harften bağımsız karşılaştırmaya* uygun hâle getirir. `lower()` çoğunlukla metni kullanıcıya küçük harfli biçimde göstermek için kullanılırken `casefold()` iki metnin harf biçiminden bağımsız olarak eşleşip eşleşmediğini denetlemek için tercih edilir. Her iki metot da yeni karakter dizisi döndürür ve özgün metni değiştirmez.
+`casefold()`, `lower()` metodundan daha güçlü dönüşümler uygular. Örneğin Almancadaki `ß` harfinin casefold karşılığı `ss` olduğundan `"Straße"` ile `"STRASSE"` bu yöntemle eşleşir; yalnızca `lower()` kullanıldığında eşleşmez.
 
-`casefold()`, `lower()` metodundan daha güçlü dönüşümler uygular. Bazı karakterleri yalnızca küçültmekle kalmaz, karşılaştırma için birden fazla karaktere dönüştürebilir. Örneğin Almancadaki `ß` harfinin casefold karşılığı `ss` olduğundan `"Straße"` ile `"STRASSE"` bu yöntemle eşleşir; yalnızca `lower()` kullanıldığında eşleşmez.
-
-#kod-cikti(baslik: "lower() ve casefold() Arasındaki Fark", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: [lower() ve casefold() Arasındaki Fark], columns: (35.7em, auto), baslik-yeri: "sol")[
 ```python
 birinci = "Straße"
 ikinci = "STRASSE"
@@ -33,33 +31,11 @@ casefold eşitliği: True
 ```
 ]
 
-Kullanıcı girişlerini karşılaştırırken `casefold()` tek başına boşlukları temizlemez. Bu nedenle önce `strip()` ile baş ve sondaki istenmeyen boşlukları kaldırmak, ardından `casefold()` uygulamak çoğunlukla gerekir. Aynı normalizasyon adımları karşılaştırılan iki tarafa da uygulanmalıdır.
-
-#kod-cikti(baslik: "Kullanıcı Girişini Normalize Ederek Karşılaştırma", columns: (30em, auto), baslik-yeri: "sag")[
-```python
-kayitli = "Python"
-giris = "  pYTHON  "
-normal = giris.strip().casefold()
-
-print("Yalnızca casefold:", repr(giris.casefold()))
-print("strip + casefold:", repr(normal))
-print("Eşleşti:", normal == kayitli.strip().casefold())
-print("Özgün giriş:", repr(giris))
-```
-][
-```text
-Yalnızca casefold: '  python  '
-strip + casefold: 'python'
-Eşleşti: True
-Özgün giriş: '  pYTHON  '
-```
-]
-
 `casefold()` Türkçe dil kurallarını veya bilgisayarın yerel ayarını otomatik olarak uygulamaz. Python'da `I` ve `i` harflerinin casefold karşılığı `i`, `ı` harfininki `ı` olur. `İ` harfi ise `i` ile birleştirici nokta (U+0307) içeren iki kod noktasına dönüşür; dolayısıyla tek başına `i` karakterine eşit olmaz. Bu bir hata değil, Unicode'un dilden bağımsız genel eşleştirme davranışıdır.
 
 Türkçe `I/i/İ/ı` eşleştirmelerinde beklenen sonuç uygulamaya göre değişebilir. Türkçe ad, il veya özel kodları karşılaştırırken test verileriyle davranışı doğrulamak; gerektiğinde açık bir Türkçe dönüşüm tablosu ya da yerel ayar destekleyen uygun bir kütüphane kullanmak gerekir. `casefold()` ayrıca aksanları silmez, boşlukları temizlemez ve metni ekran için biçimlendirme aracı değildir.
 
-#kod-cikti(baslik: "Türkçe I/i/İ/ı Davranışını İnceleme", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Türkçe I/i/İ/ı Davranışını İnceleme", columns: (32em, auto), baslik-yeri: "sol")[
 ```python
 print("I:", ascii("I".casefold()))
 print("i:", ascii("i".casefold()))

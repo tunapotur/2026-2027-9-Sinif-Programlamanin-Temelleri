@@ -16,7 +16,7 @@ Karakter dizileri değiştirilemez olduğu için `replace()`, `upper()` ve `stri
 
 Her iki yöntemde de sayısal değer için `str()` yazmak gerekmez. f-string içindeki `{puan:.1f}` gibi bir biçim belirteci, ondalık sayının virgülden sonra bir basamakla gösterilmesini sağlar.
 
-#kod-cikti(baslik: "format() ve f-string", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "format() ve f-string", columns: (31em, auto), baslik-yeri: "sag")[
 ```python
 ad = "Ece"
 sinif = "9-A"
@@ -25,6 +25,7 @@ puan = 92.5
 metin = "Öğrenci: {}, Sınıf: {}, Puan: {}".format(
     ad, sinif, puan
 )
+
 print(metin)
 print(f"Öğrenci: {ad}, Sınıf: {sinif}, Puan: {puan}")
 print(f"Yıl sonu ortalaması: {puan:.1f}")
@@ -43,7 +44,7 @@ Yıl sonu ortalaması: 92.5
 
 Sayısal değerlerde kullanmadan önce `str()` dönüşümü yapılmalıdır. Negatif işaret de toplam genişlikte bir karakter sayılır ve sıfırlar işaretten sonra eklenir.
 
-#kod-cikti(baslik: "Numaraları Sıfırla Tamamlama", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Numaraları Sıfırla Tamamlama", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 siparis_no = "42"
 
@@ -65,31 +66,29 @@ print(str(125).zfill(6))
 
 ==== replace() Metodu
 
-`replace(eski, yeni)` metodu, metindeki `eski` alt metnin tüm geçtiği yerleri `yeni` ifadeyle değiştirerek yeni bir metin döndürür. Üçüncü argüman olarak bir sayı verilirse yalnızca soldan itibaren belirtilen adet kadar eşleşme değiştirilir.
+`replace(eski, yeni)` metodu, metindeki `eski` alt metnin tüm geçtiği yerleri `yeni` ifadeyle değiştirerek yeni bir metin döndürür. Üçüncü argüman olarak bir sayı verilirse yalnızca soldan itibaren belirtilen adet kadar eşleşme değiştirilir. Eski ifade bulunamazsa hata oluşmaz; metnin aynısı döndürülür.
 
-Arama büyük/küçük harfe duyarlıdır. Eski ifade bulunamazsa hata oluşmaz; metnin aynısı döndürülür.
-
-#kod-cikti(baslik: "Alt Metin Değiştirme", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Alt Metin Değiştirme", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 metin = "mavi kalem, mavi defter"
 
 print(metin.replace("mavi", "kırmızı"))
 print(metin.replace("mavi", "kırmızı", 1))
 print("Orijinal:", metin)
-print("Bulunmayan ifade:", metin.replace("siyah", "yeşil"))
+print("Olmayan ifade:", metin.replace("siyah", "yeşil"))
 ```
 ][
 ```text
 kırmızı kalem, kırmızı defter
 kırmızı kalem, mavi defter
 Orijinal: mavi kalem, mavi defter
-Bulunmayan ifade: mavi kalem, mavi defter
+Olmayan ifade: mavi kalem, mavi defter
 ```
 ]
 
 ==== find() ve index() Metotları
 
-`find(aranan)` ve `index(aranan)` metotları, aranan karakterin veya alt metnin *ilk geçtiği konumun başlangıç indeksini* döndürür. İkisi de bulma durumunda aynı indeksi verir; temel farkları aranan ifade bulunamadığında ortaya çıkar.
+`find(aranan)` ve `index(aranan)` metotları, aranan karakterin veya alt metnin *ilk geçtiği konumun başlangıç indeksini* döndürür. İkisi de bulma durumunda aynı indeksi verir.
 
 `find()` bulamadığında `-1` döndürür ve program hata vermeden devam edebilir. `index()` ise bulamadığında `ValueError: substring not found` istisnası oluşturur. Bu nedenle bulunmama ihtimali varsa `find()` sonucunu `-1` için denetlemek veya `index()` çağrısını `try-except` ile korumak gerekir.
 
@@ -131,6 +130,7 @@ print("-".join(harfler))
 print(" ".join(kelimeler))
 print(", ".join(meyveler))
 print("".join(["2026", "12", "06"]))
+print("/".join(["06", "12", "2026"]))
 ```
 ][
 ```text
@@ -138,6 +138,7 @@ P-Y-T-H-O-N
 Python ile kodlama
 Elma, Armut, Muz
 20261206
+06/12/2026
 ```
 ]
 
@@ -173,7 +174,7 @@ print(tarih.split("-", 1))
 
 Bu metotlara isteğe bağlı bir karakter grubu da verilebilir; böylece boşluk yerine belirtilen karakterler uçlardan temizlenir. Aşağıdaki örnekte `repr()`, kalan boşlukların tırnak içinde görülmesini sağlamak için kullanılmıştır.
 
-#kod-cikti(baslik: "Baş ve Sondaki Boşlukları Temizleme", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Baş ve Sondaki Boşlukları Temizleme", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 ham = "   Python   "
 
@@ -209,7 +210,6 @@ print(sehir.lower())
 print(cevap.lower() == "evet")
 print("i harfinin büyüğü:", "i".upper())
 print("I harfinin küçüğü:", "I".lower())
-print("Orijinal:", sehir)
 ```
 ][
 ```text
@@ -218,7 +218,6 @@ print("Orijinal:", sehir)
 True
 i harfinin büyüğü: I
 I harfinin küçüğü: i
-Orijinal: Çanakkale
 ```
 ]
 
@@ -228,23 +227,17 @@ Orijinal: Çanakkale
 
 Bu iki metodun kapsamı farklıdır: `title()` her kelimeye ayrı ayrı uygulanırken `capitalize()` metnin tamamını tek bir cümle gibi ele alır.
 
-#kod-cikti(baslik: "Başlık ve Cümle Biçimi", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Başlık ve Cümle Biçimi", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
-ad_soyad = "ece yılmaz"
 ders = "bilişim teknolojileri"
-mesaj = "MERHABA DÜNYA"
 
-print(ad_soyad.title())
 print(ders.title())
 print(ders.capitalize())
-print(mesaj.capitalize())
 ```
 ][
 ```text
-Ece Yılmaz
 Bilişim Teknolojileri
 Bilişim teknolojileri
-Merhaba dünya
 ```
 ]
 
@@ -254,7 +247,7 @@ Merhaba dünya
 
 Rakamlar ve boşluklar gibi büyük/küçük harf özelliği olmayan karakterler sonucu tek başına belirlemez. Ancak sonucun `True` olabilmesi için metinde en az bir harf bulunmalı ve bütün harfler ilgili koşulu sağlamalıdır.
 
-#kod-cikti(baslik: "Harf Biçimi Kontrolleri", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Harf Biçimi Kontrolleri", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("PYTHON".isupper())
 print("Python".isupper())
@@ -284,7 +277,7 @@ False
 
 Bu metotlar boş karakter dizisinde `False` döndürür. Türkçe harfler Unicode karakterleri olarak tanındığı için `"Çiğdem".isalpha()` sonucu `True` olur. Yine de `isdigit()` sonucunun `True` olması, metnin ondalık sayı olduğu anlamına gelmez; örneğin `"12.5"` nokta içerdiği için `False` verir.
 
-#kod-cikti(baslik: "Harf ve Rakam Kontrolleri", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Harf ve Rakam Kontrolleri", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("Çiğdem".isalpha())
 print("Python 3".isalpha())
@@ -308,11 +301,9 @@ Boş metin: False
 
 ==== isspace() Metodu
 
-`isspace()` metodu, boş olmayan bir karakter dizisinin tamamının boşluk türündeki karakterlerden oluşup oluşmadığını denetler. Normal boşluğun yanında sekme (`\t`) ve satır sonu (`\n`) karakterleri de boşluk olarak kabul edilir.
+`isspace()` metodu, boş olmayan bir karakter dizisinin tamamının boşluk türündeki karakterlerden oluşup oluşmadığını denetler. Normal boşluğun yanında sekme (`\t`) ve satır sonu (`\n`) karakterleri de boşluk olarak kabul edilir.Metinde tek bir harf veya rakam varsa sonuç `False` olur. Boş karakter dizisinde hiçbir boşluk karakteri bulunmadığı için `"".isspace()` da `False` döndürür.
 
-Metinde tek bir harf veya rakam varsa sonuç `False` olur. Boş karakter dizisinde hiçbir boşluk karakteri bulunmadığı için `"".isspace()` da `False` döndürür.
-
-#kod-cikti(baslik: "Boşluk Karakteri Kontrolü", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Boşluk Karakteri Kontrolü", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("   ".isspace())
 print(" \t\n".isspace())
@@ -330,9 +321,7 @@ False
 
 ==== center(), ljust() ve rjust() Metotları
 
-`center(genislik)` metni ortalar, `ljust(genislik)` sola, `rjust(genislik)` ise sağa hizalar. Belirtilen genişliğe ulaşmak için boş kalan yerlere varsayılan olarak boşluk eklenir; isteğe bağlı ikinci argümanla tek karakterlik farklı bir doldurma işareti seçilebilir.
-
-Bu metotlar menü ve tablo görünümlü çıktılar hazırlamayı kolaylaştırır. Verilen genişlik metnin uzunluğundan küçük veya ona eşitse metin aynen döndürülür.
+`center(genislik)` metni ortalar, `ljust(genislik)` sola, `rjust(genislik)` ise sağa hizalar. Belirtilen genişliğe ulaşmak için boş kalan yerlere varsayılan olarak boşluk eklenir; isteğe bağlı ikinci argümanla tek karakterlik farklı bir doldurma işareti seçilebilir. Bu metotlar menü ve tablo görünümlü çıktılar hazırlamayı kolaylaştırır. Verilen genişlik metnin uzunluğundan küçük veya ona eşitse metin aynen döndürülür.
 
 #kod-cikti(baslik: "Metni Hizalama ve Doldurma", columns: (30em, auto), baslik-yeri: "sag")[
 ```python
@@ -360,7 +349,7 @@ Python
 
 Sayım, çakışmayan eşleşmeler üzerinden yapılır. İsteğe bağlı başlangıç ve bitiş indeksleri verilerek yalnızca metnin belirli bir bölümünde sayım yapılabilir.
 
-#kod-cikti(baslik: "Karakter ve Alt Metin Sayma", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Karakter ve Alt Metin Sayma", columns: (32em, auto), baslik-yeri: "sol")[
 ```python
 metin = "programlama"
 
@@ -386,7 +375,7 @@ aaaa içinde aa: 2
 
 Dosya uzantısı, ürün kodu öneki veya metnin başlığı kontrol edilirken kullanışlıdırlar. Kontroller büyük/küçük harfe duyarlıdır; `".PY"` ile `".py"` aynı kabul edilmez.
 
-#kod-cikti(baslik: "Başlangıç ve Bitiş Kontrolü", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Başlangıç ve Bitiş Kontrolü", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 dosya = "odev.py"
 

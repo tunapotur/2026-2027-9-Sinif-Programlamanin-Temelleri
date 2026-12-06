@@ -13,21 +13,31 @@ Yakalanmayan bir `IndexError`, programın o satırda durmasına neden olur. Hata
 #kod-cikti(baslik: "Geçersiz İndeksin Yakalanması", columns: (30em, auto), baslik-yeri: "sag")[
 ```python
 kelime = "OKUL"
-print("Uzunluk:", len(kelime))
-print("Geçerli son indeks:", kelime[3])
+print("Kelime:", kelime, "| Uzunluk:", len(kelime))
+print("Geçerli pozitif indeksler: 0 -", len(kelime) - 1)
 
-try:
-    print(kelime[4])
-except IndexError as hata:
-    print(type(hata).__name__ + ":", hata)
+while True:
+    try:
+        indeks = int(input("İndeks giriniz: "))
+        print("Seçilen karakter:", kelime[indeks])
+        break
+    except IndexError as hata:
+        print(type(hata).__name__ + ":", hata)
+    except ValueError:
+        print("Lütfen tam sayı giriniz.")
 
+print("Son karakter:", kelime[-1])
 print("Program çalışmaya devam ediyor.")
 ```
 ][
 ```text
-Uzunluk: 4
-Geçerli son indeks: L
+Kelime: OKUL | Uzunluk: 4
+Geçerli pozitif indeksler: 0 - 3
+İndeks giriniz: 4
 IndexError: string index out of range
+İndeks giriniz: 2
+Seçilen karakter: U
+Son karakter: L
 Program çalışmaya devam ediyor.
 ```
 ]

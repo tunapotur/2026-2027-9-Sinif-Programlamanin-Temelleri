@@ -10,10 +10,9 @@ Karakter dizilerinde `==` operatörü iki metnin aynı karakterleri aynı sırad
 
 `<`, `>`, `<=` ve `>=` operatörleri metinleri *sözlük sırasına benzer biçimde*, ancak doğrudan *Unicode kod noktalarına* göre karşılaştırır. Önce ilk karakterler karşılaştırılır; farklı oldukları ilk konum sonucu belirler. Bir metin diğerinin başlangıcıyla aynıysa daha kısa olan metin küçük kabul edilir. Bu sıralama Türkçe alfabeye veya bilgisayarın dil ayarına göre yapılan özel bir alfabetik sıralama değildir.
 
-#kod-cikti(baslik: "Eşitlik ve Sözlük Sırası Karşılaştırması", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Eşitlik ve Sözlük Sırası Karşılaştırması", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("elma" == "elma")
-print("elma" != "armut")
 print("armut" < "elma")
 print("kar" < "karma")
 print("Python" == "python")
@@ -24,15 +23,14 @@ print("5" == 5)
 True
 True
 True
-True
 False
 False
 ```
 ]
 
-Her karakterin Unicode sisteminde sayısal bir kod noktası vardır ve `ord(karakter)` fonksiyonu bu değeri verir. Büyük harflerle küçük harflerin kod noktaları farklı olduğu için sıralama sonuçları bazen günlük alfabe beklentisinden uzaklaşabilir. Örneğin temel Latin karakterlerinde büyük `A` kodu `65`, küçük `a` kodu `97` olduğundan `"a" > "A"` sonucu `True` olur.
+Her karakterin Unicode sisteminde sayısal bir kod noktası vardır ve `ord(karakter)` fonksiyonu bu değeri verir. Büyük harflerle küçük harflerin kod noktaları farklı olduğu için sıralama sonuçları bazen günlük alfabe beklentisinden uzaklaşabilir. Örneğin temel Latin karakterlerinde büyük `A` kodu `65`, küçük `a` kodu `97` olduğundan\ `"a" > "A"` sonucu `True` olur.
 
-#kod-cikti(baslik: "Unicode Kod Noktalarının Karşılaştırmaya Etkisi", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Unicode Kod Noktalarının Karşılaştırmaya Etkisi", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("A ve a kodları:", ord("A"), ord("a"))
 print("a > A:", "a" > "A")
@@ -52,7 +50,7 @@ araba < armut: True
 
 Sayı görünümlü metinlerde karşılaştırma sayısal büyüklüğe göre yapılmaz. `"10" < "2"` ifadesinde önce `'1'` ile `'2'` karakterleri karşılaştırıldığı için sonuç `True` olur. Amaç sayısal büyüklüğü karşılaştırmaksa metinler önce `int()` veya `float()` ile uygun sayı türüne dönüştürülmelidir.
 
-#kod-cikti(baslik: "Sayısal Metin Tuzağı", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Sayısal Metin Tuzağı", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("Metin olarak:", "10" < "2")
 print("Sayı olarak:", 10 < 2)
@@ -70,7 +68,7 @@ Kullanıcıdan alınan metinleri karşılaştırmadan önce çoğunlukla *normal
 
 Python'ın `lower()` ve `casefold()` dönüşümleri Türkçe yerel ayarını otomatik uygulamaz. `I` harfi `i` harfine dönüşürken `ı` harfi `ı` olarak kalır; `İ` harfinin dönüşümünde ise `i` ile birleştirici nokta (U+0307) oluşur. Bu nedenle Türkçe `I/i/İ/ı` eşleştirmelerinde sonuçları test etmek ve gerekiyorsa uygulamaya özel bir dönüşüm kuralı kullanmak gerekir.
 
-#kod-cikti(baslik: "Normalize Ederek Karşılaştırma ve Türkçe Harf Sınırı", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: [Normalize Ederek Karşılaştırma ve\ Türkçe Harf Sınırı], columns: (30em, auto), baslik-yeri: "sag")[
 ```python
 kayitli = "Python"
 giris = "  pYTHON  "

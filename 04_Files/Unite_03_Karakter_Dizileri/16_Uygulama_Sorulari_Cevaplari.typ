@@ -58,6 +58,7 @@ print("a harflerinin indeksleri:", ", ".join(a_indeksleri))
 ```
 ]
 
+#block(breakable: false)[
 *Soru 5: Metni Temizleme ve Yeniden Birleştirme*
 #kod-blok(width: 100%)[
 ```python
@@ -70,6 +71,7 @@ print("Kelime sayısı:", len(kelimeler))
 print("Boşlukla:", " ".join(kelimeler))
 print("Tireyle:", "-".join(kelimeler))
 ```
+]
 ]
 
 *Soru 6: Kayıt Verisi İçerik Kontrolü*
@@ -131,6 +133,7 @@ for dosya in dosyalar:
 ```
 ]
 
+#block(breakable: false)[
 *Soru 10: Kapsamlı Metin Analizi Raporu*
 #kod-blok(width: 100%)[
 ```python
@@ -158,6 +161,7 @@ print("a harfi sayısı:", kucuk.count("a"))
 print("Ters metin:", kucuk[::-1])
 print("Palindrom mu:", palindrom)
 ```
+]
 ]
 
 *Soru 11: Metin Sıralaması ve Normalize Kullanıcı Karşılaştırması*

@@ -45,7 +45,3 @@ Erişilen değerin türü: <class 'str'>
 ]
 
 Boşluk ve noktalama işaretleri de karakter dizisinin elemanı olduğu için indeks hesabına dâhildir. Örneğin `"A B"` metninde `0`. indeks `A`, `1`. indeks boşluk, `2`. indeks ise `B` karakteridir.
-
-#not_block(title: "İpucu:")[
-  `n` karakterli bir metinde pozitif indeks aralığı `0` ile `n - 1`, negatif indeks aralığı ise `-n` ile `-1` arasındadır. İlk karaktere `metin[-n]`, son karaktere `metin[-1]` ile ulaşılır.
-]

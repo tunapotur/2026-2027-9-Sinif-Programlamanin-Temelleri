@@ -6,9 +6,9 @@
 
 === Karakter Dizilerini Birleştirmek ve Tekrarlamak (+ ve \* Operatörleri)
 
-`+` operatörü iki karakter dizisini uç uca ekleyerek yeni bir karakter dizisi oluşturur. Birleştirilecek her iki değer de `str` türünde olmalıdır; sayı ve metin doğrudan `+` ile kullanılamaz. Sayısal bir değeri metne eklemek için önce `str()` ile dönüştürmek veya f-string kullanmak gerekir.
+`+` operatörü iki karakter dizisini uç uca ekleyerek yeni bir karakter dizisi oluşturur.
 
-`*` operatörü ise bir karakter dizisini belirtilen tam sayı kadar art arda tekrarlar. Çarpan `0` veya negatif bir tam sayı olduğunda sonuç boş karakter dizisi olur. Bu işlem ayraç çizgileri, desenler ve tekrarlanan kısa metinler oluşturmak için kullanışlıdır. Her iki işlem de asıl metinleri değiştirmeden yeni metin üretir.
+`*` operatörü ise bir karakter dizisini belirtilen tam sayı kadar art arda tekrarlar. Bu işlem ayraç çizgileri, desenler ve tekrarlanan kısa metinler oluşturmak için kullanışlıdır.
 
 #kod-cikti(baslik: "Birleştirme ve Tekrarlama", columns: (30em, auto), baslik-yeri: "sag")[
 ```python
@@ -36,10 +36,4 @@ Puan: 95
 Puan: 95
 Sıfır tekrarın uzunluğu: 0
 ```
-]
-
-Birleştirmede boşluklar otomatik eklenmez. `ad + soyad` ifadesi `"AdaYılmaz"` sonucunu verdiği için araya gereken boşluk, tire veya başka ayraçlar açıkça yazılmalıdır. Ayrıca tekrar sayısı ondalık olamaz; `"A" * 2.5` ifadesi `TypeError` üretir.
-
-#not_block(title: "Tür Kontrolü:")[
-  `"Yaş: " + 15` ifadesi çalışmaz. Doğru kullanım `"Yaş: " + str(15)` veya `f"Yaş: {15}"` biçimindedir.
 ]

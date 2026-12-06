@@ -10,7 +10,7 @@ Tek tırnak ve çift tırnak aynı işi yapar; ikisi de `str` türünde bir değ
 
 Üç tırnak (`'''...'''` veya `"""..."""`) ise birden fazla satıra yayılan metinleri oluşturmak için kullanılır. Kodda basılan Enter tuşu, karakter dizisinin içindeki satır sonu olarak korunur. Bu yapı; çok satırlı açıklamalar, adresler ve hazır metin şablonları için uygundur.
 
-#kod-cikti(baslik: "Tek, Çift ve Üç Tırnak Örnekleri", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Tek, Çift ve Üç Tırnak Örnekleri", columns: (29em, auto), baslik-yeri: "sag")[
 ```python
 mesaj1 = 'Python öğreniyorum.'
 mesaj2 = "Ayşe'nin defteri"
@@ -21,9 +21,12 @@ print(mesaj2)
 print(mesaj3)
 
 adres = """Atatürk Mahallesi
-Cumhuriyet Caddesi No: 15
-Çankaya / Ankara"""
+Cumhuriyet Caddesi No: 15"""
 print(adres)
+
+duyuru = '''Yarınki "Kodlama" dersi
+saat 10:00'da başlayacaktır.'''
+print(duyuru)
 ```
 ][
 ```text
@@ -32,7 +35,8 @@ Ayşe'nin defteri
 Öğretmen, "Ödevleri kontrol edin." dedi.
 Atatürk Mahallesi
 Cumhuriyet Caddesi No: 15
-Çankaya / Ankara
+Yarınki "Kodlama" dersi
+saat 10:00'da başlayacaktır.
 ```
 ]
 

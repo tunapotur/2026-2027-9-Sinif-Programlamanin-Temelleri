@@ -35,7 +35,7 @@
   ]
 }
 
-#let kod-blok(body, ilk-satir: 1, satir-no: true, width: auto) = {
+#let kod-blok(body, ilk-satir: 1, satir-no: true, width: auto, boyut: 8pt) = {
   // Satır numaralandırma (kapatılabilir, başlangıç değeri ayarlanabilir)
   show raw.line: it => {
     if satir-no {
@@ -58,6 +58,7 @@
     width: width,
     breakable: false,
   )
+  show raw.where(block: true): set text(size: boyut)
 
   body
 }

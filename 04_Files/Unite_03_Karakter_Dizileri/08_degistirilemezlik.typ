@@ -33,8 +33,8 @@ Eski metin: DENİZ
 ```
 ]
 
-`replace()`, `upper()` ve `strip()` gibi metotlar da asıl metni yerinde değiştirmez. Bu nedenle `metin.upper()` yazıp sonucu kullanmamak yeterli değildir; sonuç `yeni_metin = metin.upper()` veya `metin = metin.upper()` biçiminde alınmalıdır.
+`replace()`, `upper()` ve `strip()` gibi metotlar da asıl metni yerinde değiştirmez. `metin = metin.upper()` ile üretilen yeni değer aynı değişkene atanabilir ya da `yeni_metin = metin.upper()` ile yeni bir değişkende saklanabilir.
 
 #not_block(title: "Temel Kural:")[
-  Karakter dizisinin bir bölümünü doğrudan değiştiremezsiniz; ancak eski metnin istenen parçalarını kullanarak yeni bir metin oluşturabilirsiniz.
+  Karakter dizileri değiştirilemez olduğu için eski metnin istenen parçaları kullanılarak yeni bir metin oluşturulabilir ya da aynı değişkene bu yeni metin atanabilir.
 ]

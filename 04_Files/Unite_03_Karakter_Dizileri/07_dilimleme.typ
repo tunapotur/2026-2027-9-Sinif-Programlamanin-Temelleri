@@ -10,7 +10,7 @@ Bir karakter dizisinden tek karakter yerine belirli bir aralıktaki karakterleri
 
 Başlangıç boş bırakılırsa dilim baştan, bitiş boş bırakılırsa sona kadar alınır. Pozitif adım soldan sağa, negatif adım sağdan sola ilerler. `metin[::-1]` ifadesi bu nedenle metnin tersini üretir. Dilimleme asıl karakter dizisini değiştirmez; seçilen karakterlerden yeni bir karakter dizisi oluşturur.
 
-#kod-cikti(baslik: "Dilimleme Örnekleri", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Dilimleme Örnekleri", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 metin = "PROGRAMLAMA"
 

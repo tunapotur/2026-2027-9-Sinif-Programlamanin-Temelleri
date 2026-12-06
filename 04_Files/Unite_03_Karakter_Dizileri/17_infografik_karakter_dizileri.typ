@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 138pt, 120pt, 1fr, 94pt, 118pt, auto),
+  (auto, 138pt, 122pt, 1fr, 96pt, 113pt, auto),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
@@ -21,7 +21,7 @@
       #kodblok(c: c_mavi, boy: 7.2pt,
         "s = \"Bilişim\"",
         "len(s)       # 7",
-        "\"şi\" in s  # True",
+        "\"şi\" in s    # True",
       )
     ]),
     kart(c_yesil, [Pozitif ve Negatif İndeks], ikon_: daire(2, c_yesil.main, r: 7pt), [
@@ -49,7 +49,7 @@
     columns: (1fr, 1fr, 1fr), column-gutter: 6pt,
     kart(c_kirmizi, [Immutable: Karakter Atanamaz], [
       `s[0] = "A"` ifadesi `TypeError` verir. Dilim ve birleştirmeyle *yeni metin* oluşturulur.
-      #kodblok(c: c_kirmizi, boy: 7.2pt,
+      #kodblok(c: c_kirmizi, boy: 7pt,
         "ad = \"DENİZ\"",
         "yeni = \"C\" + ad[1:]  # CENİZ",
       )
@@ -74,25 +74,28 @@
   bolum(3, [Karakter Metotları ve Karşılaştırma], ipucu: [Dönüşümler yeni metin döndürür; asıl metin korunur], grid(
     columns: (1fr, 1.05fr, 1.05fr), column-gutter: 6pt,
     kart(c_mor, [Biçimlendirme ve Hizalama], [
-      - *Şablon:* #kod("format()", c: c_mor, boy: 7.3pt) ve #kod("f\"{deger}\"", c: c_mor, boy: 7.3pt)
-      - *Basamak:* #kod("zfill(n)", c: c_mor, boy: 7.3pt) sola sıfır ekler.
-      - *Hizalama:* #kod("center()", c: c_mor, boy: 7.3pt), #kod("ljust()", c: c_mor, boy: 7.3pt), #kod("rjust()", c: c_mor, boy: 7.3pt)
-      - *Harf biçimi:* #kod("upper()", c: c_mor, boy: 7.3pt), #kod("lower()", c: c_mor, boy: 7.3pt), #kod("title()", c: c_mor, boy: 7.3pt), #kod("capitalize()", c: c_mor, boy: 7.3pt)
-      - *Eşleştirme:* #kod("casefold()", c: c_mor, boy: 7.2pt)
+      #set text(size: 7pt)
+      - *Şablon:* #kod("format()", c: c_mor, boy: 7pt) ve #kod("f\"{deger}\"", c: c_mor, boy: 7pt)
+      - *Basamak:* #kod("zfill(n)", c: c_mor, boy: 7pt) sola sıfır ekler.
+      - *Hizalama:* #kod("center()", c: c_mor, boy: 7pt), #kod("ljust()", c: c_mor, boy: 7pt), #kod("rjust()", c: c_mor, boy: 7pt)
+      - *Harf biçimi:* #kod("upper()", c: c_mor, boy: 7pt), #kod("lower()", c: c_mor, boy: 7pt), #kod("title()", c: c_mor, boy: 7pt), #kod("capitalize()", c: c_mor, boy: 7pt)
+      - *Eşleştirme:* #kod("casefold()", c: c_mor, boy: 7pt)
     ]),
     kart(c_yesil, [Temizleme, Bölme ve Birleştirme], [
-      - *Değiştir:* #kod("replace(eski,yeni)", c: c_yesil, boy: 7.1pt)
-      - *Uçları temizle:* #kod("strip()", c: c_yesil, boy: 7.3pt), #kod("lstrip()", c: c_yesil, boy: 7.3pt), #kod("rstrip()", c: c_yesil, boy: 7.3pt)
-      - *Metin → liste:* #kod("split(ayraç)", c: c_yesil, boy: 7.3pt)
-      - *Satırlar:* #kod("splitlines()", c: c_yesil, boy: 7.2pt)
-      - *Liste → metin:* #kod("ayraç.join(liste)", c: c_yesil, boy: 7.2pt)
-      - *Önek/sonek:* #kod("removeprefix()", c: c_yesil, boy: 7.1pt), #kod("removesuffix()", c: c_yesil, boy: 7.1pt)
+      #set text(size: 7pt)
+      - *Değiştir:* #kod("replace(eski,yeni)", c: c_yesil, boy: 7pt)
+      - *Uçları temizle:* #kod("strip()", c: c_yesil, boy: 7pt), #kod("lstrip()", c: c_yesil, boy: 7pt), #kod("rstrip()", c: c_yesil, boy: 7pt)
+      - *Metin → liste:* #kod("split(ayraç)", c: c_yesil, boy: 7pt)
+      - *Satırlar:* #kod("splitlines()", c: c_yesil, boy: 7pt)
+      - *Liste → metin:* #kod("ayraç.join(liste)", c: c_yesil, boy: 7pt)
+      - *Önek/sonek:* #kod("removeprefix()", c: c_yesil, boy: 7pt), #kod("removesuffix()", c: c_yesil, boy: 7pt)
     ]),
     kart(c_turuncu, [Arama, Sayma ve Doğrulama], [
-      - *Konum:* #kod("find()", c: c_turuncu, boy: 7.3pt) bulamazsa `-1`; #kod("index()", c: c_turuncu, boy: 7.3pt) `ValueError`.
-      - *Adet / uç kontrolü:* #kod("count()", c: c_turuncu, boy: 7.3pt), #kod("startswith()", c: c_turuncu, boy: 7.1pt), #kod("endswith()", c: c_turuncu, boy: 7.1pt)
-      - *Harf biçimi:* #kod("isupper()", c: c_turuncu, boy: 7.2pt), #kod("islower()", c: c_turuncu, boy: 7.2pt), #kod("istitle()", c: c_turuncu, boy: 7.2pt)
-      - *İçerik:* #kod("isalpha()", c: c_turuncu, boy: 7.2pt), #kod("isdigit()", c: c_turuncu, boy: 7.2pt), #kod("isalnum()", c: c_turuncu, boy: 7.2pt), #kod("isspace()", c: c_turuncu, boy: 7.2pt)
+      #set text(size: 7pt)
+      - *Konum:* #kod("find()", c: c_turuncu, boy: 7pt) bulamazsa `-1`; #kod("index()", c: c_turuncu, boy: 7pt) `ValueError`.
+      - *Adet / uç kontrolü:* #kod("count()", c: c_turuncu, boy: 7pt), #kod("startswith()", c: c_turuncu, boy: 7pt), #kod("endswith()", c: c_turuncu, boy: 7pt)
+      - *Harf biçimi:* #kod("isupper()", c: c_turuncu, boy: 7pt), #kod("islower()", c: c_turuncu, boy: 7pt), #kod("istitle()", c: c_turuncu, boy: 7pt)
+      - *İçerik:* #kod("isalpha()", c: c_turuncu, boy: 7pt), #kod("isdigit()", c: c_turuncu, boy: 7pt), #kod("isalnum()", c: c_turuncu, boy: 7pt), #kod("isspace()", c: c_turuncu, boy: 7pt)
     ]),
   )),
 
@@ -124,8 +127,8 @@
     ),
     kart(c_yesil, [Çalışma Mantığı ve Örnek Çıktı], [
       `find()` ayıracın indeksini verir; dilimler kullanıcı ve alan adını ayırır. Metotlar sonucu biçimlendirip denetler.
-      #v(2pt)
-      #kodblok(c: c_yesil, boy: 7.2pt,
+      // #v(2pt)
+      #kodblok(c: c_yesil, boy: 7pt,
         "Ece",
         "OKUL.COM",
         "Geçerli mi: True",
