@@ -4,7 +4,7 @@
 #import "../../lib/icerik-tablo.typ": *
 #import "../../lib/yardimcilar.typ": *
 
-== Modüler Yapı
+== Fonksiyon Tanımlama, Modüler Yapı
 
 Büyük ve karmaşık bir problemi tek bir uzun kod bloğuyla çözmek yerine, her biri belirli bir görevi yerine getiren küçük, bağımsız ve yönetilebilir parçalara ayırma yaklaşımına *modüler programlama* denir. Python'da modüler yapının temel yapı taşları *fonksiyonlar* ve modüllerdir.
 

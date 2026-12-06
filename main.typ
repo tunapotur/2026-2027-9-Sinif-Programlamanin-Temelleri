@@ -15,4 +15,4 @@
 #include "01_Algoritmik_Dusunme_ve_Tasarim.typ"
 #include "02_Temel_Programlama_Yapilari.typ"
 #include "03_Karar_Yapilari_ve_Donguler.typ"
-#include "04_Moduler_Yapi_ve_Istisna_Yonetimi.typ"
+#include "04_Fonksiyon_Tanımlama_Moduler_Yapi_ve_Istisna_Yonetimi.typ"

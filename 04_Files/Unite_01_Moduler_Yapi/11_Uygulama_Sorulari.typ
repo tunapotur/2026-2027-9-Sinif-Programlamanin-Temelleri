@@ -10,7 +10,7 @@
 #let ara-bosluk = 12pt
 #let hizalama = horizon
 
-=== Modüler Yapı Ünitesi Uygulama Soruları
+=== Fonksiyon Tanımlama, Modüler Yapı Ünitesi Uygulama Soruları
 
 #grid(
   columns: (soru-genislik, cikti-genislik),

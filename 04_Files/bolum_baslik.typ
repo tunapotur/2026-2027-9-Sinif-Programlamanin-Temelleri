@@ -1,6 +1,6 @@
 #import "/02_Files/infografik_ortak.typ": *
 
-= Modüler Yapı ve İstisna Yönetimi
+= Fonksiyon Tanımlama, Modüler Yapı ve İstisna Yönetimi
 
 #v(2pt)
 
@@ -63,7 +63,7 @@
 }
 
 // 1. SATIR
-#satir(1, [Modüler Yapı],
+#satir(1, [Fonksiyon Tanımlama, Modüler Yapı],
   [Kullanıcı tanımlı fonksiyonlarla kodu parçalara ayırma; parametre/argüman aktarımı, `return`, varsayılan değerler, etki alanı ve modüllerle yeniden kullanım.],
   c_mavi,
   (
