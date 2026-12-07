@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 150pt, 132pt, 146pt, 95pt, 112pt, auto),
+  (auto, 130pt, 132pt, 160pt, 95pt, 112pt, auto),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
@@ -98,8 +98,10 @@
     columns: (1.35fr, 1fr), column-gutter: 8pt, align: horizon,
     kodblok(c: c_mavi, boy: 8pt,
       "fiyatlar = [100, 200, 300]",
+      "",
       "for i in range(len(fiyatlar)):",
       "    fiyatlar[i] = fiyatlar[i] * 1.10",
+      "",
       "print(fiyatlar)",
     ),
     kart(c_yesil, [Çalışma Mantığı ve Örnek Çıktı], [

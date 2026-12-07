@@ -25,6 +25,7 @@
   ```
 ]
 
+#block(breakable: false)[
 *Soru 3: 1'den N'e Kadar Sayıların Toplamı*
 #kod-blok(width: 100%)[
   ```python
@@ -34,6 +35,7 @@
       toplam += i
   print(f"1'den {n}'e kadar toplam: {toplam}")
   ```
+]
 ]
 
 *Soru 4: Metindeki Sesli Harfleri Sayma*
@@ -49,7 +51,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 5: `while` ile Geri Sayım*
 #kod-blok(width: 100%)[
   ```python
@@ -114,7 +115,7 @@
 *Soru 10: Sayı Piramidi Deseni*
 #kod-blok(width: 100%)[
   ```python
-  for i in range(1, 6):
+  for i in range(1, 5):
       for _ in range(i):
           print(i, end=" ")
       print()

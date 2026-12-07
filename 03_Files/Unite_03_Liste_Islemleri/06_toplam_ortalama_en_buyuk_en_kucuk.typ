@@ -12,7 +12,9 @@ Sayısal verilerden oluşan bir listede istatistiksel özetler çıkarmak progra
 - *Toplam ve Ortalama:* `toplam = 0` başlangıç değeri tanımlanır; döngüdeki her eleman `toplam += eleman` ile eklenir. Ortalama ise `toplam / len(liste)` formülüyle bulunur.
 - *En Büyük ve En Küçük Değer:* Listenin *ilk elemanı* (`liste[0]`) geçici olarak hem `en_buyuk` hem de `en_kucuk` kabul edilir. Ardından döngü ile diğer elemanlar tek tek karşılaştırılır; daha büyük (veya daha küçük) bir değer bulunduğunda ilgili değişken güncellenir.
 
-#kod-cikti(baslik: "Döngü ile İstatistik Hesaplama", columns: (30em, auto),baslik-yeri: "sag")[
+#kod-cikti(baslik: "Döngü ile İstatistik Hesaplama", columns: (30em, auto),baslik-yeri: "sag", aciklama:not_block(title: "Neden en_buyuk = 0 Değil de liste[0]?")[
+  Eğer listedeki tüm sayılar negatif olsaydı (örneğin `[-10, -5, -20, -35]`), `en_buyuk = 0` kabul etmek hatalı bir sonuca yol açardı. Listenin ilk elemanını (`liste[0]`) başlangıç kabul etmek her zaman doğru sonucu garanti eder.
+] )[
   ```python
   notlar = [72, 95, 58, 84, 66]
 
@@ -36,10 +38,6 @@ Sayısal verilerden oluşan bir listede istatistiksel özetler çıkarmak progra
   Toplam: 375, Ortalama: 75.0
   En Büyük: 95, En Küçük: 58
   ```
-]
-
-#not_block(title: "Neden en_buyuk = 0 Değil de liste[0]?")[
-  Eğer listedeki tüm sayılar negatif olsaydı (örneğin `[-10, -5, -20]`), `en_buyuk = 0` kabul etmek hatalı bir sonuca yol açardı. Listenin ilk elemanını (`liste[0]`) başlangıç kabul etmek her zaman doğru sonucu garanti eder.
 ]
 
 Aynı hesaplamayı döngü kurmadan Python'ın yerleşik `sum()` (elemanların toplamı), `max()` (en büyük eleman) ve `min()` (en küçük eleman) fonksiyonlarıyla çok daha kısa bir biçimde yapabiliriz:

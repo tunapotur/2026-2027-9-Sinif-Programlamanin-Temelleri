@@ -11,11 +11,10 @@
 *Soru 1: Liste Oluşturma ve İndis Güncelleme*\
 #soru_bilgi[Konu: liste oluşturma, pozitif/negatif indis, eleman değiştirme · Zorluk: Kolay]
 
-`gunler = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma"]` listesini oluşturun. İlk ve son elemanı yazdırın; ardından `2.` indisteki elemanı `"tatil"` olarak güncelleyip listenin son hâlini ekrana basın.
+`gunler = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma"]` listesini oluşturun. İlk ve son elemanı yazdırın.
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 İlk gün: Pazartesi, Son gün: Cuma
-Güncel liste: ['Pazartesi', 'Salı', 'tatil', 'Perşembe', 'Cuma']
 ```
 ]
 ]
@@ -73,18 +72,17 @@ En yüksek: 29 °C, En düşük: 15 °C
 ]
 ]
 
-#[
+#block(breakable: false)[
 *Soru 6: Kullanıcıdan Alınan Verilerle Liste Oluşturma*\
 #soru_bilgi[Konu: `append()`, `for` döngüsü · Zorluk: Kolay]
 
-Boş bir `isimler = []` listesi oluşturun. Kullanıcıdan `for` döngüsüyle 4 öğrenci adı alıp `.append()` ile listeye ekleyin ve sonunda listeyi yazdırın.
+Boş bir `isimler = []` listesi oluşturun. Kullanıcıdan `for` döngüsüyle 3 öğrenci adı alıp `.append()` ile listeye ekleyin ve sonunda listeyi yazdırın.
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 1. öğrenci: Ali
 2. öğrenci: Ayşe
 3. öğrenci: Mehmet
-4. öğrenci: Zeynep
-Sınıf listesi: ['Ali', 'Ayşe', 'Mehmet', 'Zeynep']
+Sınıf listesi: ['Ali', 'Ayşe', 'Mehmet']
 ```
 ]
 ]
@@ -132,7 +130,7 @@ Sıralı liste: [90, 90, 85, 75, 60]
 *Soru 10: Çift Sayıları Filtreleme*\
 #soru_bilgi[Konu: listede filtreleme, `for`, `if`, `append()` · Zorluk: Orta]
 
-`sayilar = [13, 22, 7, 40, 19, 8, 55, 12]` listesindeki yalnızca çift sayıları yeni bir `ciftler` listesine aktarıp ekrana yazdırın.
+`sayilar = [13, 22, 7, 40, 19, 8, 55, 12]` listesindeki çift sayıları yeni bir `ciftler` listesine aktarıp yazdırın.
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Çift sayılar: [22, 40, 8, 12]

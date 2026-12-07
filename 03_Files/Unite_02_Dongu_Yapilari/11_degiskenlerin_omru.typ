@@ -17,12 +17,13 @@ Girinti (*indent*) ile içeri alınarak oluşturulan her kod bloku (`if`, `for`,
 - *Diğer Diller ve Fonksiyonlar:* C, Java, C\# gibi pek çok programlama dilinde ve Python'daki fonksiyon bloklarında, blok içinde tanımlanan değişken blok bittiği anda bellekten tamamen silinir ve dışarıdan kesinlikle erişilemez.
 - *Doğru Tasarım:* Bir değişkenin değerini blok bittikten sonra da kullanmanız gerekiyorsa, o değişkeni blok içine girmeden *önce* (dış blokta) tanımlamalısınız.
 
-#kod-cikti(baslik: "Hatalı Kullanım: Blok Çalışmazsa Değişken Oluşmaz", columns: (30em, auto))[
+#kod-cikti(baslik: [Hatalı Kullanım: Blok Çalışmazsa\ Değişken Oluşmaz], columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   sayi = -5
 
   if sayi > 0:
       mesaj = "Pozitif"   # Sadece if bloku içinde tanımlı
+
   print(mesaj)            # Blok dışında erişim hatası!
   ```
 ][
@@ -31,13 +32,14 @@ Girinti (*indent*) ile içeri alınarak oluşturulan her kod bloku (`if`, `for`,
   ```
 ]
 
-#kod-cikti(baslik: "Doğru Kullanım: Dış Blokta Tanımlama", columns: (30em, auto))[
+#kod-cikti(baslik: "Doğru Kullanım: Dış Blokta Tanımlama", columns: (30em, auto), baslik-yeri: "sag")[
   ```python
   toplam = 0 # Blok dışında tanımlandı, her yerde yaşar
 
   for i in range(1, 4):
       kare = i * i # Döngü bloku içinde yaşar
       toplam += kare
+      
   print(f"Toplam: {toplam}")
   ```
 ][

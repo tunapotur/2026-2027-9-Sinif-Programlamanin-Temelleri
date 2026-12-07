@@ -74,7 +74,7 @@
   ```
 ]
 
-*Soru 7: Kargo Ücreti Hesaplama*
+#block(breakable: false)[*Soru 7: Kargo Ücreti Hesaplama*
 #kod-blok(width: 100%)[
   ```python
   sepet = float(input("Sepet tutarı (TL): "))
@@ -87,7 +87,7 @@
   print(f"Kargo ücreti: {kargo} TL")
   print(f"Toplam ödeme: {sepet + kargo:.2f} TL")
   ```
-]
+]]
 
 *Soru 8: İç İçe Koşul ile Sinema Bileti*
 #kod-blok(width: 100%)[

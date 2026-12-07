@@ -12,7 +12,7 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
 - *`break` (döngüyü kır):* Döngü bloku içerisinde `break` ifadesiyle karşılaşıldığı an, döngü koşulunun ne olduğuna bakılmaksızın döngü tamamen sonlandırılır ve döngüden sonraki ilk satıra geçilir.
 - *`continue` (turu atla):* Döngü bloku içerisinde `continue` ifadesiyle karşılaşıldığı zaman o turun geri kalan kod satırları çalıştırılmaz; döngü doğrudan bir sonraki turun başına atlar.
 
-#kod-cikti(baslik: "break ve continue Mantığının Gösterimi", columns: (31em, auto),baslik-yeri: "sag")[
+#kod-cikti(baslik: "break ve continue Mantığının Gösterimi", columns: (31em, auto),baslik-yeri: "sol")[
   ```python
   for sayi in range(1, 10):
       if sayi == 3:
@@ -32,7 +32,9 @@ Döngülerin normal çalışma akışını anlık olarak yönlendirmek, belirli 
 
 ==== `break` ve `continue` Mümkünse Kullanılmamalı?
 
-`break` ve `continue` ifadeleri pratik görünse de özellikle büyük ve karmaşık döngülerde kodun akışını takip etmeyi zorlaştırır. Bir döngünün normal çıkış şartı `while` veya `for` başlığında açıkça yazarken, döngünün ortasında gizlenmiş bir `break` veya `continue` satırı kodun okunabilirliğini azaltır. Ayrıca `while` döngülerinde `continue` öncesinde sayaç güncellenmezse sonsuz döngü hatasına yol açabilir. Bu nedenle yapısal programlama yaklaşımında mümkün olduğunca koşullar doğrudan döngü başlığına veya `if` bloklarına yazılmalıdır.
+`break` ve `continue` ifadeleri pratik görünse de özellikle büyük ve karmaşık döngülerde kodun akışını takip etmeyi zorlaştırır. Bir döngünün normal çıkış şartı `while` veya `for` başlığında açıkça yazarken, döngünün ortasında gizlenmiş bir `break` veya `continue` satırı kodun okunabilirliğini azaltır. 
+
+Ayrıca `while` döngülerinde `continue` öncesinde sayaç güncellenmezse sonsuz döngü hatasına yol açabilir. Bu nedenle yapısal programlama yaklaşımında mümkün olduğunca koşullar doğrudan döngü başlığına veya `if` bloklarına yazılmalıdır.
 
 ==== `break` ve `continue` Kullanmadan Çözüm Yolları
 

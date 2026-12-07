@@ -11,8 +11,6 @@
   ```python
   gunler = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma"]
   print(f"İlk gün: {gunler[0]}, Son gün: {gunler[-1]}")
-  gunler[2] = "tatil"
-  print("Güncel liste:", gunler)
   ```
 ]
 
@@ -26,7 +24,7 @@
   ```
 ]
 
-*Soru 3: `len()` ve `in` ile Stok Kontrolü*
+#block(breakable: false)[*Soru 3: `len()` ve `in` ile Stok Kontrolü*
 #kod-blok(width: 100%)[
   ```python
   depo = ["Klavye", "Fare", "Monitör", "Kulaklık"]
@@ -38,7 +36,7 @@
       print(f"{aranan} stokta yok.")
   ```
 ]
-
+]
 *Soru 4: İndis ile Liste Elemanlarına Zam Yapma*
 #kod-blok(width: 100%)[
   ```python
@@ -73,7 +71,7 @@
 #kod-blok(width: 100%)[
   ```python
   isimler = []
-  for i in range(1, 5):
+  for i in range(1, 4):
       ad = input(f"{i}. öğrenci: ")
       isimler.append(ad)
   print("Sınıf listesi:", isimler)
@@ -113,6 +111,7 @@
   ```
 ]
 
+#block(breakable: false)[
 *Soru 10: Çift Sayıları Filtreleme*
 #kod-blok(width: 100%)[
   ```python
@@ -123,4 +122,5 @@
           ciftler.append(s)
   print("Çift sayılar:", ciftler)
   ```
+]
 ]

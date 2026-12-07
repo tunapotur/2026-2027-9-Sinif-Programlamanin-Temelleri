@@ -106,7 +106,7 @@ Bazı metotlar, istenen işlem yapılamadığında programın durmasına neden o
 + `.index(deger)`: Aranan değer yoksa yine `ValueError` oluşur. Örneğin `[10, 20].index(30)` için hata iletisi `30 is not in list` olur.
 + `.pop(indis)`: Boş listede `.pop()` veya listede bulunmayan bir indis kullanılırsa `IndexError` oluşur. Örneğin `[].pop()` boş listeyi, `[10, 20].pop(5)` ise geçersiz indisi gösterir.
 
-Değerin listede bulunup bulunmadığını `in` operatörüyle, listenin boş olup olmadığını ise `len()` fonksiyonuyla önceden denetleyebiliriz:
+`in` operatörü listede değerin varlığını sorgular; `len() > 0` kontrolü ile de listenin boş olmadığı denetlenir.
 
 #kod-cikti(baslik: "Metotları Kullanmadan Önce Kontrol Etme", columns: (1.4fr, 1fr), baslik-yeri: "sag")[
   ```python
@@ -132,16 +132,10 @@ Değerin listede bulunup bulunmadığını `in` operatörüyle, listenin boş ol
   ```
 ]
 
-#not_block(title: "İleride Kullanacağımız Yöntem:")[
-  Hata oluştuğunda programı durdurmak yerine hatayı yakalayıp işlemek için `try-except` yapısı kullanılır. Bu yapı, *Fonksiyon Tanımlama, Modüler Yapı ve İstisna Yönetimi* bölümünde ayrıntılı olarak ele alınır. Burada önemli olan, hangi metodun hangi durumda hata ürettiğini bilmek ve gerekli kontrolleri yapmaktır.
-]
-
 ==== Sıralama ve Ters Çevirme: `sort()`, `reverse()`
 
 *`.sort()`:* Liste elemanlarını küçükten büyüğe (veya alfabetik A→Z) sıralar. Büyükten küçüğe sıralamak için `sort(reverse=True)` kullanılır. \
 *`.reverse()`:* Listenin mevcut sırasını baştan sona tersine çevirir (sıralama yapmaz, yalnızca sırayı tersler).
-
-Her iki metot da listeyi *yerinde*, yani doğrudan kendi üzerinde değiştirir ve `None` değeri döndürür. Bu nedenle `print(puanlar.sort())` veya `yeni_liste = puanlar.sort()` yazmak sıralanmış listeyi vermez. Önce metot çağrılmalı, ardından değişen liste kullanılmalıdır.
 
 #kod-cikti(baslik: "Sıralama ve Ters Çevirme", columns: (30em, auto),baslik-yeri: "sag")[
   ```python
@@ -213,11 +207,11 @@ Bir listedeki elemanların tamamı yerine yalnızca belirli bir koşulu sağlaya
 
 ==== Atama İşlemi (`=`): Liste Değil, Referans Atanır
 
-Python'da bir liste (dizi) değişkene atandığında değişken, bellekteki liste nesnesine bir *referans* tutar. `referans = orijinal` işlemi listenin elemanlarını yeni bir listeye kopyalamaz; yalnızca aynı liste nesnesini gösteren referansı yeni değişkene atar. Başka bir ifadeyle iki değişken, bellekteki *aynı listenin* iki farklı adı hâline gelir.
+`yeni_liste = eski_liste` işlemi, `int` veya `float` türündeki değişkenlerde olduğu gibi iki ayrı değer oluşturmaz. `yeni_liste` ve `eski_liste`, aynı listenin bellekteki adresini gösteren iki farklı isimdir. Bunun sebebi, bir listenin kopyalanmasının çok maliyetli bir işlem olmasıdır.
 
-Bu durumda bir değişken üzerinden yapılan ekleme, silme veya güncelleme diğer değişkenle bakıldığında da görülür. `id()` fonksiyonu nesnenin kimliğini verir; `is` operatörü ise iki değişkenin aynı nesneyi gösterip göstermediğini denetler. Aynı kimliğe sahip olmaları, aynı bellekteki nesneyi paylaştıklarını gösterir.
 
-#kod-cikti(baslik: "= ile Atamada Aynı Listeyi Paylaşma", columns: (1.4fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "= ile Atamada Aynı Listeyi Paylaşma", columns: (1.4fr, 1fr), baslik-yeri: "sag", aciklama: [
+Burada `40` yalnızca `referans` üzerinden eklenmiş gibi görünse de iki değişken aynı listeyi gösterdiği için `orijinal` de değişmiştir.])[
   ```python
   orijinal = [10, 20, 30]
   referans = orijinal
@@ -239,13 +233,9 @@ Bu durumda bir değişken üzerinden yapılan ekleme, silme veya güncelleme di�
   ```
 ]
 
-Burada `40` yalnızca `referans` üzerinden eklenmiş gibi görünse de iki değişken aynı listeyi gösterdiği için `orijinal` de değişmiştir. Dolayısıyla `yeni = eski` işlemi bir *yedekleme* veya *kopyalama* işlemi değildir.
-
 ==== `copy()` ile Sığ Kopyalama
 
-Yeni bir liste nesnesi oluşturmak için `.copy()` metodu kullanılabilir. Bu yöntem *sığ kopya (shallow copy)* üretir: Listenin en dıştaki yapısı yenidir; elemanların değerleri veya referansları bu yeni listeye aktarılır. `list(orijinal)` ve `orijinal[:]` yazımları da sığ kopya oluşturur.
-
-Elemanları sayı veya metin gibi değerlerden oluşan düz bir listede, sığ kopya üzerinde yapılan ekleme ve silme işlemleri özgün listeyi etkilemez:
+Yeni bir liste nesnesi oluşturmak için `.copy()` metodu kullanılabilir. Bu yöntem *sığ kopya (shallow copy)* üretir: Listenin en dıştaki yapısı yenidir; elemanların değerleri veya referansları bu yeni listeye aktarılır. 
 
 #kod-cikti(baslik: "Düz Listede Sığ Kopya", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
   ```python
@@ -264,35 +254,4 @@ Elemanları sayı veya metin gibi değerlerden oluşan düz bir listede, sığ k
   Orijinal: [10, 20, 30]
   Yedek: [10, 20, 30, 40]
   ```
-]
-
-*İç içe listelerde ise durum farklıdır:* `.copy()` yalnızca dış listeyi yeniler; iç listelerin kendilerini değil, referanslarını aktarır. Bu nedenle karşılık gelen iç listeler bellekte hâlâ aynı nesnelerdir.
-
-#kod-cikti(baslik: "İç İçe Listelerde Sığ Kopyanın Etkisi", columns: (1.5fr, 1fr), baslik-yeri: "sag")[
-  ```python
-  orijinal = [[70, 80], [90, 100]]
-  kopya = orijinal.copy()
-
-  kopya[0].append(85)
-  kopya.append([50, 60])
-
-  print("Dış liste aynı mı:", kopya is orijinal)
-  ayni_ic = kopya[0] is orijinal[0]
-  print("İç liste aynı mı:", ayni_ic)
-  print("Özgün ilk iç liste:", orijinal[0])
-  print("Uzunluklar:", len(orijinal), len(kopya))
-  ```
-][
-  ```text
-  Dış liste aynı mı: False
-  İç liste aynı mı: True
-  Özgün ilk iç liste: [70, 80, 85]
-  Uzunluklar: 2 3
-  ```
-]
-
-Örnekte `85` her iki yapıda da görünür; çünkü ilk iç liste paylaşılır. `[50, 60]` ise yalnızca kopyanın dış listesine eklendiği için uzunluklar farklıdır.
-
-#not_block(title: "Sığ Kopyalamanın Sınırı:")[
-  `=` ataması kopya oluşturmaz; `.copy()` yeni dış liste üretir, iç listeleri paylaşır. Bütün düzeylerde bağımsız kopya için ileri düzeyde *derin kopyalama* (`copy.deepcopy()`) gerekir.
 ]

@@ -7,6 +7,7 @@
     inset: (top: 8pt, x: 8pt, bottom: 5pt),
     radius: 3pt,
     width: width,
+    breakable: false
   )[
     #set block(spacing: 0pt)
     #set par(spacing: 0pt, leading: 0.7em)
