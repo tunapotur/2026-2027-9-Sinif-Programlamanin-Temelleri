@@ -1,12 +1,12 @@
 #import "pageGeneralConfig.typ": *
 #import "lib/qr_code.typ": *
 
-/* #show: conf
+#show: conf
 
 #outline(title: "İçindekiler", indent: 12pt)
 #pagebreak(to: "odd")
 #counter(page).update(1)
-#set page(numbering: "1") */
+#set page(numbering: "1")
 
 #include "02_Files/bolum_baslik.typ"
 

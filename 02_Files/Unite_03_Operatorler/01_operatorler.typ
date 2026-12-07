@@ -691,16 +691,21 @@ Karşılaştırma operatörleri iki değeri kıyaslar ve sonuç olarak her zaman
   ```
 ]
 
-#not_block(title: "Dikkat: ")[
+#grid(
+  columns: (1.25fr, 5fr),
+  gutter: 10pt,
+  align: horizon,
+  not_block(title: "Dikkat: ")[
   `=` ve `==` aynı şey değildir.
-]
-
-#kod-blok(width: 100%)[
+],
+kod-blok(width: 100%)[
     ```python
     x = 5 # ATAMA: x'e 5 değerini yerleştir
     x == 5  # KARŞILAŞTIRMA: x, 5'e eşit mi? -> True
     ```
   ]
+
+)
 
 *Metinleri Karşılaştırma*
 Metinler de karşılaştırılabilir. `==` operatörü büyük/küçük harfe duyarlıdır:
@@ -744,8 +749,8 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
   sutunlar: (auto, auto, auto, 1fr),
   sutun_basliklari: ("Operatör", "Anlamı", "Ne zaman True olur?", "Günlük Hayattan Örnek"),
   icerik_hizalama: (center + horizon, center + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 4pt,
-  boyut: 9pt,
+  dikey-bosluk: 4.5pt,
+  boyut: 10pt,
   [#oprt-goster()[`and`]], [Ve], [İki koşul da `True` ise.], ["Hava güzel *ve* ödevim bitti ise parka giderim."],
   [#oprt-goster()[`or`]], [Veya], [En az bir koşul `True` ise.], ["Param *veya* kartım varsa alışveriş yapabilirim."],
   [#oprt-goster()[`not`]], [Değil], [Koşul `False` ise (tersine çevirir).], ["Yağmur yağmıyorsa dışarı çıkarım."],
@@ -762,7 +767,7 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
         tablo_baslik: "and: Hepsi doğru olmalı",
         tablo_baslik_boyut: 8pt,
         sutunlar: (auto, auto, auto),
-        dikey-bosluk: 5pt,
+        dikey-bosluk: 6.5pt,
         boyut: 9pt,
         sutun_basliklari: ("A", "B", [`A and B`]),
         [`True`], [`True`], [*`True`*],
@@ -775,7 +780,7 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
         tablo_baslik: "or: Biri doğru olsa yeter",
         tablo_baslik_boyut: 8pt,
         sutunlar: (auto, auto, auto),
-        dikey-bosluk: 5pt,
+        dikey-bosluk: 6.5pt,
         boyut: 9pt,
         sutun_basliklari: ("A", "B", [`A or B`]),
         [`True`], [`True`], [`True`],
@@ -788,7 +793,7 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
         tablo_baslik: "not:Tersine çevirir",
         tablo_baslik_boyut: 8pt,
         sutunlar: (auto, auto),
-        dikey-bosluk: 5pt,
+        dikey-bosluk: 6.5pt,
         boyut: 9pt,
         sutun_basliklari: ("A", [`not A`]),
         [`True`], [`False`],
