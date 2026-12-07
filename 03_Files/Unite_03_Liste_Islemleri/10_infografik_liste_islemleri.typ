@@ -62,10 +62,10 @@
   bolum(3, [Temel Liste Metotları ve Filtreleme], grid(
     columns: (1.1fr, 1fr), column-gutter: 6pt,
     kart(c_yesil, [Ekleme, Silme, Sıralama ve Kopyalama], [
-      - *Ekle:* #kod(".append(x)", c: c_yesil, boy: 7.5pt), #kod(".insert(i, x)", c: c_yesil, boy: 7.5pt), #kod(".extend(L2)", c: c_yesil, boy: 7.5pt)
+      - *Ekle:* #kod(".append(x)", c: c_yesil, boy: 7.5pt) tek eleman, #kod(".insert(i, x)", c: c_yesil, boy: 7.5pt) araya ekler; #kod(".extend(L2)", c: c_yesil, boy: 7.5pt) elemanları tek tek katar.
       - *Sil:* #kod(".remove(x)", c: c_yesil, boy: 7.5pt), #kod(".pop(i)", c: c_yesil, boy: 7.5pt), #kod(".clear()", c: c_yesil, boy: 7.5pt)
-      - *Ara / Sırala:* #kod(".index(x)", c: c_yesil, boy: 7.5pt), #kod(".count(x)", c: c_yesil, boy: 7.5pt), #kod(".sort()", c: c_yesil, boy: 7.5pt), #kod(".reverse()", c: c_yesil, boy: 7.5pt)
-      - *Kopyala:* #kod(".copy()", c: c_yesil, boy: 7.5pt) bağımsız kopya üretir.
+      - *Ara / Sırala:* #kod(".index(x)", c: c_yesil, boy: 7.5pt), #kod(".count(x)", c: c_yesil, boy: 7.5pt); #kod(".sort()", c: c_yesil, boy: 7.5pt) ve #kod(".reverse()", c: c_yesil, boy: 7.5pt) yerinde değiştirir, #kod("sorted(L)", c: c_yesil, boy: 7.5pt) yeni liste döndürür.
+      - *Kopyala:* #kod(".copy()", c: c_yesil, boy: 7.5pt) sığ kopya (yeni dış liste) üretir; iç listeler paylaşılır.
     ]),
     kart(c_mor, [Listede Filtreleme], [
       Koşula uyan elemanları yeni listeye aktarır (*orijinal liste korunur*).
@@ -82,14 +82,14 @@
   // ---------- 4. TUZAKLAR ----------
   bolum(4, [Sık Yapılan Hatalar ve Kritik Tuzaklar], grid(
     columns: (1fr,) * 3, column-gutter: 6pt,
-    kart(c_kirmizi, [`IndexError` Hatası], sol-cubuk: true, ic: 6pt, [
-      4 elemanlı listede geçerli indisler `0..3`'tür. Olmayan #kod("L[4]", c: c_kirmizi, boy: 7.8pt) indisine erişmek programı durdurur.
+    kart(c_kirmizi, [`IndexError` ve `ValueError`], sol-cubuk: true, ic: 6pt, [
+      Geçersiz #kod("L[4]", c: c_kirmizi, boy: 7.8pt) veya #kod("pop(4)", c: c_kirmizi, boy: 7.8pt) `IndexError`; olmayan değerde `remove()` / `index()` `ValueError` verir. Önce `in` / `len()` ile kontrol edilir.
     ]),
     kart(c_turuncu, [`en_buyuk = 0` Tuzağı], sol-cubuk: true, ic: 6pt, [
       Tüm sayılar negatifse (`[-10, -5]`), #kod("0", c: c_turuncu, boy: 7.8pt) almak yanlış sonuç verir; #kod("L[0]", c: c_turuncu, boy: 7.8pt) başlangıç seçilmelidir.
     ]),
     kart(c_kirmizi, [Yanlış Kopyalama (`b = a`)], sol-cubuk: true, ic: 6pt, [
-      #kod("b = a", c: c_kirmizi, boy: 7.8pt) yeni liste oluşturmaz, ikisi aynı listeyi gösterir. Bağımsız kopya için #kod("a.copy()", c: c_kirmizi, boy: 7.8pt) gerekir.
+      #kod("b = a", c: c_kirmizi, boy: 7.8pt) yeni liste oluşturmaz, ikisi aynı listeyi gösterir. Yeni dış liste için #kod("a.copy()", c: c_kirmizi, boy: 7.8pt) gerekir; iç listeler paylaşılır.
     ]),
   )),
 
@@ -112,7 +112,7 @@
   )),
 
   // ---------- ÖZET ----------
-  pad(top: 12pt, ozet("Özet", [
-    Listeler birden fazla veriyi sıralı ve değiştirilebilir biçimde saklar: elemanlara *0 tabanlı indis* veya *dilimleme* ile ulaşılır, #kod("for") döngüsüyle gezilir, yerleşik metotlar (`.append()`, `.remove()`, `.sort()`, `.copy()`) ile yönetilir.
+  pad(top: 4pt, ozet("Özet", [
+    Listeler sıralı ve değiştirilebilir yapılardır. #kod(".sort()", c: c_mavi, boy: 8pt) özgün listeyi değiştirir, #kod("sorted(L)", c: c_mavi, boy: 8pt) yeni liste üretir; #kod("=", c: c_mavi, boy: 8pt) aynı nesneyi bağlar, #kod(".copy()", c: c_mavi, boy: 8pt) sığ kopya oluşturur.
   ])),
 )
