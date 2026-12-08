@@ -73,7 +73,7 @@ Demet anahtar
 
 Anahtarlar geçerli birer değişken adı biçimindeyse `dict()` fonksiyonuna ad-değer eşleşmeleri verilebilir. Bu yazımda anahtarlar tırnak içine alınmaz; yine de sonuçta metin türünde anahtara dönüşürler:
 
-#kod-cikti(columns: (1fr, 1fr))[
+#kod-cikti(columns: (1.2fr, 1fr))[
 ```python
 renkler = dict(kirmizi="#FF0000", mavi="#0000FF")
 print(renkler)

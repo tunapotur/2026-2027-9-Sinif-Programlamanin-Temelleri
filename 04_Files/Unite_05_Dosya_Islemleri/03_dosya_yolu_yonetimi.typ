@@ -33,7 +33,7 @@ Buradaki `r`, yolu göreceliden mutlaka dönüştürmez; yalnızca `\n` gibi kar
 
 Aşağıdaki örnekte çalışma klasörünün Windows'ta `C:\Okul\Proje` olduğunu varsayalım:
 
-#kod-cikti(columns: (1.2fr, 1fr), baslik: "Göreceli yolun tam karşılığı", aciklama: [`Path.cwd()` o anki çalışma klasörünü verir. `/` işleci, `pathlib` ile yol parçalarını birleştirir.])[
+#kod-cikti(columns: (1.2fr, 1fr), baslik: "Göreceli yolun tam karşılığı", aciklama: [`Path.cwd()` o anki çalışma klasörünü verir. `/` işleci, `pathlib` ile yol parçalarını birleştirir.],baslik-yeri: "sag")[
 ```python
 from pathlib import Path
 

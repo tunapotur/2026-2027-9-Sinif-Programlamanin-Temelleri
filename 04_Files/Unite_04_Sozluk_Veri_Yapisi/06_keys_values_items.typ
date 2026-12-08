@@ -7,7 +7,7 @@
 
 Bazen sözlüğün yalnızca anahtarlarına, yalnızca değerlerine veya her ikisine birlikte ihtiyaç duyarız. Python bu üç kullanım için `keys()`, `values()` ve `items()` metotlarını sunar. Bu metotlar sözlüğün o andaki ögelerini ekleme sırasına göre verir.
 
-#kod-cikti(baslik: "Üç Görünüm Metodu", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Üç Görünüm Metodu", columns: (1fr, 1fr), baslik-yeri: "sol")[
 ```python
 ogrenci = {"ad": "Mert", "numara": 218, "ortalama": 86.5}
 
@@ -31,7 +31,7 @@ dict_items([('ad', 'Mert'), ('numara', 218), ('ortalama', 86.5)])
 
 Bu metotların döndürdüğü sonuçlar doğrudan liste değildir; sözlüğe bağlı *canlı görünümlerdir*. Sözlük değiştiğinde daha önce alınmış görünüm de yeni durumu yansıtır:
 
-#kod-cikti(baslik: "Görünümler Sözlükle Birlikte Güncellenir", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Görünümler Sözlükle Birlikte Güncellenir", columns: (1fr, 1fr), baslik-yeri: "sag")[
 ```python
 urun = {"ad": "Defter", "fiyat": 40}
 anahtarlar = urun.keys()
@@ -51,7 +51,7 @@ print(type(anahtarlar))
 
 Görünümler döngüde doğrudan kullanılabilir. Ancak indisle erişim veya liste metotları gerektiğinde `list()` ile listeye dönüştürülebilir:
 
-#kod-cikti(columns: (1fr, 1fr))[
+#kod-cikti(columns: (1.5fr, 1fr))[
 ```python
 notlar = {"Matematik": 85, "Fizik": 90, "Bilişim": 100}
 

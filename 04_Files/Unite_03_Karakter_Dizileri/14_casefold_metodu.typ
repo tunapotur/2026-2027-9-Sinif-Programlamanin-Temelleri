@@ -7,7 +7,7 @@
 
 `casefold()`, `lower()` metodundan daha güçlü dönüşümler uygular. Örneğin Almancadaki `ß` harfinin casefold karşılığı `ss` olduğundan `"Straße"` ile `"STRASSE"` bu yöntemle eşleşir; yalnızca `lower()` kullanıldığında eşleşmez.
 
-#kod-cikti(baslik: [lower() ve casefold() Arasındaki Fark], columns: (35.7em, auto), baslik-yeri: "sol")[
+#kod-cikti(baslik: [lower() ve casefold() Farkı], columns: (35.7em, auto), baslik-yeri: "sag")[
 ```python
 birinci = "Straße"
 ikinci = "STRASSE"

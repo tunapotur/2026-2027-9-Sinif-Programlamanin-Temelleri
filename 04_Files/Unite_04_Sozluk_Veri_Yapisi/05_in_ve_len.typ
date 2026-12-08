@@ -63,7 +63,7 @@ True
 
 Bir alanın olup olmamasına göre farklı işlem yapmak için `in`, `if` ile birlikte kullanılabilir. Böylece olmayan anahtara doğrudan erişmekten kaynaklanan `KeyError` önlenebilir:
 
-#kod-cikti(baslik: "Stok Kaydını Güvenli Denetleme", columns: (1.05fr, 1fr))[
+#kod-cikti(baslik: "Stok Kaydını Güvenli Denetleme", columns: (1.05fr, 1fr), baslik-yeri: "sag")[
 ```python
 stok = {"Kalem": 25, "Defter": 0, "Silgi": 8}
 urun = "Defter"

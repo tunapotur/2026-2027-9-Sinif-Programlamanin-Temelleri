@@ -93,7 +93,7 @@ Kopya: {'ad': 'Deniz', 'notlar': [80, 90, 100]}
 
 İç içe bütün değiştirilebilir yapıların da bağımsız olması gerekiyorsa `copy` modülündeki `deepcopy()` kullanılabilir. *Derin kopya*, içerideki listelerin ve sözlüklerin de yeni nesnelerini oluşturur:
 
-#kod-cikti(baslik: "Derin Kopya ile İç Yapıları Ayırma", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Derin Kopya ile İç Yapıları Ayırma", columns: (1fr, 1fr),baslik-yeri: "sag")[
 ```python
 from copy import deepcopy
 

@@ -30,7 +30,7 @@ Mehmet: 75
 
 Anahtar ve değere birlikte ihtiyaç varsa en okunaklı yöntem `items()` üzerinde gezinmektir. Her öge bir demet olduğundan iki değişkene açılabilir:
 
-#kod-cikti(baslik: "items() ile Demet Açma", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "items() ile Demet Açma", columns: (1.2fr, 1fr))[
 ```python
 urunler = {"Kalem": 20, "Defter": 50, "Silgi": 10}
 
@@ -51,7 +51,7 @@ Döngünün her turunda `urun` anahtarı, `fiyat` ise o anahtara bağlı değeri
 
 Anahtar gerekmiyorsa `values()` kullanılabilir. Örneğin not ortalamasını döngüyle hesaplarken yalnızca puanlara ihtiyaç vardır:
 
-#kod-cikti(baslik: "Değerler Üzerinde Hesaplama", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Değerler Üzerinde Hesaplama", columns: (1fr, 1fr), baslik-yeri: "sag")[
 ```python
 notlar = {"Ali": 80, "Ayşe": 90, "Mehmet": 75}
 toplam = 0
@@ -74,7 +74,7 @@ Ortalama: 81.67
 
 Anahtarlar üzerinde gezinirken mevcut anahtarların *değerlerini* güncellemek güvenlidir; öge sayısı değişmez:
 
-#kod-cikti(baslik: "Bütün Fiyatlara Sabit Tutar Ekleme", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Bütün Fiyatlara Sabit Tutar Ekleme", columns: (1fr, 1fr), baslik-yeri: "sag")[
 ```python
 fiyatlar = {"Kalem": 100, "Defter": 200}
 
@@ -91,7 +91,7 @@ print(fiyatlar)
 
 Buna karşılık döngü devam ederken aynı sözlüğe yeni anahtar eklemek veya anahtar silmek öge sayısını değiştireceği için `RuntimeError` oluşturabilir. Koşula uyan kayıtları ayırmak için yeni bir sözlük oluşturmak çoğu zaman en temiz çözümdür:
 
-#kod-cikti(baslik: "Filtreleme İçin Yeni Sözlük Oluşturma", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Filtreleme İçin Yeni Sözlük Oluşturma", columns: (1fr, 1fr),baslik-yeri: "sag")[
 ```python
 notlar = {"Ali": 80, "Ayşe": 90, "Mehmet": 75}
 basarili = {}

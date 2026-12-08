@@ -34,7 +34,7 @@ Bu modda `write()` çağırmak `io.UnsupportedOperation: not writable` hatasına
 
 Başlangıçta `gunluk.txt` içinde `Eski kayıt` bulunduğunu varsayalım:
 
-#kod-cikti(columns: (1.35fr, 1fr), baslik: "w modu eski içeriği siler", aciklama: [Aynı programdaki `a` modu ise yeni içeriği koruyup ikinci kaydı sona ekler.])[
+#kod-cikti(columns: (1.5fr, 1fr), baslik: "w modu eski içeriği siler", aciklama: [Aynı programdaki `a` modu ise yeni içeriği koruyup ikinci kaydı sona ekler.], baslik-yeri: "sag")[
 ```python
 with open("gunluk.txt", "w", encoding="utf-8") as dosya:
     dosya.write("Yeni günlük\n")
@@ -62,7 +62,7 @@ Programın sonunda eski kayıt yoktur; çünkü `"w"` dosyayı sıfırlamıştı
 
 `"a"` (*append*) mevcut metni değiştirmeden yeni veriyi dosyanın sonuna ekler. Günlük kayıtları veya ziyaretçi listeleri için uygundur. Ancak satır sonu da otomatik eklenmez; gerekiyorsa yazılan metne `\n` eklenmelidir.
 
-#kod-cikti(columns: (1.2fr, 1fr))[
+#kod-cikti(columns: (2fr, 1fr))[
 ```python
 # ziyaretciler.txt başlangıçta boştur veya yoktur.
 with open("ziyaretciler.txt", "a", encoding="utf-8") as dosya:
@@ -89,7 +89,7 @@ Bilgisayar metni sayısal değerlere dönüştürerek saklar. Kullanılan karakt
 
 Kodlama belirtilmezse Python işletim sisteminin varsayılan kodlamasını kullanabilir. Dosyayı oluşturan ve okuyan programlar farklı kodlamalar kullanırsa Türkçe karakterler bozuk görünebilir veya `UnicodeDecodeError` oluşabilir. Bu nedenle metin dosyalarında kodlamayı açıkça yazmak iyi bir alışkanlıktır:
 
-#kod-cikti(columns: (1.25fr, 1fr))[
+#kod-cikti(columns: (1.5fr, 1fr))[
 ```python
 with open("turkce.txt", "w", encoding="utf-8") as dosya:
     dosya.write("İğne, çiçek, şeker, öğrenci\n")

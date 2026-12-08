@@ -44,7 +44,7 @@ Burada ilk köşeli parantez bir *liste indisi*, ikincisi bir *sözlük anahtar�
 
 Döngü değişkeni her turda listenin bir sözlük elemanını alır. Alanlara bu sözlük üzerinden erişilir. Yeni kayıt ise sözlük olarak oluşturulup `append()` ile listeye eklenir:
 
-#kod-cikti(baslik: "Kayıtları Gezme ve Kayıt Ekleme", columns: (1.1fr, 1fr))[
+#kod-cikti(baslik: "Kayıtları Gezme ve Kayıt Ekleme", columns: (1.1fr, 1fr),baslik-yeri: "sag")[
 ```python
 ogrenciler = [
     {"ad": "Ali", "notlar": [80, 90]},

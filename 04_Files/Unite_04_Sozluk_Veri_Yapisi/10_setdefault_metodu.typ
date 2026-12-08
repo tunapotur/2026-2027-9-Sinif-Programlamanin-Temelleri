@@ -100,7 +100,7 @@ Her turda `setdefault(kelime, 0)` mevcut sayacı veya yeni eklenen `0` değerini
 
 `setdefault()` yalnızca sayılarla değil, listelerle de kullanılabilir. Anahtar yoksa boş liste eklenir ve metot bu listeyi döndürür. Dönen liste üzerinde `append()` çağrıldığında sözlükte saklanan liste değişmiş olur:
 
-#kod-cikti(baslik: "Öğrencileri Sınıflarına Göre Gruplama", columns: (1.05fr, 1fr))[
+#kod-cikti(baslik: "Öğrencileri Sınıflarına Göre Gruplama", columns: (1.05fr, 1fr), baslik-yeri: "sag")[
 ```python
 kayitlar = [
     ("Ali", "9/A"), ("Mert", "9/B"),

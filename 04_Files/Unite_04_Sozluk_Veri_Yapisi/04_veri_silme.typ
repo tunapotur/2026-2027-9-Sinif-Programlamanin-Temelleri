@@ -11,7 +11,7 @@ Sözlükten silme işlemi, bir anahtarı ve ona bağlı değeri birlikte kaldır
 
 `del sozluk[anahtar]` ifadesi belirtilen ögeyi siler ve bir değer döndürmez. Anahtar yoksa `KeyError` oluşur:
 
-#kod-cikti(baslik: "del Kullanımı", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "del Kullanımı", columns: (2fr, 1fr))[
 ```python
 oturum = {"kullanici": "deniz", "tema": "koyu", "dil": "tr"}
 del oturum["tema"]

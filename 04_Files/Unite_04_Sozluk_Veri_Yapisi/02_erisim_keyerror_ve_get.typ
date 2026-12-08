@@ -53,7 +53,7 @@ Yakalanmayan hatanın traceback mesajındaki son satır `KeyError: 'renk'` biçi
 
 `get()` metodu da anahtarın değerini getirir; ancak anahtar yoksa `KeyError` üretmek yerine varsayılan olarak `None` döndürür. İstenirse ikinci argümanla farklı bir varsayılan değer belirlenebilir:
 
-#kod-cikti(baslik: "get() ve Varsayılan Değer", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "get() ve Varsayılan Değer", columns: (1fr, 1fr), baslik-yeri: "sol")[
 ```python
 urun = {"ad": "Kalem", "fiyat": 25}
 
@@ -80,7 +80,7 @@ Belirtilmemiş
   sutunlar: (1fr, 1fr, 1fr),
   sutun_basliklari: ("Durum", "`sozluk[anahtar]`", "`sozluk.get(anahtar)`"),
   icerik_hizalama: (left + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 7pt,
+  dikey-bosluk: 6pt,
   [Anahtar var], [Değeri döndürür], [Değeri döndürür],
   [Anahtar yok], [`KeyError` oluşturur], [`None` döndürür],
   [Varsayılan belirleme], [Doğrudan desteklemez], ["`get(anahtar, varsayilan)` ile destekler"],
@@ -92,7 +92,7 @@ Belirtilmemiş
 + Anahtar isteğe bağlıysa veya eksik veri için anlamlı bir yedek değer varsa `get()` daha uygundur.
 + Eksik anahtarı ayrı bir mesajla yönetmek gerektiğinde `try-except KeyError` ya da `if anahtar in sozluk` kontrolü kullanılabilir.
 
-#kod-cikti(baslik: "Kullanıcıya Anlamlı Varsayılan Gösterme", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Kullanıcıya Anlamlı Varsayılan Gösterme", columns: (1fr, 1fr), baslik-yeri: "sag")[
 ```python
 ogrenci = {"ad": "Ece", "numara": 112}
 kulup = ogrenci.get("kulup", "Kulüp kaydı yok")

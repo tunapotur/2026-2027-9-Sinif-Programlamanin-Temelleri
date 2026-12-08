@@ -13,7 +13,7 @@ Python'da karakter dizileri tek tırnak (`'...'`) veya çift tırnak (`"..."`) a
 
 `str()` fonksiyonu, kendisine verilen değerin metinsel karşılığını döndürür. Sayısal bir değer `str()` kullanılarak dönüştürülürse karakter dizisi hâline dönüşür ve bundan sonra bu değerle matematiksel işlem yapılamaz.
 
-#kod-cikti(baslik: "Karakter Dizisi Oluşturma ve str() Dönüşümü", columns: (31.3em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: [Karakter Dizisi Oluşturma ve\ str() Dönüşümü], columns: (31.3em, auto), baslik-yeri: "sag")[
 ```python
 okul = "Atatürk Anadolu Lisesi"
 bos_metin = ""

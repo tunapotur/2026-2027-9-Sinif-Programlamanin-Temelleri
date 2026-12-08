@@ -77,12 +77,14 @@
 #kod-blok(width: 100%)[
   ```python
   sepet = float(input("Sepet tutarı (TL): "))
+
   if sepet >= 500:
       kargo = 0
   elif sepet >= 200:
       kargo = 30
   else:
       kargo = 50
+
   print(f"Kargo ücreti: {kargo} TL")
   print(f"Toplam ödeme: {sepet + kargo:.2f} TL")
   ```
@@ -92,6 +94,7 @@
 #kod-blok(width: 100%)[
   ```python
   yas = int(input("Yaşınız: "))
+  
   if yas >= 18:
       print("Bilet ücreti: 150 TL")
   else:

@@ -3,6 +3,7 @@
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
 
+#pagebreak()
 === Fonksiyon Tanımlama, Modüler Yapı Ünitesi Uygulama Soruları Cevapları
 
 *Soru 1: Selamlama Fonksiyonu*
@@ -100,6 +101,7 @@
   ]
 )
 
+#block(breakable: false)[
 *Soru 7: Hipotenüs Hesaplama (`math` Modülü)*
 #kod-blok(width: 100%)[
   ```python
@@ -112,6 +114,7 @@
   k2 = float(input("2. dik kenar: "))
   print(f"Hipotenüs: {hipotenus_hesapla(k1, k2)}")
   ```
+]
 ]
 
 *Soru 8: Çekiliş Fonksiyonu (`random` Modülü)*

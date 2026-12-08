@@ -9,7 +9,7 @@
 
 Python'da yaygın satır sonu gösterimleri Unix/Linux sistemlerindeki `\n`, Windows dosyalarında sık görülen `\r\n` ve eski Mac biçimindeki `\r` karakterleridir. `splitlines()` bu yaygın biçimlerin yanında Unicode'un tanıdığı diğer satır ayırıcılarını da tanır. Böylece farklı kaynaklardan gelen satır sonlarını ayrı ayrı ele almak gerekmez.
 
-#kod-cikti(baslik: "Farklı Satır Sonu Türlerini Tanıma", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Farklı Satır Sonu Türlerini Tanıma", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 metin = "Birinci\nİkinci\r\nÜçüncü\rDördüncü"
 satirlar = metin.splitlines()
@@ -26,7 +26,7 @@ Satır sayısı: 4
 
 `splitlines()` ile `split()` aynı işi yapmaz. Argümansız `split()` metni boşluklara göre *kelimelere* ayırırken `split("\n")` yalnızca belirtilen `\n` karakterinden böler. `split("\n")` kullanıldığında Windows satır sonundaki `\r` karakteri satırın sonunda kalabilir; `splitlines()` ise `\r\n` ikilisini tek satır sonu olarak işler.
 
-#kod-cikti(baslik: "split() ve splitlines() Farkı", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "split() ve splitlines() Farkı", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 metin = "A\r\nB\nC"
 print("split(\\n):", metin.split("\n"))

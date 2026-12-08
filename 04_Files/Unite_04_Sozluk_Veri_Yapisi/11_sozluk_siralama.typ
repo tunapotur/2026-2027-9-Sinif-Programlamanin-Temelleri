@@ -56,7 +56,7 @@ Azalan: [('Ali', 90), ('Ayşe', 85), ('Mehmet', 75)]
 
 `sorted()` sonucu listedir. Anahtar-değer çiftlerinden oluşan bu liste `dict()` fonksiyonuna verilerek yeni bir sözlüğe dönüştürülebilir. Yeni sözlük, ögeleri listenin sırasıyla eklediği için bu ekleme sırasını korur:
 
-#kod-cikti(baslik: "Azalan Not Sırasıyla Yeni Sözlük", columns: (1.1fr, 1fr))[
+#kod-cikti(baslik: "Azalan Not Sırasıyla Yeni Sözlük", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
 ```python
 notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}
 azalan_liste = sorted(notlar.items(), key=lambda oge: oge[1], reverse=True)
@@ -78,7 +78,7 @@ Bu işlem özgün sözlüğü yerinde sıralamış olmaz; sıralı ekleme düzen
 
 Sıralı öge listesi doğrudan `for` döngüsünde kullanılabilir. Aşağıdaki örnek ürünleri stok miktarı artacak biçimde raporlar:
 
-#kod-cikti(baslik: "Stok Miktarına Göre Artan Rapor", columns: (1.05fr, 1fr))[
+#kod-cikti(baslik: "Stok Miktarına Göre Artan Rapor", columns: (2fr, 1fr))[
 ```python
 stok = {"Kalem": 25, "Defter": 5, "Silgi": 12}
 
@@ -100,7 +100,7 @@ Kalem: 25 adet
 
 `sorted()`, sözlüklerden oluşan bir listeyi de sıralayabilir. Bu kez her öge bir demet değil sözlük olduğundan `lambda urun: urun["stok"]` gibi ilgili anahtarın değeri seçilir:
 
-#kod-cikti(baslik: "Sözlük Listesini Stok Değerine Göre Azalan Sıralama", columns: (1.15fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: [Sözlük Listesini\ Stok Değerine Göre\ Azalan Sıralama], columns: (3fr, 1fr), baslik-yeri: "sag")[
 ```python
 urunler = [
     {"ad": "Kalem", "stok": 25},

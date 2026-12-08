@@ -72,7 +72,7 @@ print(ayarlar)
 
 Bazen yeni değer, eski değer kullanılarak hesaplanır. Stok artırma veya bir sayacı bir yükseltme bu duruma örnektir:
 
-#kod-cikti(baslik: "Stok ve Sayaç Güncelleme", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Stok ve Sayaç Güncelleme", columns: (1fr, 1fr), baslik-yeri: "sag")[
 ```python
 stok = {"Kalem": 12, "Defter": 8}
 stok["Kalem"] += 5

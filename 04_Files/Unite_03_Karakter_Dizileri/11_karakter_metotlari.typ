@@ -398,7 +398,7 @@ py ile başlıyor mu? False
 
 Aranan önek veya sonek yoksa hata oluşmaz, metnin aynısı döndürülür. Bunlar `strip()` gibi uçlardaki karakter kümelerini tekrar tekrar temizlemez; yalnızca tam olarak eşleşen başlangıç veya bitiş ifadesini kaldırır.
 
-#kod-cikti(baslik: "Önek ve Sonek Kaldırma", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Önek ve Sonek Kaldırma", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 dosya = "rapor_final.pdf"
 
