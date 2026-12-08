@@ -2,7 +2,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 #import "../../lib/islem-aciklama.typ": *
 #import "/02_Files/Unite_03_Operatorler/diagrams/bolme-islemi.typ": *
 #import "diagrams/degisken_guncelleme_satir_1.typ": degisken_guncelleme_satir_1
@@ -42,10 +41,10 @@
   icerik_hizalama: (center + horizon, left + horizon, left + horizon),
   dikey-bosluk: 6pt,
   baslik-boyut: 9pt,
-  [*Atama*], [Bir değişkene değer yerleştirir.], [#oprt-goster(size:12pt)[`= += -= *= /= //= %= **=`]],
-  [*Aritmetik*], [Matematiksel hesap yapar.], [#oprt-goster(size:12pt)[`+ - * / // % **`]],
-  [*Karşılaştırma*], [İki değeri kıyaslar; sonuç `True` veya `False` olur.], [#oprt-goster(size:12pt)[`== != > < >= <=`]],
-  [*Mantıksal*], [Koşulları birleştirir veya tersine çevirir.], [#oprt-goster(size:12pt)[`and or not`]],
+  [*Atama*], [Bir değişkene değer yerleştirir.], [`= += -= *= /= //= %= **=`],
+  [*Aritmetik*], [Matematiksel hesap yapar.], [`+ - * / // % **`],
+  [*Karşılaştırma*], [İki değeri kıyaslar; sonuç `True` veya `False` olur.], [`== != > < >= <=`],
+  [*Mantıksal*], [Koşulları birleştirir veya tersine çevirir.], [`and or not`],
 )
 
 === Atama Operatörleri: Değişken Oluşturma ve Güncelleme
@@ -123,9 +122,8 @@ print("Güncel puan:", puan) # puan'ın gösterdiği 75 değeri bellekten çağr
 
 #v(1em)
 ==== Bileşik Atama Operatörleri
-#oprt-goster(size: 12pt)[`sayac = sayac + 1`] gibi #text(weight: "semibold")["değişkeni kendi değeriyle işleme sokup tekrar kendisine yazma"] işlemi o kadar sık yapılır ki bunun için kısaltmalar vardır:
+`sayac = sayac + 1` gibi #text(weight: "semibold")["değişkeni kendi değeriyle işleme sokup tekrar kendisine yazma"] işlemi o kadar sık yapılır ki bunun için kısaltmalar vardır:
 
-#let icerik-boyut = 12pt
 #icerik-tablo(
   tablo_baslik: "Bileşik Atama Operatörleri",
   sutunlar: (auto, auto, auto, auto),
@@ -174,13 +172,13 @@ print("Güncel puan:", puan) # puan'ın gösterdiği 75 değeri bellekten çağr
   boyut: 10pt,
   dikey-bosluk: 6pt,
   bolunebilir: true,
-  [#oprt-goster()[`+`]], [Toplama], [`10 + 3`], [`13`], [İki sayıyı toplar.],
-  [#oprt-goster()[`-`]], [Çıkarma], [`10 - 3`], [`7`], [Soldakinden sağdakini çıkarır.],
-  [#oprt-goster()[`*`]], [Çarpma], [`10 * 3`], [`30`], [İki sayıyı çarpar.],
-  [#oprt-goster()[`/`]], [Bölme], [`10 / 4`], [`2.5`], [Sonuç her zaman `float` olur.],
-  [#oprt-goster()[`//`]], [Tam bölme], [`10 // 4`], [`2`], [Bölümün tam sayı kısmını verir (küsuratı atar).],
-  [#oprt-goster()[`%`]], [Mod (kalan)], [`10 % 4`], [`2`], [Bölmeden kalanı verir.],
-  [#oprt-goster()[`**`]], [Üs alma], [`2 ** 3`], [`8`], [Soldaki sayının sağdaki kuvvetini alır.],
+  [`+`], [Toplama], [`10 + 3`], [`13`], [İki sayıyı toplar.],
+  [`-`], [Çıkarma], [`10 - 3`], [`7`], [Soldakinden sağdakini çıkarır.],
+  [`*`], [Çarpma], [`10 * 3`], [`30`], [İki sayıyı çarpar.],
+  [`/`], [Bölme], [`10 / 4`], [`2.5`], [Sonuç her zaman `float` olur.],
+  [`//`], [Tam bölme], [`10 // 4`], [`2`], [Bölümün tam sayı kısmını verir (küsuratı atar).],
+  [`%`], [Mod (kalan)], [`10 % 4`], [`2`], [Bölmeden kalanı verir.],
+  [`**`], [Üs alma], [`2 ** 3`], [`8`], [Soldaki sayının sağdaki kuvvetini alır.],
 )
 
 #kod-cikti(baslik: [Aritmetik operatörlerin sonuçları], baslik-yeri: "sag")[
@@ -209,7 +207,7 @@ print("Güncel puan:", puan) # puan'ın gösterdiği 75 değeri bellekten çağr
 ==== Kesirli Bölme İşlemi (` / `)
 
 #align(center)[
-#iki_hucreli_satir(
+#grid(
   columns: (auto, auto),
   gutter: 3em,
   align: horizon,
@@ -310,7 +308,7 @@ print("Güncel puan:", puan) # puan'ın gösterdiği 75 değeri bellekten çağr
 
 
 #align(center)[
-#iki_hucreli_satir(
+#grid(
   columns: (auto, auto),
   gutter: 3em,
   align: horizon,
@@ -380,7 +378,7 @@ print(saat, "saat", dakika, "dakika")
   ```
 
 
-#not_block(title:"Metinlerle `+` ve `*`:")[\ #oprt-goster()[`+`] operatörü metinleri birleştirir, #oprt-goster()[`*`] operatörü bir metni belirtilen sayı kadar tekrarlar]
+#not_block(title:"Metinlerle `+` ve `*`:")[\ `+` operatörü metinleri birleştirir, `*` operatörü bir metni belirtilen sayı kadar tekrarlar]
 
 #kod-cikti()[
   
@@ -407,7 +405,7 @@ Bir ifadede birden fazla operatör varsa Python işlemleri işlem önceliğine g
   sutunlar: (auto, auto, auto),
   sutun_basliklari: ("Öncelik", "Operatör", "Açıklama"),
   icerik_hizalama: (center + horizon, center + horizon, left + horizon),
-  dikey-bosluk: 5pt,
+  dikey-bosluk: 7pt,
   [1 (en yüksek)], [`( )`], [Parantez içi her zaman önce hesaplanır.],
   [2], [`**`], [Üs alma],
   [3], [`-x`], [Tek operandlı eksi (negatif işareti)],
@@ -482,7 +480,7 @@ Bir ifadede birden fazla operatör varsa Python işlemleri işlem önceliğine g
     )
 
 #not_block(title: "İstisna: ")[
-  Üs alma (#oprt-goster()[`**`]), eşit öncelikli işlemlerin aksine *sağdan sola* çalışır. Eksi işareti de `**` operatöründen daha düşük önceliklidir:
+  Üs alma (`**`), eşit öncelikli işlemlerin aksine *sağdan sola* çalışır. Eksi işareti de `**` operatöründen daha düşük önceliklidir:
 ]
 
 #grid(
@@ -493,9 +491,7 @@ Bir ifadede birden fazla operatör varsa Python işlemleri işlem önceliğine g
     #kod-blok(width: 100%)[
     ```python
   print(10 - 4 - 3)    # 3     ((10 - 4) - 3)
-
   print(100 / 10 * 5)  # 50.0  ((100 / 10) * 5)
-
   print(20 - 8 + 4)    # 16    ((20 - 8) + 4)
     ```
   ]
@@ -504,9 +500,7 @@ Bir ifadede birden fazla operatör varsa Python işlemleri işlem önceliğine g
     #kod-blok(width: 100%)[
     ```python
   print(25 // 4 % 4)   # 2     ((25 // 4) % 4)
-
   print(3 * 7 // 2)    # 10    ((3 * 7) // 2)
-
   print(17 % 5 * 3)    # 6     ((17 % 5) * 3)
     ```
   ]
@@ -574,7 +568,7 @@ Bir ifadede birden fazla operatör varsa Python işlemleri işlem önceliğine g
 
 === Matematik İşleminin Sonucunu Değişkene Atama (Önce İşlem, Sonra Atama)
 
-Programlamada #oprt-goster()[`=`] işareti, matematikteki "eşittir" anlamından farklı olarak *atama* anlamında kullanılır. Eşittir operatörünün sağındaki ifade önce hesaplanır; elde edilen sonuç, sol taraftaki değişkene atanır. Yani önce işlem yapılır, sonra sonuç değişkene atanır.
+Programlamada `=` işareti, matematikteki "eşittir" anlamından farklı olarak *atama* anlamında kullanılır. Eşittir operatörünün sağındaki ifade önce hesaplanır; elde edilen sonuç, sol taraftaki değişkene atanır. Yani önce işlem yapılır, sonra sonuç değişkene atanır.
 
 #v(0.5em)
 #grid(
@@ -651,13 +645,13 @@ Karşılaştırma operatörleri iki değeri kıyaslar ve sonuç olarak her zaman
   sutun_basliklari: ("Operatör", "Anlamı", "Örnek", "Sonuç", "Açıklama"),
   sutun_baslik_hizalama: center,
   icerik_hizalama: (center + horizon, left + horizon, center + horizon, center + horizon, left + horizon),
-  dikey-bosluk: 8.4pt,
-  [#oprt-goster()[`==`]], [Eşittir], [`5 == 5`], [`True`], [İki değer eşitse `True` olur.],
-  [#oprt-goster()[`!=`]], [Eşit değildir], [`5 != 3`], [`True`], [İki değer farklıysa `True` olur.],
-  [#oprt-goster()[`>`]], [Büyüktür], [`7 > 3`], [`True`], [Soldaki, sağdakinden büyükse `True` olur.],
-  [#oprt-goster()[`<`]], [Küçüktür], [`7 < 3`], [`False`], [Soldaki, sağdakinden küçükse `True` olur.],
-  [#oprt-goster()[`>=`]], [Büyük eşittir], [`5 >= 5`], [`True`], [Soldaki büyük *veya* eşitse `True` olur.],
-  [#oprt-goster()[`<=`]], [Küçük eşittir], [`4 <= 3`], [`False`], [Soldaki küçük *veya* eşitse `True` olur.],
+  dikey-bosluk: 9pt,
+  [`==`], [Eşittir], [`5 == 5`], [`True`], [İki değer eşitse `True` olur.],
+  [`!=`], [Eşit değildir], [`5 != 3`], [`True`], [İki değer farklıysa `True` olur.],
+  [`>`], [Büyüktür], [`7 > 3`], [`True`], [Soldaki, sağdakinden büyükse `True` olur.],
+  [`<`], [Küçüktür], [`7 < 3`], [`False`], [Soldaki, sağdakinden küçükse `True` olur.],
+  [`>=`], [Büyük eşittir], [`5 >= 5`], [`True`], [Soldaki büyük *veya* eşitse `True` olur.],
+  [`<=`], [Küçük eşittir], [`4 <= 3`], [`False`], [Soldaki küçük *veya* eşitse `True` olur.],
 )
 
 #kod-cikti(baslik:"Bir sayının çeşitli karşılaştırma sonuçları" )[
@@ -749,11 +743,11 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
   sutunlar: (auto, auto, auto, 1fr),
   sutun_basliklari: ("Operatör", "Anlamı", "Ne zaman True olur?", "Günlük Hayattan Örnek"),
   icerik_hizalama: (center + horizon, center + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 4.5pt,
+  dikey-bosluk: 6.6pt,
   boyut: 10pt,
-  [#oprt-goster()[`and`]], [Ve], [İki koşul da `True` ise.], ["Hava güzel *ve* ödevim bitti ise parka giderim."],
-  [#oprt-goster()[`or`]], [Veya], [En az bir koşul `True` ise.], ["Param *veya* kartım varsa alışveriş yapabilirim."],
-  [#oprt-goster()[`not`]], [Değil], [Koşul `False` ise (tersine çevirir).], ["Yağmur yağmıyorsa dışarı çıkarım."],
+  [`and`], [Ve], [İki koşul da `True` ise.], ["Hava güzel *ve* ödevim bitti ise parka giderim."],
+  [`or`], [Veya], [En az bir koşul `True` ise.], ["Param *veya* kartım varsa alışveriş yapabilirim."],
+  [`not`], [Değil], [Koşul `False` ise (tersine çevirir).], ["Yağmur yağmıyorsa dışarı çıkarım."],
 )
 
 #align(center)[
@@ -851,7 +845,10 @@ Mantıksal operatörler, `True` / `False` değerlerini ve karşılaştırma sonu
 
 *Örnek: Adım adım mantıksal ifade*
 #v(-0.5em)
-#iki_hucreli_satir(columns: (1fr, 1fr),
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 10pt,
+  align: horizon,
  [
   #kod-blok(width: 100%)[
   ```python
@@ -943,7 +940,7 @@ Bir ifadede aritmetik, karşılaştırma ve mantıksal operatörler birlikte bul
 
 #not_block(title: "Özet: ",boyut: 9pt)[
   - Operatör, değerler üzerinde işlem yapan semboldür.
-  - #oprt-goster()[`=`] bir *atama* operatörüdür: ilk atamada değişken oluşur, sonraki atamalarda değeri güncellenir.
+  - `=` bir *atama* operatörüdür: ilk atamada değişken oluşur, sonraki atamalarda değeri güncellenir.
   - Aritmetik operatörler sayısal sonuç, karşılaştırma ve mantıksal operatörler `bool` sonuç üretir.
   - İşlem önceliği sırası: *parantez $->$ aritmetik $->$ karşılaştırma $->$ `not` $->$ `and` $->$ `or`*.
   // - Emin olmadığınız yerde parantez kullanın.

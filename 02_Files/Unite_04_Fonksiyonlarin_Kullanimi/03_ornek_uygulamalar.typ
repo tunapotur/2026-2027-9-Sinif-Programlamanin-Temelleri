@@ -3,7 +3,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 === Örnek Uygulamalar
 
@@ -58,7 +57,7 @@
 )
 
 #kod-cikti(
-  baslik: "Saniyeyi saat-dakika-saniyeye çevirme",baslik-yeri: "sag",
+  baslik: [Saniyeyi saat-dakika-saniyeye\ çevirme],baslik-yeri: "sag",
   columns: (32em, auto),
   align: bottom,
   [
@@ -84,6 +83,7 @@
   baslik: "Dikdörtgen çevre ve alan",
   columns: (32em, auto),
   align: bottom,
+  baslik-yeri: "sag",
   [
     ```python
     kisa_kenar = float(input("Kısa kenar (cm): "))

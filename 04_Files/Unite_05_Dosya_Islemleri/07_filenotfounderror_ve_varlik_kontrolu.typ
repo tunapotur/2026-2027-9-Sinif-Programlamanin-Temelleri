@@ -2,7 +2,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 === Olmayan Dosyayı Açmak: FileNotFoundError ve Dosya Varlığını Kontrol Etmek
 

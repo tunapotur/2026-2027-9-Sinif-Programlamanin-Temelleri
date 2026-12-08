@@ -441,9 +441,13 @@ float sonuc = a + b;
 
 ==== Karşılaştırma ve Donanım Etkisi
 
+#[
+  #set par(
+    justify: false
+  )
 #icerik-tablo(
   tablo_baslik: [Aynı Toplama İşleminde "int" ve "float" Türlerinin Donanım Etkisi],
-  sutunlar: (auto, auto, auto, 1fr),
+  sutunlar: (9em, 10em, 9em, auto),
   sutun_basliklari: ([İncelenen Kriter], [`int` (Doğru Tercih)], [`float` (Gereksiz Tercih)], [Sisteme ve Performansa Etkisi]),
   hucre_bosluk: (x: 6pt, y: 6.5pt),
   boyut: 9.2pt,
@@ -454,6 +458,7 @@ float sonuc = a + b;
   [*İşlemci Eforu*], [1 Saat Çevrimi (Tek Adım)], [Onlarca Çevrim (Çok Adım)], [*İşlemci Yorulmaz:* Karmaşık ondalık algoritmaları işletilmez.],
   [*Donanım Uyumu*], [Tüm İşlemcilerde Doğal Hız], [FPU Yoksa Çok Yavaş], [Arduino gibi gömülü sistemlerde hız farkı yüzlerce kata çıkabilir.],
 )
+]
 
 ==== Neden-Sonuç Zinciri: Veri Türü Sistemi Nasıl Etkiler?
 
@@ -504,8 +509,7 @@ float sonuc = a + b;
 #v(4pt)
 
 #not_block(title: "", boyut: 9.8pt, width: 100%)[
-  *Doğru veri türüyle yapılan bellek yönetimi hem RAM’de tasarruf sağlar hem de işlemcinin hızını artırır!*
-  
+  *Doğru veri türüyle yapılan bellek yönetimi hem RAM’de tasarruf sağlar hem de işlemcinin hızını artırır!*\
   İyi bir programcı, yazdığı kodun yalnızca ekranda doğru sonuç vermesini değil; arka planda bilgisayar donanımını en verimli şekilde kullanmasını da sağlar. İhtiyaçtan büyük seçilen her veri türü, RAM ile işlemci arasındaki veri yollarında gereksiz bilgi trafiği yaratır ve işlem süresini uzatır. Doğru bellek yönetimi ise taşınan veri boyutunu küçülterek işlemcinin veriyi çok daha hızlı okuyup işlemesini sağlar.
 ]
 

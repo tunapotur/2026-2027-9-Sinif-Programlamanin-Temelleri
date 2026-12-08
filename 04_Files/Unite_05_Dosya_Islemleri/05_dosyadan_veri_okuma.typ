@@ -2,7 +2,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 === Dosyadan Veri Okuma Yöntemleri (read(), readline(), readlines() ve for ile Satır Satır Okuma)
 

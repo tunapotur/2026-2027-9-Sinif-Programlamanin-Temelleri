@@ -3,7 +3,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 === `range()` Fonksiyonu
 *`range()`* (aralık) fonksiyonu, verilen başlangıç, bitiş ve adım bilgilerine göre bir sayı dizisi üretir. Python dilinde `range()` fonksiyonu en sık `for` döngüsünün tam olarak istenen miktarda dönmesini sağlamak amacıyla kullanılır.

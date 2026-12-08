@@ -3,7 +3,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 ==== Neden Saymaya 0'dan Başlanır? (Sıfır Tabanlı İndeksleme)
 

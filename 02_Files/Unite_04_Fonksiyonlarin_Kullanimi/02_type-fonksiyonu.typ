@@ -3,7 +3,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 // #show: conf
 
@@ -13,7 +12,11 @@ Python'da her değerin bir türü vardır; *`type()`* fonksiyonu bu türü bize 
 
 Altaki şemada *`type(10)`* çağrısının sonucu *`type()`* fonksiyonu *`int`* sınıfını döndürerek *`tur`* değişkenine atıyor.
 
-#iki_hucreli_satir(columns: (auto,auto))[
+#grid(
+  columns: (auto, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
   #align(center)[
    #block(   
     inset: 10pt,
@@ -23,7 +26,8 @@ Altaki şemada *`type(10)`* çağrısının sonucu *`type()`* fonksiyonu *`int`*
     )[
   #islem-aciklama(degisken: "tur", ifade: "type(10)", deger: "int", boyut: 16pt)
 ]]
-][
+  ],
+  [
 #kod-cikti(baslik: [Temel kullanım])[
 ```python
 print(type(10))
@@ -39,7 +43,8 @@ print(type(True))
 <class 'bool'>
 ```
 ]
-]
+  ],
+)
 
 
 Çıktıdaki *`<class 'int'>`* ifadesi şu anlama gelir: "Bu değer, *`int`* sınıfından bir nesnedir."
@@ -106,6 +111,7 @@ Veri veya değişken türünü görmek için `type()` fonksiyonu kullanılır. K
 deger = 3
 if isinstance(deger, int):
     print("Değer Bir Tamsayıdır!")
+    
 deger = 3.5
 if isinstance(deger, float):
     print("Değer Kesirli Bir Sayıdır!")
@@ -124,7 +130,7 @@ Değer Bir Sayıdır!
 
 #align(center)[
   // #v(1em)
-#kod-satiri(no:0, size: 14pt, weight: "semibold")[
+#kod-satiri(no:0, size: 10pt, weight: "semibold")[
   ```python
   isinstance(deger, (int, float))
   ```

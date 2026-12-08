@@ -2,15 +2,18 @@
 #import "../../lib/qr_code.typ": *
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
-#import "../../lib/yardimcilar.typ" : *
-// #import "../../lib/icerik-tablo.typ": *
 
 === Makinenin Dilinden İnsanın Diline: "Hello world!"
-#iki_hucreli_satir(
-  columns: (3fr,1fr),
-  gutter: 10pt,
-[Programlamada ilk adım geleneksel olarak ekrana *"Hello, World!"* yazdırmaktır. Aşağıda, bu çıktıyı üreten aynı programın beş farklı düzeydeki gösterimi yer almaktadır. Yukarıdan aşağıya doğru kod, insan için giderek daha okunabilir ve anlaşılır hâle gelir. Yazılımcılar yeni bir programlama dilini bilgisayarlarına kurduklarında ilk iş olarak ekrana mutlaka "Hello World" yazdırırlar.]
-,[#output-box[Hello world!]] 
+#grid(
+  columns: (3fr, 1fr),
+  gutter: 12pt,
+  align: top,
+  [
+Programlamada ilk adım geleneksel olarak ekrana *"Hello, World!"* yazdırmaktır. Aşağıda, bu çıktıyı üreten aynı programın beş farklı düzeydeki gösterimi yer almaktadır. Yukarıdan aşağıya doğru kod, insan için giderek daha okunabilir ve anlaşılır hâle gelir. Yazılımcılar yeni bir programlama dilini bilgisayarlarına kurduklarında ilk iş olarak ekrana mutlaka "Hello World" yazdırırlar.
+  ],
+  [
+#output-box[Hello world!]
+  ],
 )
 
 #link-box(

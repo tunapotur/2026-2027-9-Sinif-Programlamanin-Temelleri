@@ -2,7 +2,6 @@
 #import "/lib/not-block.typ": *
 #import "/lib/kod-bloklari.typ": *
 #import "/lib/icerik-tablo.typ": *
-#import "/lib/yardimcilar.typ": *
 #pagebreak()
 === Uygulama Soruları Cevapları
 
@@ -80,7 +79,11 @@
 
 
 *Soru 6: Tanışma ve yaş hesabı*
-#iki_hucreli_satir(columns: (auto,auto))[
+#grid(
+  columns: (auto, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
 #kod-blok(width: 100%)[
 ```python
 BU_YIL = 2026
@@ -88,7 +91,8 @@ ad = input("Adınız: ")
 dogum_yili = int(input("Doğum yılınız: "))
 ```
 ]
-][
+  ],
+  [
 #kod-blok(width: 100%,ilk-satir: 4)[
 ```python
 yas = BU_YIL - dogum_yili
@@ -96,29 +100,40 @@ yas = BU_YIL - dogum_yili
 print(f"Merhaba {ad}, {yas} yaşındasın.")
 ```
 ]
-]
+  ],
+)
 
 #not_block(title: "Sık hata:")[Kullanıcıdan alınan veri metin (`str`) olduğundan `int()` ile dönüştürülmezse `2026 - "2010"` işlemi `TypeError` hatası verir.]
 
 *Soru 7: Dikdörtgenin alanı ve çevresi*
-#iki_hucreli_satir(columns: (25.1em, auto))[
+#grid(
+  columns: (25.1em, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
 #kod-blok(width: 100%)[
 ```python
 kisa_kenar = float(input("Kısa kenar (cm): "))
 uzun_kenar = float(input("Uzun kenar (cm): "))
 alan = kisa_kenar * uzun_kenar
 ```]
-][
+  ],
+  [
 #kod-blok(width: 100%, ilk-satir: 4)[
 ```python
 cevre = 2 * (kisa_kenar + uzun_kenar)
 print(f"Alan: {alan:.2f} cm²")
 print(f"Çevre: {cevre:.2f} cm")
 ```]
-]
+  ],
+)
 
 *Soru 8: Not ortalaması*
-#iki_hucreli_satir(columns: (auto,auto))[
+#grid(
+  columns: (auto, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
   #kod-blok(width: 100%)[
 ```python
 yazili1 = float(input("1. yazılı: "))
@@ -130,7 +145,8 @@ ortalama += yazili2 * 0.3
 ortalama += perf * 0.4
 ```
   ]
-][
+  ],
+  [
   #kod-blok(ilk-satir: 7, width: 100%)[
 ```python
 gecti_mi = ortalama >= 50
@@ -141,30 +157,32 @@ print(f"Geçti mi: {gecti_mi}")
 print(f"Takdir mi: {takdir_mi}")
 ```
   ]
-]
+  ],
+)
 
 *Soru 9: Tür dönüşümü*
-#iki_hucreli_satir(columns: (auto,auto))[
-  #kod-blok(width: 100%)[
+#grid(
+  columns: (18.3em, 19.3em, 1fr),
+  gutter: 5pt,
+  align: horizon,
+  kod-blok(width: 100%)[
 ```python
 veri = input("Bir sayı girin: ")
 print(veri, type(veri))
 
 sayi = int(veri)
 print(sayi, type(sayi))
-```]
-][
-  #kod-blok(width: 100%, ilk-satir: 6)[
+```],
+  kod-blok(width: 100%, ilk-satir: 6)[
 ```python
 ondalikli = float(sayi)
 print(ondalikli, type(ondalikli))
 
 kesilmis = int(85.85)
 print(kesilmis, type(kesilmis))
-```]
-]
-
-#not_block(title: "Vurgulanacak noktalar:")[Klavyeden okunan değer her zaman `str` türündedir. `int()` ve `float()` ile bilinçli (açık) tür dönüşümü yapılır. `int(85.85)` yuvarlama yapmaz, ondalık kısmı atarak tam sayıya (`85`) dönüştürür.]
+```],
+  not_block(title: "Dikkat:",boyut: 9pt)[Klavyeden okunan değer her zaman `str` türündedir. `int()` ve `float()` ile bilinçli (açık) tür dönüşümü yapılır.]
+)
 
 *Soru 10: Hatalı kodu düzeltin*
 #kod-blok(width: 100%)[
@@ -182,8 +200,8 @@ print(toplam_puan)
   sutun_basliklari: ("Satır", "Hata nedeni", "Düzeltme"),
   sutun_baslik_hizalama: center,
   icerik_hizalama: left + horizon,
-  // boyut: 9pt,
-  // dikey-bosluk: 7.5pt,
+  boyut: 9pt,
+  dikey-bosluk: 4pt,
   [`3etap_skor = 80`], [Değişken adı rakamla başlayamaz], [*`etap3_skor = 80`*],
   [`urun fiyati = 45.5`], [Değişken adında boşluk olamaz], [*`urun_fiyati = 45.5`*],
   [`Toplam-Puan = 3etap_skor + 20`], [Değişken adında tire (`-`) kullanılamaz; `snake_case` kuralına uyulmalı ve `3etap_skor` adı düzeltilmelidir], [*`toplam_puan = etap3_skor + 20`*],
@@ -275,13 +293,12 @@ True
 ```
 ]
 ]
-#pagebreak()
+
 *Soru 12: Dakikayı gün, saat ve dakikaya çevirme*
 
 #kod-blok(width: 100%)[
 ```python
 toplam_dakika = int(input("Toplam dakika: "))
-
 gun = toplam_dakika // 1440
 kalan = toplam_dakika % 1440
 saat = kalan // 60
@@ -310,7 +327,11 @@ print(f"Ters sayı: {ters_sayi}")
 ]
 
 *Soru 14: ATM para dağıtımı*
-#iki_hucreli_satir(columns: (28em, auto))[
+#grid(
+  columns: (28em, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
 #kod-blok(width: 100%)[
 ```python
 tutar = int(input("Çekilecek tutar (TL): "))
@@ -324,7 +345,8 @@ onluk = kalan // 10
 kalan = kalan % 10
 ```
 ]
-][
+  ],
+  [
 #kod-blok(width: 100%, ilk-satir: 10)[
 ```python
 beslik = kalan // 5
@@ -338,48 +360,46 @@ print(f"5 TL  : {beslik} adet")
 print(f"1 TL  : {birlik} adet")
 ```
 ]
-]
+  ],
+)
 
 *Soru 15: Sinema bileti*
 #grid(
-  columns: (2fr, 1fr),
+  columns: (auto, auto),
   gutter: 10pt,
-  align: horizon,
+  align: bottom,
   [
+Çıktı öğrencinin girdiği değerlere göre değişir. Üç farklı deneme:
 #kod-blok(width: 100%)[
 ```python
 yas = int(input("Yaşınız: "))
 ogrenci = input("Öğrenci misiniz? (E/H): ") == "E"
 
 indirimli = yas < 12 or yas >= 65 or ogrenci
-tam_fiyat = not indirimli
 
-print(f"{yas=}")
-print(f"{ogrenci=}")
 print(f"İndirimli bilet: {indirimli}")
-print(f"Tam fiyat: {tam_fiyat}")
 ```
 ]
   ],
   [
-#par(justify: false)[
-Çıktı öğrencinin girdiği değerlere göre değişir. Üç farklı deneme:
-]
-
 #icerik-tablo(
-  sutunlar: (auto, auto, auto, auto),
-  sutun_basliklari: ([Yaş], [Öğrenci], [İndirimli\ Bilet], [Tam\ Fiyat]),
+  sutunlar: (auto, auto, auto),
+  sutun_basliklari: ([Yaş], [Öğrenci], [İndirimli\ Bilet]),
   baslik-boyut: 9pt,
   dikey-bosluk: 6pt,
-  [16], [E], [True], [False],
-  [70], [H], [True], [False],
-  [30], [H], [False], [True],
+  [16], [E], [True],
+  [70], [H], [True],
+  [30], [H], [False],
 )
   ]
 )
 
 *Soru 16: Çıktı biçimlendirme*
-#iki_hucreli_satir(columns: (30em,auto))[
+#grid(
+  columns: (30em, auto),
+  gutter: 10pt,
+  align: horizon,
+  [
 #kod-blok(width: 100%)[
 ```python
 gun = input("Gün: ")
@@ -389,7 +409,8 @@ yil = input("Yıl: ")
 print(gun, ay, yil, sep="/", end=" <- tarih biçimi\n")
 ```
 ]
-][
+  ],
+  [
 #kod-blok(width: 100%, ilk-satir: 6)[
 ```python
 print("Yükleniyor", end="...")
@@ -399,13 +420,18 @@ print("Yol: C:\\Okul")
 print("O \"evet\" dedi")
 ```
 ]
-]
+  ],
+)
 
 #not_block(title: "Not:")[`end` verilmezse her `print()` alt satıra geçer; `sep` yalnızca virgülle ayrılan değerlerin arasını etkiler. Ters eğik çizgiyi yazdırmak için `\\`, çift tırnağı yazdırmak için `\"` gerekir.]
 
-#pagebreak()
+
 *Soru 17: Market fişi*
-#iki_hucreli_satir(columns: (21em,auto),gutter: 4pt)[
+#grid(
+  columns: (21em, auto),
+  gutter: 4pt,
+  align: horizon,
+  [
 #kod-blok(width: 100%)[
 ```python
 KDV_ORANI = 0.20
@@ -419,7 +445,8 @@ kdv = ara_toplam * KDV_ORANI
 genel_toplam = ara_toplam + kdv
 ```
 ]
-][
+  ],
+  [
 #kod-blok(width: 100%, ilk-satir: 10)[
 ```python
 print("-" * 28)
@@ -433,10 +460,12 @@ print(f"{'GENEL TOPLAM':<14}{genel_toplam:>9.2f} TL")
 print("-" * 28)
 ```
 ]
-]
+  ],
+)
 
 #not_block(title: "Not:")[f-string içinde `<` sola yaslama, `>` sağa yaslama, `:.2f` ise ondalık sayıyı virgülden sonra 2 basamakla göstermeyi sağlar. `"-" * 28` ifadesi 28 adet tire karakterini art arda yazdırır.]
 
+#pagebreak()
 *Soru 18: Sayı ve İsim İstatistiği*
 #kod-blok(width: 100%)[
 ```python

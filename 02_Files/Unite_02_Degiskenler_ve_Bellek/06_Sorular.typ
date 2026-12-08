@@ -2,7 +2,6 @@
 #import "/lib/not-block.typ": *
 #import "/lib/kod-bloklari.typ": *
 #import "/lib/icerik-tablo.typ": *
-#import "/lib/yardimcilar.typ": *
 #import "/lib/sorular.typ":*
 
 === Bölüm Soruları

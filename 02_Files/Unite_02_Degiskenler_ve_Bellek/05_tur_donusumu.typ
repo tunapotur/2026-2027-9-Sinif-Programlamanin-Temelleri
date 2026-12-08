@@ -3,7 +3,6 @@
 #import "../../lib/islem-aciklama.typ": *
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
-#import "../../lib/yardimcilar.typ": *
 #import "../../lib/icerik-tablo.typ": *
 
 // #show: conf
@@ -41,7 +40,7 @@ Python'da *`input()`* fonksiyonu klavyeden veri almak için kullanılır. *`inpu
 ]
 ]
 
-Bu satır *içten dışa* doğru: önce en içteki *`input()`*, sonra onu saran *`int()`*, en son da atama (#oprt-goster(size: 12pt)[`=`]) operatörü çalışır.
+Bu satır *içten dışa* doğru: önce en içteki *`input()`*, sonra onu saran *`int()`*, en son da atama (`=`) operatörü çalışır.
 
 #align(center)[
 #block(

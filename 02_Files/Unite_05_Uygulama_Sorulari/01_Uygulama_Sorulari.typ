@@ -2,7 +2,6 @@
 #import "/lib/not-block.typ": *
 #import "/lib/kod-bloklari.typ": *
 #import "/lib/icerik-tablo.typ": *
-#import "/lib/yardimcilar.typ": *
 #import "/lib/sorular.typ": soru_bilgi
 
 == Bölüm Kod Uygulamaları 
@@ -128,8 +127,9 @@ c Kenarının Uzunluğu(Hipotenüs):  5.0
 ]
   ]
 )
+]
 
-] 
+
 
 #[
 *Soru 6: Tanışma ve yaş hesabı*\
@@ -322,23 +322,17 @@ Ters sayı: 784
 #[
 *Soru 15: Sinema bileti*\
 #soru_bilgi[Konu: karşılaştırma ve mantıksal operatörler · Zorluk: Orta]
-
-  Bir sinema; 12 yaşından küçük, 65 yaş ve üzeri ya da öğrenci olanlara indirim yapıyor. Kullanıcıdan yaşını ve öğrenci olup olmadığını (`E` / `H`) alın; değişkenlerin adını `yas` ve `ogrenci` yapın. İndirim hakkını ve tam fiyat ödeyip ödemeyeceğini `True` / `False` olarak yazdırın. `if` kullanmayın; öğrenci bilgisini bir karşılaştırma ile `bool` değişkene dönüştürün. Bu iki değişkenin adını ve değerini f-string'in `{değişken=}` biçimiyle yazdırın.
-
+Bir sinema; 12 yaşından küçük, 65 yaş ve üzeri ya da öğrenci olanlara indirim yapıyor. Kullanıcıdan yaşını ve öğrenci olup olmadığını (`E` / `H`) alın. İndirimli bilet hakkı olup olmadığını `True` / `False` olarak yazdırın. `if` kullanmayın.
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Yaşınız: 16
 Öğrenci misiniz? (E/H): E
-yas=16
-ogrenci=True
 İndirimli bilet: True
-Tam fiyat: False
 ```
 ]
 ]
 
-
-#[
+#block(breakable: false)[
 *Soru 16: Çıktı biçimlendirme*\
 #soru_bilgi[Konu: `sep`, `end`, kaçış karakterleri · Zorluk: Orta]
 

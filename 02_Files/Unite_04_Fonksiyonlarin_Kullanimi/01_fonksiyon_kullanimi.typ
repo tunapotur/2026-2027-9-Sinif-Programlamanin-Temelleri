@@ -3,7 +3,6 @@
 #import "../../lib/not-block.typ": *
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
-#import "../../lib/yardimcilar.typ": *
 
 // #show: conf
 
@@ -97,7 +96,7 @@ round(7.21013, 2) #7.21
     Yandaki örnekte *`round()`* fonksiyonunun kullanımı gösterilmektedir. Bir fonksiyonu çalıştırmak (*çağırmak*) için fonksiyonun adından hemen sonra parantez açılıp kapatılır: *`round()`*.\ Fonksiyon çağrılırken parantez içerisine yazılan değerlere *argüman* denir. *(`3.14159`):* İşlem yapılacak olan ondalıklı sayıyı, *(`2`):* Bu sayının virgülden sonra kaç basamağa yuvarlanacağını belirtir.
   ]
 )
-Fonksiyonun kendi içinde hesapladığı sonucu çağrıldığı yere iletmesine *değer döndürme (return)* denir. Yukarıdaki örnekte *`round()`* fonksiyonunun döndürdüğü sonuç, #oprt-goster()[`=`] atama operatörü kullanılarak *`sonuc`* isimli değişkene aktarılmıştır.
+Fonksiyonun kendi içinde hesapladığı sonucu çağrıldığı yere iletmesine *değer döndürme (return)* denir. Yukarıdaki örnekte *`round()`* fonksiyonunun döndürdüğü sonuç, `=` atama operatörü kullanılarak *`sonuc`* isimli değişkene aktarılmıştır.
 
 #icerik-tablo(
   tablo_baslik: "Fonksiyon Kavramları",
@@ -136,6 +135,7 @@ Python'la birlikte hazır gelen fonksiyonlara *yerleşik fonksiyon* denir. Bu ko
   icerik_hizalama: (center + horizon, left + horizon, left + horizon, left + horizon),
   sutun_baslik_hizalama: center,
   bolunebilir: true,
+  dikey-bosluk: 7pt,
   [`print()`], [Değerleri ekrana yazdırır.], [`print("Merhaba")`], [Ekrana `Merhaba` yazar],
   [`input()`], [Kullanıcıdan klavyeyle veri alır.], [`input("Adınız: ")`], [Yazılan metin],
   [`int()`], [Değeri tam sayıya çevirir.], [`int("25")`], [`25`],
@@ -275,7 +275,7 @@ Metinlerde `+` toplama değil *birleştirme* yaptığı için `"15" + "15"` sonu
 === print(): Ekrana Yazdırma
 `print()` fonksiyonu, parantez içine verilen değerleri ekrana yazar ve ardından bir alt satıra geçer. Metinler tırnak içinde yazılır; sayılar ve değişkenler tırnaksız yazılır.
 
-#kod-cikti(baslik: [Metin, sayı ve değişken yazdırma], baslik-yeri: "sag")[
+#kod-cikti(baslik: [Metin, sayı ve değişken yazdırma], baslik-yeri: "sol")[
    ```python
         print("Merhaba Dünya")
         print(2026)
