@@ -15,13 +15,14 @@ sozluk[anahtar] = deger
 
 Python önce anahtarın sözlükte bulunup bulunmadığına bakar. Anahtar yoksa yeni bir öge *ekler*; anahtar varsa eski değerin yerine yenisini *yazar*. Bu nedenle ayrıca `append()` gibi bir ekleme metoduna ihtiyaç yoktur.
 
-#kod-cikti(baslik: "Atama ile Ekleme ve Güncelleme", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Atama ile Ekleme ve Güncelleme", columns: (1.3fr, 1fr), baslik-yeri: "sag")[
 ```python
 ogrenci = {"ad": "Deniz", "sinif": 9}
 print("Başlangıç:", ogrenci)
 
-ogrenci["numara"] = 245       # Yeni öge ekler.
-ogrenci["sinif"] = 10         # Var olan değeri günceller.
+ogrenci["numara"] = 245 # Yeni öge ekler.
+ogrenci["sinif"] = 10   # Var olan değeri günceller.
+
 print("Son durum:", ogrenci)
 ```
 ][
@@ -37,7 +38,7 @@ Yeni eklenen `"numara"` ögesi sona yerleşir. `"sinif"` anahtarının değeri d
 
 `update()` metodu, başka bir sözlükteki ögeleri tek çağrıda mevcut sözlüğe aktarır. Gelen anahtar mevcutsa değeri güncellenir, mevcut değilse yeni öge olarak eklenir:
 
-#kod-cikti(baslik: "update() ile Çoklu Ekleme ve Güncelleme", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "update() ile Çoklu Ekleme ve Güncelleme", columns: (1.4fr, 1fr), baslik-yeri: "sol")[
 ```python
 urun = {"ad": "Defter", "fiyat": 40, "stok": 20}
 print("Önce:", urun)
