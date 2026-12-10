@@ -56,14 +56,24 @@ Hesaplama oturumu kapatıldı.
 
 Kullanıcı geçerli bir tam sayı girene kadar tekrar tekrar giriş isteyen bir program yazın. Kullanıcı doğru bir sayı girdiğinde karesini ekrana yazdırıp döngüyü sonlandırın.
 
-#output-box(title: "Örnek Ekran Çıktısı")[
+#grid(
+    columns: (auto, auto),
+    gutter: 10pt,
+    align: horizon,
+    output-box(title: "Örnek Hatalı Ekran Çıktısı")[
 ```text
 Sayı giriniz: abc
 Geçersiz giriş, tekrar deneyin.
+```
+],
+output-box(title: "Örnek Doğru Ekran Çıktısı")[
+```text
 Sayı giriniz: 9
 9 sayısının karesi: 81
 ```
 ]
+)
+
 ]
 
 #[

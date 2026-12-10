@@ -7,7 +7,7 @@
 
 Sözlükteki bir değeri okumak için sözlük adından sonra köşeli parantez içinde anahtar yazılır: `sozluk[anahtar]`. Erişimde konum değil, anahtarın kendisi kullanılır.
 
-#kod-cikti(baslik: "Köşeli Parantez ile Erişim", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Köşeli Parantez ile Erişim", columns: (1.5fr, 1fr), baslik-yeri: "sol")[
 ```python
 urun = {"ad": "Kalem", "fiyat": 25, "stok": 40}
 
@@ -37,7 +37,7 @@ try:
     print(urun["renk"])
 except KeyError:
     print("Hata: 'renk' anahtarı sözlükte yok.")
-
+    
 print("Program çalışmaya devam ediyor.")
 ```
 ][
@@ -77,10 +77,10 @@ Belirtilmemiş
 
 #icerik-tablo(
   tablo_baslik: "Köşeli Parantez ve get() Karşılaştırması",
-  sutunlar: (1fr, 1fr, 1fr),
+  sutunlar: (auto, auto, auto),
   sutun_basliklari: ("Durum", "`sozluk[anahtar]`", "`sozluk.get(anahtar)`"),
   icerik_hizalama: (left + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 6pt,
+  dikey-bosluk: 4.8pt,
   [Anahtar var], [Değeri döndürür], [Değeri döndürür],
   [Anahtar yok], [`KeyError` oluşturur], [`None` döndürür],
   [Varsayılan belirleme], [Doğrudan desteklemez], ["`get(anahtar, varsayilan)` ile destekler"],
@@ -92,7 +92,7 @@ Belirtilmemiş
 + Anahtar isteğe bağlıysa veya eksik veri için anlamlı bir yedek değer varsa `get()` daha uygundur.
 + Eksik anahtarı ayrı bir mesajla yönetmek gerektiğinde `try-except KeyError` ya da `if anahtar in sozluk` kontrolü kullanılabilir.
 
-#kod-cikti(baslik: "Kullanıcıya Anlamlı Varsayılan Gösterme", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Kullanıcıya Anlamlı Varsayılan Gösterme", columns: (1.2fr, 1fr), baslik-yeri: "sol")[
 ```python
 ogrenci = {"ad": "Ece", "numara": 112}
 kulup = ogrenci.get("kulup", "Kulüp kaydı yok")

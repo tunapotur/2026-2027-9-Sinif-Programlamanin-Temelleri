@@ -41,7 +41,7 @@ Program çalışmaya devam ediyor.
 ```
 ]
 
-İndeksi kullanmadan önce sınır kontrolü yapmak da mümkündür. `indeks` değeri için `-len(metin) <= indeks < len(metin)` koşulu, hem pozitif hem de negatif geçerli indeksleri denetler. Ayrıca boş bir karakter dizisinde hiçbir geçerli indeks bulunmaz; `""[0]` ifadesi de `IndexError` üretir.
+İndeksi kullanmadan önce sınır kontrolü yapmak da mümkündür;\ `indeks` değeri için `-len(metin) <= indeks < len(metin)` koşulu, hem pozitif hem de negatif geçerli indeksleri denetler. Ayrıca boş bir karakter dizisinde hiçbir geçerli indeks bulunmaz; `""[0]` ifadesi de `IndexError` üretir.
 
 #not_block(title: "İndeksleme ve Dilimleme Farkı:")[
   Tek karakter erişiminde sınır dışı indeks `IndexError` verir. Dilimlemede ise sınırları aşan başlangıç veya bitiş değerleri çoğunlukla hata oluşturmaz; Python geçerli kısmı döndürür, uygun parça yoksa boş karakter dizisi verir.

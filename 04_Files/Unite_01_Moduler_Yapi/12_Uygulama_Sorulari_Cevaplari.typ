@@ -27,6 +27,7 @@
 
   a = int(input("Kısa kenar: "))
   b = int(input("Uzun kenar: "))
+
   print(f"Dikdörtgenin alanı: {dikdortgen_alan(a, b)}")
   ```
 ]
@@ -56,6 +57,7 @@
 
   s1 = int(input("1. sayı: "))
   s2 = int(input("2. sayı: "))
+
   print(f"Büyük olan sayı: {en_buyuk_bul(s1, s2)}")
   print(f"Eşitlik durumu (8, 8): {en_buyuk_bul(8, 8)}")
   ```
@@ -112,6 +114,7 @@
 
   k1 = float(input("1. dik kenar: "))
   k2 = float(input("2. dik kenar: "))
+
   print(f"Hipotenüs: {hipotenus_hesapla(k1, k2)}")
   ```
 ]
@@ -126,6 +129,7 @@
       return random.choice(katilimcilar)
 
   ogrenciler = ["Ahmet", "Elif", "Mehmet", "Zeynep"]
+
   print(f"Çekiliş Kazananı: {kazanan_sec(ogrenciler)}")
   ```
 ]
@@ -161,6 +165,7 @@
   vize = float(input("Vize: "))
   final = float(input("Final: "))
   ortalama = ort(vize, final)
+  
   print(f"Ortalama: {ortalama:.1f}")
   print(f"Durum: {durum_belirle(ortalama)}")
   ```

@@ -73,6 +73,7 @@ print("Tireyle:", "-".join(kelimeler))
 ]
 ]
 
+#block()[
 *Soru 6: Kayıt Verisi İçerik Kontrolü*
 #kod-blok(width: 100%)[
 ```python
@@ -80,14 +81,18 @@ ad = "Çiğdem"
 numara = "1453"
 sinif_kodu = "9A"
 parola = "python"
+```
+]
+#kod-blok(width: 100%)[
+```python
 mesaj = " \t"
-
 print("Ad yalnızca harf mi:", ad.isalpha())
 print("Numara yalnızca rakam mı:", numara.isdigit())
 print("Sınıf kodu harf/rakam mı:", sinif_kodu.isalnum())
 print("Parola küçük harf mi:", parola.islower())
 print("Mesaj yalnızca boşluk mu:", mesaj.isspace())
 ```
+]
 ]
 
 *Soru 7: Biçimlendirilmiş Öğrenci Kartı*
@@ -132,7 +137,7 @@ for dosya in dosyalar:
 ```
 ]
 
-#block(breakable: false)[
+#[
 *Soru 10: Kapsamlı Metin Analizi Raporu*
 #kod-blok(width: 100%)[
 ```python
@@ -156,6 +161,11 @@ print("Temiz metin:", temiz)
 print("Kelime sayısı:", len(kelimeler))
 print("Boşluksuz uzunluk:", len(bosluksuz))
 print("Sesli harf sayısı:", sesli_adedi)
+```
+]
+
+#kod-blok(width: 100%)[
+```python
 print("a harfi sayısı:", kucuk.count("a"))
 print("Ters metin:", kucuk[::-1])
 print("Palindrom mu:", palindrom)
@@ -163,6 +173,7 @@ print("Palindrom mu:", palindrom)
 ]
 ]
 
+#block(breakable: false)[
 *Soru 11: Metin Sıralaması ve Normalize Kullanıcı Karşılaştırması*
 #kod-blok(width: 100%)[
 ```python
@@ -178,6 +189,7 @@ normalize_giris = giris.strip().lower()
 normalize_kayit = kayitli.strip().lower()
 print("Normalize kullanıcı eşleşmesi:", normalize_giris == normalize_kayit)
 ```
+]
 ]
 
 *Soru 12: Farklı Satır Sonlarını ve Boş Satırları İşleme*

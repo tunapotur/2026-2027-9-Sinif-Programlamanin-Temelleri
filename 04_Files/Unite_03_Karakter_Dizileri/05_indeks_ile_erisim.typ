@@ -12,9 +12,9 @@ Pozitif indeksler soldan sağa doğru `0`'dan başlar. Negatif indeksler ise son
 #icerik-tablo(
   tablo_baslik: "metin = \"PYTHON\" İçin İndeksler",
   sutunlar: (auto, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr),
-  sutun_basliklari: ("İndeks", "1", "2", "3", "4", "5", "6"),
+  // sutun_basliklari: ("İndeks", "1", "2", "3", "4", "5", "6"),
   icerik_hizalama: (left + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
-  sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
+  // sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
   dikey-bosluk: 7pt,
   [*Karakter*], [`P`], [`Y`], [`T`], [`H`], [`O`], [`N`],
   [*Pozitif*], [`0`], [`1`], [`2`], [`3`], [`4`], [`5`],
@@ -29,7 +29,7 @@ print("İlk karakter:", metin[0])
 print("Dördüncü karakter:", metin[3])
 print("Son karakter:", metin[-1])
 print("Sondan ikinci karakter:", metin[-2])
-print("Son karakterin diğer yazımı:", metin[len(metin) - 1])
+print("Son karakter:", metin[len(metin) - 1])
 print("Erişilen değerin türü:", type(metin[0]))
 ```
 ][
@@ -43,4 +43,5 @@ Erişilen değerin türü: <class 'str'>
 ```
 ]
 
-Boşluk ve noktalama işaretleri de karakter dizisinin elemanı olduğu için indeks hesabına dâhildir. Örneğin `"A B"` metninde `0`. indeks `A`, `1`. indeks boşluk, `2`. indeks ise `B` karakteridir.
+Boşluk ve noktalama işaretleri de karakter dizisinin elemanı olduğu için indeks hesabına dâhildir.\
+Örneğin `"A B"` metninde `0`. indeks `A`, `1`. indeks boşluk, `2`. indeks ise `B` karakteridir.
