@@ -11,7 +11,7 @@ Sözlükten silme işlemi, bir anahtarı ve ona bağlı değeri birlikte kaldır
 
 `del sozluk[anahtar]` ifadesi belirtilen ögeyi siler ve bir değer döndürmez. Anahtar yoksa `KeyError` oluşur:
 
-#kod-cikti(baslik: "del Kullanımı", columns: (2fr, 1fr))[
+#kod-cikti(baslik: "del Kullanımı", columns: (1.3fr, 1fr),baslik-yeri: "sag")[
 ```python
 oturum = {"kullanici": "deniz", "tema": "koyu", "dil": "tr"}
 del oturum["tema"]
@@ -29,7 +29,7 @@ print(oturum)
 
 `pop(anahtar)`, belirtilen ögeyi sözlükten kaldırır ve *silinen değeri geri döndürür*. Böylece silinen bilgi daha sonra kullanılabilir. Anahtar yoksa, varsayılan değer verilmediğinde `KeyError` oluşur:
 
-#kod-cikti(baslik: "pop() ile Silinen Değeri Kullanma", columns: (1.05fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "pop() ile Silinen Değeri Kullanma", columns: (1.3fr, 1fr), baslik-yeri: "sag")[
 ```python
 envanter = {"Kalem": 30, "Defter": 20, "Silgi": 10}
 satilan = envanter.pop("Defter")
@@ -85,9 +85,7 @@ print("Öge sayısı:", len(sepet))
 
 ==== Güvenli Silme Kararı
 
-Silinecek anahtarın varlığı kesin değilse `in` ile ön kontrol yapılabilir veya `pop()` için varsayılan değer kullanılabilir:
-
-#kod-cikti(columns: (1fr, 1fr))[
+#kod-cikti(columns: (1fr, 1fr), baslik-yeri: "sag", aciklama: [Silinecek anahtarın varlığı kesin değilse `in` ile ön kontrol yapılabilir veya `pop()` için varsayılan değer kullanılabilir. #v(1em)], baslik: "Güvenli Silme")[
 ```python
 ayarlar = {"tema": "koyu", "dil": "tr"}
 
@@ -104,10 +102,6 @@ print("Kaldırılan dil ayarı:", eski_dil)
 Bildirim ayarı zaten yok.
 Kaldırılan dil ayarı: tr
 ```
-]
-
-#not_block(title: "Döngüde Silme Uyarısı:")[
-  Bir sözlük üzerinde doğrudan `for` döngüsüyle gezinirken aynı sözlükten öge eklemek veya silmek `RuntimeError: dictionary changed size during iteration` hatasına yol açabilir. Silinecek anahtarları önce ayrı bir listede toplamak veya `list(sozluk)` üzerinden gezinmek güvenli yaklaşımlardır.
 ]
 
 ==== Yaygın Hatalar

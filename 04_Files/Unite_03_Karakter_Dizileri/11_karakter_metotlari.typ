@@ -322,7 +322,7 @@ False
 
 `center(genislik)` metni ortalar, `ljust(genislik)` sola, `rjust(genislik)` ise sağa hizalar. Belirtilen genişliğe ulaşmak için boş kalan yerlere varsayılan olarak boşluk eklenir; isteğe bağlı ikinci argümanla tek karakterlik farklı bir doldurma işareti seçilebilir. Bu metotlar menü ve tablo görünümlü çıktılar hazırlamayı kolaylaştırır. Verilen genişlik metnin uzunluğundan küçük veya ona eşitse metin aynen döndürülür.
 
-#kod-cikti(baslik: "Metni Hizalama ve Doldurma", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Metni Hizalama ve Doldurma", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 ders = "Python"
 

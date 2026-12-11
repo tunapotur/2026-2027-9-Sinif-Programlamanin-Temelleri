@@ -12,16 +12,17 @@ Pozitif indeksler soldan sağa doğru `0`'dan başlar. Negatif indeksler ise son
 #icerik-tablo(
   tablo_baslik: "metin = \"PYTHON\" İçin İndeksler",
   sutunlar: (auto, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr),
-  // sutun_basliklari: ("İndeks", "1", "2", "3", "4", "5", "6"),
+  sutun_basliklari: ([*Karakter*], [`P`], [`Y`], [`T`], [`H`], [`O`], [`N`],),
   icerik_hizalama: (left + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
-  // sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
-  dikey-bosluk: 7pt,
-  [*Karakter*], [`P`], [`Y`], [`T`], [`H`], [`O`], [`N`],
-  [*Pozitif*], [`0`], [`1`], [`2`], [`3`], [`4`], [`5`],
-  [*Negatif*], [`-6`], [`-5`], [`-4`], [`-3`], [`-2`], [`-1`],
+  sutun_baslik_hizalama: (center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
+  dikey-bosluk: 8.5pt,
+  boyut: 10pt,
+  baslik-boyut: 11pt,
+  [*Pozitif index*], [`0`], [`1`], [`2`], [`3`], [`4`], [`5`],
+  [*Negatif index*], [`-6`], [`-5`], [`-4`], [`-3`], [`-2`], [`-1`],
 )
 
-#kod-cikti(baslik: "Pozitif ve Negatif İndeksle Erişim", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Pozitif ve Negatif İndeksle Erişim", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 metin = "PYTHON"
 

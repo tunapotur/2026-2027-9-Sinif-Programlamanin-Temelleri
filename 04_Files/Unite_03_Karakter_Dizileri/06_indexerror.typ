@@ -9,9 +9,10 @@ Karakter dizisinde bulunmayan bir konuma indeksle erişilmeye çalışılırsa P
 
 Yakalanmayan bir `IndexError`, programın o satırda durmasına neden olur. Hatanın temel sebebi çoğunlukla uzunluk ile son indeksi karıştırmak veya kullanıcıdan alınan indeksin sınırlarını kontrol etmemektir. Aşağıdaki örnekte hata `try-except` ile yakalandığı için program son satıra ulaşabilir.
 
-#kod-cikti(baslik: "Geçersiz İndeksin Yakalanması", columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Geçersiz İndeksin Yakalanması", columns: (30.5em, auto), baslik-yeri: "sag")[
 ```python
 kelime = "OKUL"
+
 print("Kelime:", kelime, "| Uzunluk:", len(kelime))
 print("Geçerli pozitif indeksler: 0 -", len(kelime) - 1)
 

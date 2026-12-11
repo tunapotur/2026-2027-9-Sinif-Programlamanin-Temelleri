@@ -7,7 +7,7 @@
 
 Bazen sözlüğün yalnızca anahtarlarına, yalnızca değerlerine veya her ikisine birlikte ihtiyaç duyarız. Python bu üç kullanım için `keys()`, `values()` ve `items()` metotlarını sunar. Bu metotlar sözlüğün o andaki ögelerini ekleme sırasına göre verir.
 
-#kod-cikti(baslik: "Üç Görünüm Metodu", columns: (1fr, 1fr), baslik-yeri: "sol")[
+#kod-cikti(baslik: "Üç Görünüm Metodu", columns: (1.2fr, 1fr), baslik-yeri: "sol")[
 ```python
 ogrenci = {"ad": "Mert", "numara": 218, "ortalama": 86.5}
 

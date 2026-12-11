@@ -5,13 +5,11 @@
 
 === Sözlükte in Operatörü ve len() Fonksiyonu
 
-Bir sözlüğün kaç kayıt tuttuğunu öğrenmek veya belirli bir alanın bulunup bulunmadığını denetlemek için `len()` fonksiyonu ve `in` operatörü kullanılır. Bu iki araç, özellikle eksik veriyi kontrol etme ve kullanıcı işlemlerini yönlendirme açısından yararlıdır.
-
 ==== `len()` ile Öge Sayısını Bulma
 
-`len(sozluk)`, sözlükteki *anahtar-değer çiftlerinin sayısını* verir. Değer bir liste veya başka bir sözlük olsa bile her anahtar tek öge sayılır:
+Bir sözlüğün kaç kayıt tuttuğunu `len()` fonksiyonu verir. `len(sozluk)` sözlükteki *anahtar-değer çiftlerinin sayısını* döndürür.
 
-#kod-cikti(baslik: "len() ile Öge ve İçerik Sayısı", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "len() ile Öge ve İçerik Sayısı", columns: (1fr, 1fr), baslik-yeri: "sag", aciklama:[`len(ogrenci)` sonucu `9` değil `3`'tür; liste değerinin uzunluğu ayrıca `len(ogrenci["notlar"])` ile bulunur.])[
 ```python
 ogrenci = {
     "ad": "Ece",
@@ -31,13 +29,10 @@ Boş sözlüğün uzunluğu: 0
 ```
 ]
 
-Burada `len(ogrenci)` sonucu `9` değil `3` olur; çünkü anahtarlar ve değerler ayrı ayrı sayılmaz. `"notlar"` anahtarının değeri olan listenin kendi uzunluğunu bulmak için ayrıca `len(ogrenci["notlar"])` yazılır.
-
 ==== `in` ve `not in` ile Anahtar Kontrolü
+Belirli bir anahtarın bulunup bulunmadığını denetlemek için `in` operatörü kullanılır. `anahtar in sozluk` ifadesi, anahtar sözlükte varsa `True`, yoksa `False` döndürür; `not in` bunun tersini verir. *Sözlükteki üyelik kontrolü varsayılan olarak değerleri değil, anahtarları inceler.*
 
-`anahtar in sozluk` ifadesi, anahtar sözlükte varsa `True`, yoksa `False` döndürür. `not in` ise bunun tersini verir. *Sözlük üzerinde yapılan üyelik kontrolü varsayılan olarak değerleri değil, anahtarları inceler.*
-
-#kod-cikti(baslik: "in Operatörü Anahtarları Kontrol Eder", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "in Operatörü Anahtarları Kontrol Eder", columns: (1.5fr, 1fr), baslik-yeri: "sol")[
 ```python
 ogrenci = {"ad": "Ece", "numara": 112, "aktif": True}
 
@@ -57,7 +52,7 @@ True
 ```
 ]
 
-`"Ece"` bir değer olduğu için `"Ece" in ogrenci` sonucu `False` olur. Değerlerde arama yapılması gerekiyorsa `ogrenci.values()` kullanılmalıdır. Benzer biçimde `anahtar in ogrenci.keys()` yazmak da mümkündür; ancak yalnızca anahtar kontrolünde daha kısa olan `anahtar in ogrenci` tercih edilir.
+`"Ece"` bir değer olduğundan `"Ece" in ogrenci` sonucu `False` olur. Değerlerde arama için `ogrenci.values()`, anahtar kontrolü için kısaca `anahtar in ogrenci` kullanılır (`anahtar in ogrenci.keys()` de geçerlidir).
 
 ==== Karar Yapılarıyla Kullanım
 
@@ -97,4 +92,4 @@ Bu örnekte `"Defter"` anahtarının değeri `0` olsa da anahtar mevcuttur; dola
 - `"Ece" in ogrenci` yazarak değerleri aradığını sanmak; doğrudan sözlükte yapılan kontrol anahtarlarla sınırlıdır.
 - Değeri `0`, `False` veya boş liste olan bir anahtarı yok saymak; `in`, değerin içeriğine değil anahtarın varlığına bakar.
 - `len()` yerine `sozluk.len()` yazmak; `len()` yerleşik bir fonksiyondur ve `len(sozluk)` biçiminde çağrılır.
-- Anahtar kontrolü yapmadan `sozluk[anahtar]` erişimini güvenli sanmak; `in` kontrolü ile erişim satırı arasında sözlüğün değiştirilmediğinden emin olunmalıdır.
+- Anahtar kontrolü yapmadan `sozluk[anahtar]` erişimini güvenli sanmak; kontrol ile erişim arasında anahtar silinirse `KeyError` oluşur.
