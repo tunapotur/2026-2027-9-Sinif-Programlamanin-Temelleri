@@ -13,7 +13,7 @@
   ]
 ]
 
-#v(4pt)
+#v(6pt)
 
 #let gorsel(path, w) = block(
   width: w,
@@ -26,7 +26,7 @@
 
 #let hucre(baslik, ozet, c) = block(
   width: 100%,
-  height: 66pt,
+  height: 78pt,
   fill: c.light,
   stroke: 0.9pt + c.border,
   radius: 5pt,
@@ -34,26 +34,26 @@
   breakable: false,
 )[
   #set par(justify: false)
-  #text(weight: "bold", size: 7.7pt, fill: c.dark)[#baslik]
+  #text(weight: "bold", size: 8pt, fill: c.dark)[#baslik]
   #v(2.5pt)
-  #set text(size: 6.8pt, fill: rgb("#1e293b"))
+  #set text(size: 7.2pt, fill: rgb("#1e293b"))
   #set par(leading: 0.42em)
   #ozet
 ]
 
 #let satir_baslik(no, baslik, c) = block(
   width: 100%,
-  height: 20pt,
+  height: 22pt,
   fill: c.main,
   radius: 4pt,
-  inset: (x: 8pt, y: 4pt),
+  inset: (x: 8pt, y: 5pt),
 )[
   #align(horizon)[
-    #text(weight: "bold", size: 10pt, fill: white)[#no #baslik]
+    #text(weight: "bold", size: 11pt, fill: white)[#no #baslik]
   ]
 ]
 
-#let satir(no, baslik, ozet, c, gorseller, hucreler, ozet_y: 24pt) = {
+#let satir(no, baslik, ozet, c, gorseller, hucreler, ozet_y: 32pt) = {
   satir_baslik(no, baslik, c)
   v(1pt)
   grid(
@@ -69,7 +69,7 @@
       inset: (x: 7pt, y: 5pt),
     )[
       #set par(justify: false, leading: 0.42em)
-      #text(size: 7.2pt, fill: rgb("#334155"))[#ozet]
+      #text(size: 7.8pt, fill: rgb("#334155"))[#ozet]
     ],
     gorseller,
   )
@@ -93,7 +93,7 @@
     [Makine dili, assembly ve yüksek seviyeli diller; derleyici ve yorumlayıcı; aynı kaynak kodun farklı mimarilerde derlenebilmesi.], c_mavi),
 ))
 
-#v(4pt)
+#v(6pt)
 
 // 2. SATIR
 #satir(2, [Değişkenler ve Bellek (RAM)],
@@ -111,7 +111,7 @@
     [Açık ve örtük tür dönüşümü; input()'un metin döndürmesi; int(), float() ve str() ile güvenli dönüşüm.], c_turuncu),
 ))
 
-#v(4pt)
+#v(6pt)
 
 // 3. SATIR
 #satir(3, [Operatörler ve İşlem Önceliği],
@@ -129,7 +129,7 @@
     [and, or, not mantıksal operatörleri; koşulların birleştirilmesi ve işlem önceliği.], c_mor),
 ))
 
-#v(4pt)
+#v(6pt)
 
 // 4. SATIR
 #satir(4, [Fonksiyonların Kullanımı],
@@ -146,23 +146,3 @@
   hucre([Python Tür Kontrolü: type() ve isinstance()],
     [type() ve isinstance() ile veri türü kontrolü; tür doğrulama ve güvenli dönüşüm.], c_yesil),
 ))
-
-#v(4pt)
-
-// 5. SATIR
-#satir(5, [Bölüm Kod Uygulamaları],
-  [Önceki bölümlerde öğrenilen konuları gerçek hayat problemlerinde birleştiren kod yazma uygulamaları.],
-  c_kirmizi,
-  [],
-  (
-  hucre([Vücut Kitle Endeksi (BMI)],
-    [Boy ve kilodan `BMI = kilo / boy ** 2` formülüyle vücut kitle endeksini hesaplama; üs alma ve tür dönüşümü.], c_kirmizi),
-  hucre([Araç Yakıt Tüketimi],
-    [Gidilen yol ve alınan yakıttan 100 km'de harcanan litre ve tutarı hesaplama; oran hesabı ve aritmetik operatörler.], c_kirmizi),
-  hucre([Dik Üçgende Hipotenüs],
-    [Dik kenarlar `a` ve `b`'den Pisagor bağıntısıyla hipotenüsü hesaplama; üs alma ve karekök.], c_kirmizi),
-  hucre([Not Ortalaması],
-    [Yazılı ve performans notlarından ağırlıklı ortalamayı hesaplama; geçme ve takdir durumunu `True`/`False` üretme.], c_kirmizi),
-))
-
-// #pagebreak()

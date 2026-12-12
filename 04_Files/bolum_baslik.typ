@@ -1,6 +1,6 @@
 #import "/02_Files/infografik_ortak.typ": *
 
-= Modüler Programlama ve\ Veri Yönetimi
+= Modüler Programlama Veri Yapıları
 
 #v(2pt)
 

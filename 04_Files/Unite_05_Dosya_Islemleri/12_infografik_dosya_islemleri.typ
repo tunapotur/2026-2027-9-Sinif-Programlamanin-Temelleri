@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 145pt, 145pt, 135pt, 80pt, 135pt, auto),
+  (auto, 158pt, 154pt, 138pt, 95pt, 100pt, auto),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
@@ -109,8 +109,8 @@
 
   // ---------- ÖRNEK UYGULAMA ----------
   bolum(none, [Örnek Uygulama: Kalıcı Not Listesi], grid(
-    columns: (1.45fr, 0.85fr), column-gutter: 8pt, align: horizon,
-    kodblok(c: c_mavi, boy: 7.3pt,
+    columns: (1fr, 0.9fr), column-gutter: 8pt, align: horizon,
+    kodblok(c: c_mavi, boy: 6pt,
       "import json",
       "from pathlib import Path",
       "yol = Path(\"not.json\")",
@@ -123,11 +123,11 @@
     ),
     kart(c_yesil, [İşlem ve Örnek Çıktı], [
       İç içe veriye `90` eklenir, bütün belge JSON olarak kaydedilir ve hemen geri okunur.
-      #v(3pt)
-      #kodblok(c: c_yesil, boy: 7.4pt,
+      #v(1pt)
+      #kodblok(c: c_yesil, boy: 6pt,
         "{'ad': 'Ece', 'notlar': [90]}",
       )
-      #v(3pt)
+      #v(1pt)
       Sonraki açılışta da `load()` kayıtlı listeyi geri getirir.
     ]),
   )),

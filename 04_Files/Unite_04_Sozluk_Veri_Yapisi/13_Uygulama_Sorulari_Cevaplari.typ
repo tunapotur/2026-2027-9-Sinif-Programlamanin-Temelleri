@@ -165,9 +165,9 @@ print("9/C öğretmeni:", ogretmen)
 ]
 
 
-#block(breakable: false)[
+#block(breakable: true)[
 *Soru 10: Sözlük Listesiyle Kapsamlı Envanter Uygulaması*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
 ```python
 urunler = [
     {"ad": "Kalem", "fiyat": 20, "stok": 10, "kategori": "Kırtasiye"},
@@ -229,17 +229,11 @@ print("sig is okul:", sig is okul)
 ```
 ]
 
-#block(breakable: false)[
+#block(breakable: true)[
 *Soru 12: setdefault() ile Sınıf Grupları Oluşturma*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
 ```python
-kayitlar = [
-    ("Ali", "9/A"),
-    ("Mert", "9/B"),
-    ("Ece", "9/A"),
-    ("Can", "9/B"),
-    ("Deniz", "9/C")
-]
+kayitlar = [("Ali", "9/A"), ("Mert", "9/B"), ("Ece", "9/A"), ("Can", "9/B"), ("Deniz", "9/C")]
 siniflar = {}
 
 for ad, sinif in kayitlar:
@@ -255,7 +249,7 @@ print("Dönen mevcut liste:", mevcut)
 ]
 ]
 
-
+#block(breakable: false)[
 *Soru 13: Notları ve Stok Kayıtlarını Sıralama*
 #kod-blok(width: 100%)[
 ```python
@@ -283,4 +277,5 @@ for urun in stok_sirali:
     urun_adlari.append(urun["ad"])
 print("Stok sırası:", urun_adlari)
 ```
+]
 ]

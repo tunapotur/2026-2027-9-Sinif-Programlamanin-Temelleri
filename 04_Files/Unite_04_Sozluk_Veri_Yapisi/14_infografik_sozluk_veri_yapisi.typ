@@ -3,7 +3,7 @@
 #import "/02_Files/infografik_ortak.typ": *
 
 #sayfa(
-  (auto, 146pt, 132pt, 137pt, 106pt, 100pt, auto),
+  (auto, 152pt, 142pt, 150pt, 106pt, 100pt, auto),
 
   // ---------- BAŞLIK ----------
   baslik_bandi(
