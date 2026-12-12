@@ -3,7 +3,7 @@
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
 
-== Karakter Dizileri (string) Veri Tipi
+== Karakter Dizileri (string Veri Tipi)
 
 === Karakter Dizilerini Oluşturmak ve str() Fonksiyonu
 

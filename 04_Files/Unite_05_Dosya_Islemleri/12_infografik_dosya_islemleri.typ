@@ -30,13 +30,15 @@
       #rozet("a", c_turuncu, boy: 7.6pt) Korur ve sona ekler; yoksa oluşturur.
     ]),
     kart(c_mor, [Yol (Path) Yönetimi], ikon_: daire(3, c_mor.main, r: 7pt), [
-      *Mutlak yol* kökten başlar. *Göreceli yol* `.py` konumuna değil, o anki *çalışma klasörüne* bağlıdır.
+      *Mutlak yol* kökten başlar; *göreceli yol* çalışma klasörüne bağlıdır.
       #v(3pt)
       #kodblok(c: c_mor, boy: 7.2pt,
         "from pathlib import Path",
         "yol = Path(\"veriler\") / \"a.txt\"",
         "print(Path.cwd())",
       )
+      #v(3pt)
+      `Path(__file__).parent` program klasörünü verir.
     ]),
   )),
 
@@ -87,7 +89,7 @@
       #rozet("None ↔ null", c_mor, boy: 7.1pt) #h(3pt)
       #rozet("tuple → list", c_mor, boy: 7.1pt)
       #v(3pt)
-      Anahtarlar JSON'da *çift tırnaklı metindir*; `101` anahtarı geri okununca `"101"` olur. Bozuk biçim `json.JSONDecodeError` verir.
+      Anahtarlar JSON'da *çift tırnaklı metindir*; `101` anahtarı geri okununca `"101"` olur. Bozuk biçim `json.JSONDecodeError` verir. `set` kaydedilemez: `TypeError`.
     ]),
   )),
 

@@ -93,7 +93,7 @@
   bolum(4, [Sık Yapılan Hatalar ve Kritik Tuzaklar], grid(
     columns: (1fr,) * 3, column-gutter: 6pt,
     kart(c_kirmizi, [Her Şeyi Yakalayan `except:`], sol-cubuk: true, ic: 6pt, [
-      Tür belirtmeden `except:` yazmak gerçek hatayı gizler. Mümkün olduğunca #kod("except ValueError:", c: c_kirmizi, boy: 7.5pt) gibi spesifik tür yazılır.
+      Tür belirtmeden `except:` gerçek hatayı gizler; #kod("except ValueError:", c: c_kirmizi, boy: 7.5pt) gibi spesifik yazın. `try`'de yalnızca riskli satırları tutun.
     ]),
     kart(c_mor, [Mantık Hatasını Beklemek], sol-cubuk: true, ic: 6pt, [
       `try-except` yanlış formül veya koşul gibi mantık hatalarını bulamaz; bunlar örnek girdilerle *test* edilerek fark edilir.

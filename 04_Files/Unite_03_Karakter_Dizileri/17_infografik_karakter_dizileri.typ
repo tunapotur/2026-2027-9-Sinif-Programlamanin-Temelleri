@@ -16,7 +16,7 @@
   bolum(1, [String Modeli, İndeks ve Dilimleme], ipucu: [Sıralı · Unicode metin · 0 tabanlı indeks], grid(
     columns: (1fr, 1fr, 1fr), column-gutter: 6pt,
     kart(c_mavi, [Oluşturma, `len()` ve `in`], ikon_: daire(1, c_mavi.main, r: 7pt), [
-      Metin tırnakla oluşturulur; `str()` değeri metne dönüştürür. `len()` boşlukları da sayar, `in` alt metni büyük/küçük harfe duyarlı arar.
+      Metin tek/çift/üç tırnakla oluşturulur; `str()` dönüştürür. Kaçışlar (`\n`, `\t`, `\\`) satır/sekme üretir. `len()` boşlukları da sayar, `in` harf duyarlı arar.
       #v(2pt)
       #kodblok(c: c_mavi, boy: 7.2pt,
         "s = \"Bilişim\"",
@@ -75,18 +75,16 @@
     columns: (1fr, 1.05fr, 1.05fr), column-gutter: 6pt,
     kart(c_mor, [Biçimlendirme ve Hizalama], [
       #set text(size: 7pt)
-      - *Şablon:* #kod("format()", c: c_mor, boy: 7pt) ve #kod("f\"{deger}\"", c: c_mor, boy: 7pt)
+      - *Şablon:* #kod("format()", c: c_mor, boy: 7pt) (sıralı/indisli/isimli `{}`) ve #kod("f\"{deger}\"", c: c_mor, boy: 7pt)
       - *Basamak:* #kod("zfill(n)", c: c_mor, boy: 7pt) sola sıfır ekler.
       - *Hizalama:* #kod("center()", c: c_mor, boy: 7pt), #kod("ljust()", c: c_mor, boy: 7pt), #kod("rjust()", c: c_mor, boy: 7pt)
-      - *Harf biçimi:* #kod("upper()", c: c_mor, boy: 7pt), #kod("lower()", c: c_mor, boy: 7pt), #kod("title()", c: c_mor, boy: 7pt), #kod("capitalize()", c: c_mor, boy: 7pt)
-      - *Eşleştirme:* #kod("casefold()", c: c_mor, boy: 7pt)
+      - *Harf biçimi ve eşleştirme:* #kod("upper()", c: c_mor, boy: 7pt), #kod("lower()", c: c_mor, boy: 7pt), #kod("title()", c: c_mor, boy: 7pt), #kod("capitalize()", c: c_mor, boy: 7pt), #kod("casefold()", c: c_mor, boy: 7pt)
     ]),
     kart(c_yesil, [Temizleme, Bölme ve Birleştirme], [
       #set text(size: 7pt)
       - *Değiştir:* #kod("replace(eski,yeni)", c: c_yesil, boy: 7pt)
-      - *Uçları temizle:* #kod("strip()", c: c_yesil, boy: 7pt), #kod("lstrip()", c: c_yesil, boy: 7pt), #kod("rstrip()", c: c_yesil, boy: 7pt)
-      - *Metin → liste:* #kod("split(ayraç)", c: c_yesil, boy: 7pt)
-      - *Satırlar:* #kod("splitlines()", c: c_yesil, boy: 7pt)
+      - *Uçları temizle:* #kod("strip()", c: c_yesil, boy: 7pt), #kod("lstrip()", c: c_yesil, boy: 7pt), #kod("rstrip()", c: c_yesil, boy: 7pt) (karakter grubu verilebilir)
+      - *Metin → liste:* #kod("split()", c: c_yesil, boy: 7pt), #kod("rsplit(ayraç, n)", c: c_yesil, boy: 7pt), #kod("splitlines()", c: c_yesil, boy: 7pt)
       - *Liste → metin:* #kod("ayraç.join(liste)", c: c_yesil, boy: 7pt)
       - *Önek/sonek:* #kod("removeprefix()", c: c_yesil, boy: 7pt), #kod("removesuffix()", c: c_yesil, boy: 7pt)
     ]),
@@ -103,13 +101,13 @@
   bolum(4, [Sık Yapılan Hatalar ve Kritik Tuzaklar], grid(
     columns: (1fr,) * 3, column-gutter: 6pt,
     kart(c_kirmizi, [Uzunluğu Son İndeks Sanmak], sol-cubuk: true, ic: 6pt, [
-      `s[len(s)]` `IndexError` verir. Son karakter `s[-1]` ile alınır; boş metinde geçerli indeks yoktur.
+      `s[len(s)]` `IndexError` verir. Son karakter `s[-1]` ile alınır; boş metinde geçerli indeks yoktur. Kullanmadan önce `indeks in range(len(s))` ile sınayın.
     ]),
     kart(c_turuncu, [Sonucu Almamak veya Türü Unutmak], sol-cubuk: true, ic: 6pt, [
       `s.upper()` sonucu yeniden atanmalıdır. `"Yaş: " + 15` yerine `str(15)` veya f-string kullanılır.
     ]),
     kart(c_mor, [Karşılaştırma Tuzakları], sol-cubuk: true, ic: 6pt, [
-      `==` içerik, `< >` Unicode kodu karşılaştırır: `"10" < "2"` → `True`. `casefold()` güçlü eşleştirme sağlar; ancak Türkçe `İ/i` ve `I/ı` için yeterli değildir.
+      `==` harf biçimine duyarlıdır: `"Python" == "python"` `False`; `"5" == 5` de `False`. Önce `strip()` + `casefold()` deneyin; Türkçe `İ/i`, `I/ı` için test edin.
     ]),
   )),
 
@@ -123,7 +121,7 @@
       "alan = eposta[konum + 1:]",
       "print(kullanici.title())",
       "print(alan.upper())",
-      "print(\"Geçerli mi:\", konum != -1 and alan.endswith(\".com\"))",
+      "print(\"Geçerli:\", \"@\" in eposta and alan.endswith(\".com\"))",
     ),
     kart(c_yesil, [Çalışma Mantığı ve Örnek Çıktı], [
       `find()` ayıracın indeksini verir; dilimler kullanıcı ve alan adını ayırır. Metotlar sonucu biçimlendirip denetler.
@@ -131,13 +129,13 @@
       #kodblok(c: c_yesil, boy: 7pt,
         "Ece",
         "OKUL.COM",
-        "Geçerli mi: True",
+        "Geçerli: True",
       )
     ]),
   )),
 
   // ---------- ÖZET ----------
   ozet("Özet", [
-    Karakter dizileri sıralı ve *değiştirilemezdir*: indeks/dilim erişim, `for` gezinme, `+` ve `*` yeni metin üretir. Karşılaştırmada Unicode sırası ve tür dönüşümü; girişte `strip()` + `casefold()`; satırlarda `splitlines()`; metotlarda döndürülen yeni değeri kullanmayı unutma.
+    Karakter dizileri sıralı ve *değiştirilemezdir*: indeks/dilim erişim, `for` gezinme, `+` ve `*` yeni metin üretir. `==` karşılaştırması harf biçimine duyarlıdır; girişte `strip()` + `casefold()` ile normalize edin. Satırlarda `splitlines()`; metotlarda döndürülen yeni değeri kullanmayı unutmayın.
   ]),
 )

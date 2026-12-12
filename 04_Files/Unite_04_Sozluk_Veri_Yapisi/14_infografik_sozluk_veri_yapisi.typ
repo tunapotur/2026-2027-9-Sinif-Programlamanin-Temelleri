@@ -23,7 +23,7 @@
         "ogrenci = {\"ad\": \"Elif\",",
         "           \"no\": 154}",
       )
-      Değer; metin, sayı, liste veya başka bir sözlük olabilir.
+      Değer; metin, sayı, liste veya başka sözlük olabilir; `dict()` ile de oluşturulur.
     ]),
     kart(c_yesil, [`[]`, `get()` ve `KeyError`], ikon_: daire(2, c_yesil.main, r: 7pt), [
       #kod("s[k]", c: c_yesil, boy: 7.5pt) olmayan anahtarda *KeyError* verir. #kod("get(k, v)", c: c_yesil, boy: 7.3pt) ise `v` döndürür; varsayılan yoksa `None` verir ve ekleme yapmaz.
@@ -90,7 +90,7 @@
         "    print(ad, puan)",
         "toplam = sum(notlar.values())",
       )
-      `for ad in notlar:` anahtarları gezer. Gezinirken aynı sözlükte ekleme veya silme yapma.
+      `for ad in notlar:` anahtarları gezer. Mevcut değerleri güncellemek güvenlidir; gezinirken ekleme/silme yapma, filtrelemeyi yeni sözlükle yapın.
     ]),
     kart(c_mor, [Sözlük Listesi ve İç İçe Sözlük], [
       *Sözlük listesinde* önce liste indisi, sonra anahtar kullanılır. *İç içe sözlükte* her `[]` bir katman seçer.
@@ -99,7 +99,7 @@
         "kayitlar[0][\"not\"][0]        # 80",
         "siniflar[\"9/A\"][\"ogretmen\"]  # Ayşe",
       )
-      Sıralı benzer kayıtlar için liste; kodla doğrudan erişilen kayıtlar için iç içe sözlük uygundur.
+      Sıralı benzer kayıtlar için liste; kodla doğrudan erişilen kayıtlar için iç içe sözlük uygundur. Eksik dış anahtarda `{}` varsayılanlı `get()` zinciri güvenlidir.
     ]),
   )),
 

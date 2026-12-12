@@ -24,7 +24,7 @@
       )
     ]),
     kart(c_yesil, [2. Çağırma (Call)], ikon_: daire(2, c_yesil.main, r: 7pt), [
-      `def` satırı tek başına kodu çalıştırmaz. Fonksiyon, *adı ve parantezle* çağrılır; her çağrıda gövde yeniden işler.
+      `def` tek başına çalıştırmaz; fonksiyon *adı ve parantezle* çağrılır, gövde her çağrıda yeniden işler. Bir kez tanımlayın, her yerde çağırın (DRY).
       #v(3pt)
       #kodblok(c: c_yesil, boy: 7.8pt,
         "selamla(\"Zeynep\")",
@@ -32,7 +32,7 @@
       )
     ]),
     kart(c_mor, [3. Sonuç Döndürme (`return`)], ikon_: daire(3, c_mor.main, r: 7pt), [
-      `return` sonucu çağrılan yere taşır ve fonksiyonu bitirir. `print` yalnızca ekrana yazar; dönüş yoksa sonuç #kod("None", c: c_mor, boy: 7.8pt) olur.
+      `return` sonucu çağrılan yere taşır ve fonksiyonu bitirir; sonrasındaki satırlar çalışmaz (*ölü kod*). `print` yalnızca ekrana yazar; dönüş yoksa sonuç #kod("None", c: c_mor, boy: 7.8pt) olur.
       #v(3pt)
       #kodblok(c: c_mor, boy: 7.4pt,
         "def iki_kat(x):",
@@ -82,6 +82,8 @@
       #rozet("math: sqrt, pow, pi", c_mavi, boy: 7.8pt)
       #h(3pt)
       #rozet("random: randint, choice", c_turuncu, boy: 7.8pt)
+      #v(4pt)
+      `randint` iki sınırı da dâhil eder; `choice` indeksi değil, seçtiği elemanı döndürür.
     ]),
   )),
 
