@@ -22,7 +22,7 @@ Son karakter: A
 ]
 ]
 
-#[
+#block(breakable: false)[
 *Soru 2: Dilimleme ile Metin Parçalama*\
 #soru_bilgi[Konu: `[başlangıç:bitiş:adım]`, negatif indeks, ters çevirme · Zorluk: Kolay]
 
@@ -99,7 +99,7 @@ Mesaj yalnızca boşluk mu: True
 ]
 ]
 
-#[
+#block(breakable: false)[
 *Soru 7: Biçimlendirilmiş Öğrenci Kartı*\
 #soru_bilgi[Konu: `title()`, `zfill()`, `format()`, f-string, hizalama metotları · Zorluk: Orta]
 

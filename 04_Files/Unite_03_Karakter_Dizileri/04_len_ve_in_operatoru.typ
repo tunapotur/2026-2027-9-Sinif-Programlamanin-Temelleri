@@ -5,9 +5,9 @@
 
 === len() Fonksiyonu ve in Operatörü
 
-`len(metin)` fonksiyonu, karakter dizisindeki karakterlerin toplam sayısını bir tam sayı olarak döndürür. Harflerin yanında boşluklar, rakamlar ve noktalama işaretleri de birer karakter sayılır. Boş metnin uzunluğu `0`, boş olmayan bir metnin son pozitif indeksi ise `len(metin) - 1` olur.
+`len(metin)` fonksiyonu, karakter dizisindeki karakterlerin toplam sayısını bir tam sayı olarak döndürür. Boş metnin uzunluğu `0`, boş olmayan bir metnin son pozitif indeksi ise `len(metin) - 1` olur.
 
-`in` operatörü, bir metnin başka bir metnin içinde bulunup bulunmadığını denetler ve `True` ya da `False` döndürür. Aranan ifade tek bir karakter olabileceği gibi birkaç karakterden oluşan bir alt metin de olabilir. `not in` ise aranan ifadenin bulunmadığı durumda `True` verir. Bu aramada büyük/küçük harf farkı önemlidir ve aranan karakterlerin metinde aralıksız, aynı sırayla bulunması gerekir.
+`in` operatörü, bir metnin başka bir metnin içinde bulunup bulunmadığını denetler ve `True` ya da `False` döndürür. Aranan ifade tek bir karakter olabileceği gibi birkaç karakterden oluşan bir alt metin de olabilir. `not in` ise aranan ifadenin bulunmadığı durumda `True` verir.
 
 #kod-cikti(baslik: "Uzunluk ve Alt Metin Kontrolü", columns: (30em, auto), baslik-yeri: "sag")[
 ```python
@@ -33,8 +33,6 @@ Tekno var mı? True
 Yazılım yok mu? True
 ```
 ]
-
-`in` operatörü yalnızca varlık/yokluk bilgisi verir; alt metnin kaçıncı indekste başladığını söylemez. Konum gerektiğinde ileride göreceğimiz `find()` veya `index()` metotları kullanılır. Üyelik kontrolü, özellikle `if` koşullarında oldukça kullanışlıdır.
 
 #not_block(title: "Unutmayın:")[
   Uzunluk bir sayıdan, indeks ise `0`'dan başlar. Bu nedenle beş karakterli bir metnin uzunluğu `5`, geçerli pozitif indeksleri ise `0, 1, 2, 3, 4` olur.

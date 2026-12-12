@@ -85,7 +85,7 @@ Kalemtıraş anahtarı var mı? False
 *Soru 6: Ders Notlarının Görünümlerini Listeleme*\
 #soru_bilgi[Konu: `keys()`, `values()`, `items()`, `list()` dönüşümü · Zorluk: Kolay]
 
-`notlar = {"Matematik": 85, "Fizik": 90, "Bilişim": 100}` sözlüğündeki anahtarları, değerleri ve ögeleri ayrı ayrı listeye dönüştürüp ekrana yazdırın. `items()` sonucundaki her ögenin `(anahtar, değer)` sırasını koruduğuna dikkat edin.
+`notlar = {"Matematik": 85, "Fizik": 90, "Bilişim": 100}` sözlüğündeki anahtarları, değerleri ve ögeleri ayrı ayrı listeye dönüştürüp ekrana yazdırın. 
 #output-box(title: "Örnek Ekran Çıktısı")[
 ```text
 Anahtarlar: ['Matematik', 'Fizik', 'Bilişim']
@@ -158,8 +158,6 @@ Yeni 9/B öğretmeni: Elif Kaya
 *Soru 10: Sözlük Listesiyle Kapsamlı Envanter Uygulaması*\
 #soru_bilgi[Konu: sözlük listesi, ekleme, güncelleme, silme, döngü ve hesaplama · Zorluk: Zor]
 
-Aşağıdaki listeyle başlayın:
-
 #kod-blok(width: 100%)[
 ```python
 urunler = [
@@ -170,7 +168,7 @@ urunler = [
 ```
 ]
 
-Programınız şu işlemleri sırasıyla yapsın:
+Üstte ki `urunler` listesi üzerinde şu işlemleri sırasıyla yapsın:
 
 + Kalem kaydını `update()` ile `fiyat = 25`, `stok = 8` olacak şekilde güncellesin.
 + Listeye `{"ad": "Silgi", "fiyat": 10, "stok": 20, "kategori": "Kırtasiye"}` kaydını eklesin.

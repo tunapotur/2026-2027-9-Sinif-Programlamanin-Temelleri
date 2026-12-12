@@ -11,7 +11,7 @@ Bir metin dosyasına veri kaydetmek için `"w"` veya `"a"` modu ve yazma yöntem
 
 `write()`, kendisine verilen *tek bir metni* dosyaya yazar. Metin parçalarını ayırmaz ve *otomatik olarak satır sonu eklemez*. Yeni satır isteniyorsa `\n` açıkça yazılmalıdır:
 
-#kod-cikti(columns: (1.35fr, 1fr), baslik: "write() satır sonu eklemez", aciklama: [İlk iki `write()` çağrısının sonuçları bitişir. Üçüncü çağrıdaki `\n`, yeni satırı oluşturur.])[
+#kod-cikti(columns: (1.75fr, 1fr), baslik: "write() satır sonu eklemez", aciklama: [İlk iki `write()` çağrısının sonuçları bitişir. Üçüncü çağrıdaki `\n`, yeni satırı oluşturur.], baslik-yeri: "sag")[
 ```python
 with open("mesaj.txt", "w", encoding="utf-8") as dosya:
     dosya.write("Python")
@@ -34,6 +34,7 @@ PythonDosya
 #kod-blok(width: 100%)[
 ```python
 yas = 15
+
 with open("yas.txt", "w", encoding="utf-8") as dosya:
     dosya.write(f"Yaş: {yas}\n")
 ```
@@ -45,7 +46,7 @@ with open("yas.txt", "w", encoding="utf-8") as dosya:
 
 `writelines()`, bir listedeki veya başka bir yinelenebilir yapıdaki metinleri sırayla dosyaya yazar. Adında *lines* (satırlar) geçmesine rağmen satırların arasına ayraç veya `\n` *eklemez*:
 
-#kod-cikti(columns: (1.25fr, 1fr), baslik: "Satır sonlarını liste elemanlarına ekleyin")[
+#kod-cikti(columns: (2fr, 1fr), baslik: "Satır sonlarını liste elemanlarına ekleme",baslik-yeri: "sag")[
 ```python
 dersler = ["Matematik\n", "Fizik\n", "Bilişim\n"]
 
@@ -73,7 +74,7 @@ Liste `['Matematik', 'Fizik', 'Bilişim']` biçiminde olsaydı dosya içeriği `
 
 Aşağıdaki örnekte `ziyaretciler.txt` dosyasının başlangıçta `Ece` satırını içerdiğini varsayalım. Ekleme modu eski satırı korur ve yeni adı dosyanın sonuna yazar:
 
-#kod-cikti(columns: (1.3fr, 1fr))[
+#kod-cikti(columns: (2fr, 1fr))[
 ```python
 with open("ziyaretciler.txt", "a", encoding="utf-8") as dosya:
     dosya.write("Mert\n")

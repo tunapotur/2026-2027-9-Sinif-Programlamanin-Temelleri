@@ -11,7 +11,7 @@ Okuma (`"r"`) modunda açılmak istenen dosya yoksa Python `FileNotFoundError` i
 
 `try-except` kullanarak programın hata iletisiyle aniden durmasını önleyebilir ve kullanıcıya anlaşılır bir mesaj verebiliriz. Aşağıdaki örnekte çalışma klasöründe `olmayan_notlar.txt` bulunmadığını varsayalım:
 
-#kod-cikti(columns: (1.25fr, 1fr), baslik: "Eksik dosyayı kontrollü karşılama")[
+#kod-cikti(columns: (1.5fr, 1fr), baslik: "Eksik dosyayı kontrollü karşılama", baslik-yeri: "sag")[
 ```python
 from pathlib import Path
 
@@ -47,7 +47,7 @@ Bazı durumlarda dosya yoksa hata almak yerine varsayılan bir içerik oluşturm
 
 Dosya açmadan önce yalnızca metin dosyasının varlığını kontrol etmek için genellikle `is_file()` daha açık bir seçimdir:
 
-#kod-cikti(columns: (1.25fr, 1fr), baslik: "Dosya varsa oku, yoksa bilgilendir", aciklama: [Bu örnekte `ogrenci.txt` dosyasının bulunmadığı varsayılmıştır. Dosya varsa `else` yerine `if` bloğu çalışır.])[
+#kod-cikti(columns: (1.25fr, 1fr), baslik: "Dosya varsa oku, yoksa bilgilendir", aciklama: [Bu örnekte `ogrenci.txt` dosyasının bulunmadığı varsayılmıştır. Dosya varsa `else` yerine `if` bloğu çalışır.],baslik-yeri: "sag")[
 ```python
 from pathlib import Path
 
@@ -67,6 +67,10 @@ Yol var mı? False
 Bir dosya mı? False
 Henüz öğrenci kaydı oluşturulmadı.
 ```
+]
+
+#not_block(title: "İki Kontrolün Farkı:")[
+  `exists()` yolda bir dosya ya da klasör varsa `True`, `is_file()` ise yalnızca gerçek bir dosya varsa `True` döndürür. Dosya mevcutken iki kontrol de `True` olur; yol bir klasöre işaret ediyorsa yalnızca `exists()` `True` kalır. Bu nedenle metin dosyalarında `is_file()` kullanmak, klasörün yanlışlıkla dosya gibi açılmaya çalışılmasını önler.
 ]
 
 ==== Klasör Yoksa Oluşabilecek Hata

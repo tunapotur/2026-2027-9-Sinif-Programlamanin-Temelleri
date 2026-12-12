@@ -39,6 +39,7 @@ from pathlib import Path
 
 print("Çalışma klasörü:", Path.cwd())
 yol = Path("veriler") / "notlar.txt"
+
 print("Göreceli yol:", yol.as_posix())
 print("Tam yol:", (Path.cwd() / yol).as_posix())
 ```
@@ -50,7 +51,7 @@ Tam yol: C:/Okul/Proje/veriler/notlar.txt
 ```
 ]
 
-Bu terminal çıktısı örnektir; kendi bilgisayarınızda klasör adları farklı görünür. `as_posix()` yolu eğik çizgili metin olarak gösterir ve özellikle ekran çıktılarında biçimi standartlaştırır.
+Kodun çalıştırıldığı bilgisayara göre klasör adları farklı görünür. `as_posix()` yolu eğik çizgili metin olarak gösterir.
 
 ==== pathlib ile Taşınabilir Yol Oluşturma
 
@@ -62,7 +63,6 @@ from pathlib import Path
 
 klasor = Path("veriler")
 dosya_yolu = klasor / "ogrenciler.txt"
-
 with dosya_yolu.open("w", encoding="utf-8") as dosya:
     dosya.write("Ece\n")
 ```

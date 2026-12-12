@@ -5,69 +5,52 @@
 
 === Karakter Dizilerinde Karşılaştırma ve Büyük/Küçük Harf Duyarlılığı
 
-Karakter dizilerinde `==` operatörü iki metnin aynı karakterleri aynı sırada içerip içermediğini, `!=` operatörü ise farklı olup olmadıklarını denetler. Karakter sayısı, boşluklar, noktalama işaretleri ve büyük/küçük harf biçimi sonucu etkiler. Örneğin `"Python"` ile `"python"` farklı, `"5"` metni ile `5` sayısı da farklı değerlerdir.
+Karakter dizilerinde `==` operatörü iki metnin aynı karakterleri aynı sırada içerip içermediğini denetler. Karakter sayısı, boşluklar, noktalama işaretleri ve büyük/küçük harf biçimi sonucu etkiler. Örneğin `"Python"` ile `"python"` farklı, `"5"` metni ile `5` sayısı da farklı değerlerdir.
 
-`<`, `>`, `<=` ve `>=` operatörleri metinleri *sözlük sırasına benzer biçimde*, ancak doğrudan *Unicode kod noktalarına* göre karşılaştırır. Önce ilk karakterler karşılaştırılır; farklı oldukları ilk konum sonucu belirler. Bir metin diğerinin başlangıcıyla aynıysa daha kısa olan metin küçük kabul edilir. Bu sıralama Türkçe alfabeye veya bilgisayarın dil ayarına göre yapılan özel bir alfabetik sıralama değildir.
-
-#kod-cikti(baslik: "Eşitlik ve Sözlük Sırası Karşılaştırması", columns: (30em, auto), baslik-yeri: "sol")[
+#kod-cikti(baslik: "Eşitlik Karşılaştırması", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("elma" == "elma")
-print("armut" < "elma")
-print("kar" < "karma")
 print("Python" == "python")
 print("5" == 5)
 ```
 ][
 ```text
 True
-True
-True
 False
 False
 ```
 ]
 
-Her karakterin Unicode sisteminde sayısal bir kod noktası vardır ve `ord(karakter)` fonksiyonu bu değeri verir. Büyük harflerle küçük harflerin kod noktaları farklı olduğu için sıralama sonuçları bazen günlük alfabe beklentisinden uzaklaşabilir. Örneğin temel Latin karakterlerinde büyük `A` kodu `65`, küçük `a` kodu `97` olduğundan\ `"a" > "A"` sonucu `True` olur.
+Her karakterin Unicode sisteminde sayısal bir kod noktası vardır ve `ord(karakter)` fonksiyonu bu değeri verir. Büyük ve küçük harflerin kod noktaları farklı olduğu için `==` harf biçimine duyarlıdır. Örneğin `A` kod noktası `65`, `a` kod noktası `97` olduğundan `"A" == "a"` sonucu `False` olur.
 
-#kod-cikti(baslik: "Unicode Kod Noktalarının Karşılaştırmaya Etkisi", columns: (30em, auto), baslik-yeri: "sol")[
+#kod-cikti(baslik: "Kod Noktaları ve Harf Duyarlılığı", columns: (30em, auto), baslik-yeri: "sol")[
 ```python
 print("A ve a kodları:", ord("A"), ord("a"))
-print("a > A:", "a" > "A")
-print("Kod < kod:", "Kod" < "kod")
-print("araba < armut:", "araba" < "armut")
+print("A == a:", "A" == "a")
+print("Python == python:", "Python" == "python")
 print("İ ve ı kodları:", ord("İ"), ord("ı"))
+print("İ == i:", "İ" == "i")
 ```
 ][
 ```text
 A ve a kodları: 65 97
-a > A: True
-Kod < kod: True
-araba < armut: True
+A == a: False
+Python == python: False
 İ ve ı kodları: 304 305
+İ == i: False
 ```
 ]
 
-Sayı görünümlü metinlerde karşılaştırma sayısal büyüklüğe göre yapılmaz. `"10" < "2"` ifadesinde önce `'1'` ile `'2'` karakterleri karşılaştırıldığı için sonuç `True` olur. Amaç sayısal büyüklüğü karşılaştırmaksa metinler önce `int()` veya `float()` ile uygun sayı türüne dönüştürülmelidir.
+Kullanıcıdan alınan metinler, yazım farklılıkları yüzünden doğrudan `==` ile karşılaştırıldığında beklenmedik biçimde `False` dönebilir. Örneğin `"Python"` ile `"  pYTHON  "` aynı anlama gelse de boşluklar ve harf biçimi nedeniyle eşit çıkmaz. Bu farklılıkları gidermek için iki metne de aynı *normalizasyon* işlemi uygulanır:
 
-#kod-cikti(baslik: "Sayısal Metin Tuzağı", columns: (30em, auto), baslik-yeri: "sol")[
-```python
-print("Metin olarak:", "10" < "2")
-print("Sayı olarak:", 10 < 2)
-print("Dönüşümden sonra:", int("10") < int("2"))
-```
-][
-```text
-Metin olarak: True
-Sayı olarak: False
-Dönüşümden sonra: False
-```
-]
++ `strip()` metnin başındaki ve sonundaki istenmeyen boşlukları kaldırır.
++ `lower()` bütün harfleri küçük harfe çevirir; `casefold()` ise harf biçiminden bağımsız karşılaştırma için daha güçlü bir dönüşüm sağlar.
 
-Kullanıcıdan alınan metinleri karşılaştırmadan önce çoğunlukla *normalizasyon* yapılır: `strip()` ile uçlardaki istenmeyen boşluklar kaldırılır, `lower()` veya daha güçlü karşılaştırma için `casefold()` ile harf biçimi ortak hâle getirilir. Bu işlemler yeni metin döndürür; özgün kullanıcı girişini saklamak istiyorsanız normalize edilmiş değeri ayrı bir değişkende tutabilirsiniz.
+Bu metotlar özgün metni değiştirmez, yeni bir karakter dizisi döndürür. Bu nedenle karşılaştırmadan önce her iki tarafa da *aynı* işlemi uygulamak gerekir. Özgün kullanıcı girişini ayrıca saklamak isterseniz normalize edilmiş değeri ayrı bir değişkende tutabilirsiniz.
 
 Python'ın `lower()` ve `casefold()` dönüşümleri Türkçe yerel ayarını otomatik uygulamaz. `I` harfi `i` harfine dönüşürken `ı` harfi `ı` olarak kalır; `İ` harfinin dönüşümünde ise `i` ile birleştirici nokta (U+0307) oluşur. Bu nedenle Türkçe `I/i/İ/ı` eşleştirmelerinde sonuçları test etmek ve gerekiyorsa uygulamaya özel bir dönüşüm kuralı kullanmak gerekir.
 
-#kod-cikti(baslik: [Normalize Ederek Karşılaştırma ve\ Türkçe Harf Sınırı], columns: (30em, auto), baslik-yeri: "sag")[
+#kod-cikti(baslik: [Normalizasyon ve Türkçe Harf Sınırı], columns: (30em, auto), baslik-yeri: "sag")[
 ```python
 kayitli = "Python"
 giris = "  pYTHON  "
@@ -77,6 +60,9 @@ normal = giris.strip().lower()
 print("Normalize eşitlik:", normal == kayitli.lower())
 print("I ile ı eşit mi?", "I".lower() == "ı".lower())
 print("İ ile i eşit mi?", "İ".lower() == "i".lower())
+print("Straße casefold:", "Straße".casefold())
+print("İ casefold (ascii):", ascii("İ".casefold()))
+print("I/ı eşit mi?", "I".casefold() == "ı".casefold())
 ```
 ][
 ```text
@@ -84,9 +70,8 @@ Doğrudan eşitlik: False
 Normalize eşitlik: True
 I ile ı eşit mi? False
 İ ile i eşit mi? False
+Straße casefold: strasse
+İ casefold (ascii): 'i\u0307'
+I/ı eşit mi? False
 ```
-]
-
-#not_block(title: "Doğru Operatörü Seçin:")[
-  Metnin içeriği aynı mı diye bakmak için `==`, sayısal büyüklüğü karşılaştırmak için sayıya dönüştürülmüş değerlerle `<` veya `>` kullanılır. Harf biçiminden kaynaklanan farklar önemsizse karşılaştırmadan önce her iki metne de aynı normalizasyon işlemi uygulanmalıdır.
 ]

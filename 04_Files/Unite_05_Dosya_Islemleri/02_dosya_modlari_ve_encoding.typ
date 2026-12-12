@@ -81,8 +81,6 @@ Mert
 ```
 ]
 
-Aynı kod yeniden çalıştırılırsa iki isim bir kez daha sona eklenir; çünkü `"a"` önceki kayıtları temizlemez.
-
 ==== encoding="utf-8" Neden Kullanılır?
 
 Bilgisayar metni sayısal değerlere dönüştürerek saklar. Kullanılan karakter kodlaması, harflerle bu sayısal değerlerin nasıl eşleştiğini belirler. *UTF-8*, Türkçedeki `ç, ğ, ı, İ, ö, ş, ü` karakterlerini ve dünyadaki pek çok yazı sistemini destekleyen yaygın bir kodlamadır.
@@ -101,8 +99,4 @@ with open("turkce.txt", "r", encoding="utf-8") as dosya:
 ```text
 İğne, çiçek, şeker, öğrenci
 ```
-]
-
-#not_block(title: "Kural:")[
-  Aynı metin dosyasını yazarken ve okurken aynı karakter kodlamasını kullanın. Bu ünitedeki bütün metin ve JSON dosyalarında açıkça `encoding="utf-8"` belirteceğiz.
 ]

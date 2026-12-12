@@ -11,7 +11,7 @@ Sözlükler ögelerin ekleme sırasını korur; ancak `list.sort()` gibi kendi y
 
 `sorted(sozluk)` sözlüğün anahtarlarını küçükten büyüğe veya metinlerde alfabetik sıraya göre verir. `sorted(sozluk.items())` ise `(anahtar, değer)` demetlerini önce anahtara göre sıralar:
 
-#kod-cikti(baslik: "Anahtar ve Öge Listesi Üretme", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Anahtar ve Öge Listesi Üretme", columns: (1.2fr, 1fr), baslik-yeri: "sag")[
 ```python
 notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}
 
@@ -33,9 +33,9 @@ print("Özgün:", notlar)
 
 `items()` üzerindeki her öge `(anahtar, değer)` biçiminde bir demettir. Sıralama ölçütünü değer yapmak için `key=lambda oge: oge[1]` yazılır. Buradaki `oge[0]` anahtarı, `oge[1]` ise değeri temsil eder:
 
-#kod-cikti(baslik: "Notlara Göre Artan ve Azalan Sıralama", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
-```python
-notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}
+#kod-blok(width: 100%)[
+    ```python
+notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}              #Notlara Göre Artan ve Azalan Sıralama
 
 artan = sorted(notlar.items(), key=lambda oge: oge[1])
 azalan = sorted(notlar.items(), key=lambda oge: oge[1], reverse=True)
@@ -43,8 +43,10 @@ azalan = sorted(notlar.items(), key=lambda oge: oge[1], reverse=True)
 print("Artan:", artan)
 print("Azalan:", azalan)
 ```
-][
-```text
+]
+
+#output-box()[
+    ```text
 Artan: [('Mehmet', 75), ('Ayşe', 85), ('Ali', 90)]
 Azalan: [('Ali', 90), ('Ayşe', 85), ('Mehmet', 75)]
 ```
@@ -56,21 +58,25 @@ Azalan: [('Ali', 90), ('Ayşe', 85), ('Mehmet', 75)]
 
 `sorted()` sonucu listedir. Anahtar-değer çiftlerinden oluşan bu liste `dict()` fonksiyonuna verilerek yeni bir sözlüğe dönüştürülebilir. Yeni sözlük, ögeleri listenin sırasıyla eklediği için bu ekleme sırasını korur:
 
-#kod-cikti(baslik: "Azalan Not Sırasıyla Yeni Sözlük", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
-```python
-notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}
+#kod-blok(width: 100%)[
+    ```python
+notlar = {"Mehmet": 75, "Ali": 90, "Ayşe": 85}                   #Azalan Not Sırasıyla Yeni Sözlük
+
 azalan_liste = sorted(notlar.items(), key=lambda oge: oge[1], reverse=True)
 azalan_sozluk = dict(azalan_liste)
 
 print("Yeni sözlük:", azalan_sozluk)
 print("Özgün sözlük:", notlar)
 ```
-][
-```text
+]
+
+#output-box()[
+    ```text
 Yeni sözlük: {'Ali': 90, 'Ayşe': 85, 'Mehmet': 75}
 Özgün sözlük: {'Mehmet': 75, 'Ali': 90, 'Ayşe': 85}
 ```
 ]
+
 
 Bu işlem özgün sözlüğü yerinde sıralamış olmaz; sıralı ekleme düzenine sahip *yeni bir sözlük* oluşturur. Yeni sözlüğe sonradan başka bir anahtar eklenirse bu öge sona eklenir; sözlük kendiliğinden yeniden sıralanmaz.
 

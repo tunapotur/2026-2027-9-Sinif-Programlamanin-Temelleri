@@ -36,7 +36,7 @@ print("Eski metin:", ad)
 print("Yeni metin:", yeni_ad)
 ```
 ]
-
+#block(breakable: false)[
 *Soru 4: Döngü ile Sesli Harf ve İndeks Analizi*
 #kod-blok(width: 100%)[
 ```python
@@ -55,6 +55,7 @@ for indeks in range(len(kelime)):
 print("Sesli harf sayısı:", sesli_adedi)
 print("a harflerinin indeksleri:", ", ".join(a_indeksleri))
 ```
+]
 ]
 
 #block(breakable: false)[
@@ -123,6 +124,7 @@ for aranan in ["a", "x"]:
 ```
 ]
 
+#block(breakable: false)[
 *Soru 9: Rapor Dosyalarını Süzme ve Adlarını Ayıklama*
 #kod-blok(width: 100%)[
 ```python
@@ -135,6 +137,7 @@ for dosya in dosyalar:
     else:
         print("Atlandı:", dosya)
 ```
+]
 ]
 
 #[
@@ -206,6 +209,7 @@ print("Boş satır örneği:", ornek.splitlines())
 ```
 ]
 
+#block(breakable: false)[
 *Soru 13: casefold() ile Harf Duyarsız Eşleştirme*
 #kod-blok(width: 100%)[
 ```python
@@ -223,4 +227,5 @@ print("İ casefold:", ascii("İ".casefold()))
 print("İ ile i eşleşmesi:", "İ".casefold() == "i".casefold())
 print("I ile ı eşleşmesi:", "I".casefold() == "ı".casefold())
 ```
+]
 ]

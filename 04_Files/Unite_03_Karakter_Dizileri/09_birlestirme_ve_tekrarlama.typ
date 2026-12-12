@@ -5,8 +5,7 @@
 
 === Karakter Dizilerini Birleştirmek ve Tekrarlamak (+ ve \* Operatörleri)
 
-`+` operatörü iki karakter dizisini uç uca ekleyerek yeni bir karakter dizisi oluşturur.
-
+`+` operatörü iki karakter dizisini uç uca ekleyerek yeni bir karakter dizisi oluşturur.\
 `*` operatörü ise bir karakter dizisini belirtilen tam sayı kadar art arda tekrarlar. Bu işlem ayraç çizgileri, desenler ve tekrarlanan kısa metinler oluşturmak için kullanışlıdır.
 
 #kod-cikti(baslik: "Birleştirme ve Tekrarlama", columns: (30em, auto), baslik-yeri: "sag")[

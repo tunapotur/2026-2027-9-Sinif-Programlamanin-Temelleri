@@ -11,7 +11,7 @@ Bir sözlüğü başka bir değişkene atamak ile onun kopyasını oluşturmak a
 
 `yeni = eski` atamasından sonra `eski` ve `yeni` aynı sözlüğü gösterir. Bir değişken üzerinden yapılan değişiklik, diğer değişkenle bakıldığında da görünür. Python'da iki adın aynı nesneyi gösterip göstermediği `is` operatörüyle kontrol edilebilir:
 
-#kod-cikti(baslik: "Referans Paylaşımı", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Referans Paylaşımı", columns: (1fr, 1.2fr), baslik-yeri: "sag")[
 ```python
 eski = {"ad": "Elif", "notlar": [80, 90]}
 yeni = eski
@@ -65,13 +65,13 @@ Her iki yöntem de *sığ kopya (shallow copy)* üretir. Yani yeni bir dış sö
 
 Sığ kopyada dış sözlükler farklı olsa da içerideki liste veya sözlükler ortak kalabilir. Bu nedenle kopyanın iç listesini değiştirmek özgün sözlüğü de etkiler:
 
-#kod-cikti(baslik: "Sığ Kopyada İç Listenin Paylaşılması", columns: (1.05fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Sığ Kopyada İç Listenin Paylaşılması", columns: (1.75fr, 1fr), baslik-yeri: "sag")[
 ```python
 eski = {"ad": "Elif", "notlar": [80, 90]}
 kopya = eski.copy()
 
-kopya["ad"] = "Deniz"          # Yalnızca dış sözlüğü etkiler.
-kopya["notlar"].append(100)    # Ortak iç listeyi değiştirir.
+kopya["ad"] = "Deniz"       # Yalnızca dış sözlüğü etkiler.
+kopya["notlar"].append(100) # Ortak iç listeyi değiştirir.
 
 print(kopya is eski)
 print(kopya["notlar"] is eski["notlar"])

@@ -7,9 +7,7 @@
 
 === Dosya İşlemlerinde Temel Mantık ve open() Fonksiyonu
 
-Program çalışırken değişkenlerde tuttuğumuz veriler bellekte (RAM) bulunur. Program kapandığında bu veriler genellikle kaybolur. Bir öğrenci listesini, oyun skorunu veya günlük notlarını daha sonra yeniden kullanabilmek için verileri bir *dosyaya kaydetmemiz* gerekir. Verilerin program kapandıktan sonra da saklanabilmesine *veri kalıcılığı (data persistence)* denir.
-
-*I/O*, İngilizce *Input/Output* (girdi/çıktı) sözcüklerinin kısaltmasıdır. Dosyadan veri okuma programa girdi sağlarken dosyaya veri yazma bir çıktı işlemidir. Bu ünitede özellikle *metin dosyaları* ve *JSON dosyaları* üzerinde çalışacağız.
+Program çalışırken değişkenlerde tuttuğumuz veriler bellekte (RAM) bulunur. Program kapandığında bu veriler genellikle kaybolur. Bir öğrenci listesini, oyun skorunu veya günlük notlarını daha sonra yeniden kullanabilmek için verileri bir *dosyaya kaydetmemiz* gerekir. Verilerin program kapandıktan sonra da saklanabilmesine *veri kalıcılığı (data persistence)* denir. *I/O*, İngilizce *Input/Output* (girdi/çıktı) sözcüklerinin kısaltmasıdır. Dosyadan veri okuma programa girdi sağlarken dosyaya veri yazma bir çıktı işlemidir.
 
 ==== Dosya İşlemlerinin Yaşam Döngüsü
 
@@ -42,7 +40,7 @@ dosya = open(dosya_yolu, mode="r", encoding="utf-8")
 
 Aşağıdaki program `notlar.txt` dosyasını yazma modunda açar, bir satır yazar ve dosyayı kapatır. Dosya yoksa yazma modu onu oluşturur:
 
-#kod-cikti(columns: (1.3fr, 1fr), baslik: "open(), write() ve close()", baslik-yeri: "sol", aciklama: [`write()` dosyaya metin yazar. `\n`, dosyada yeni satıra geçilmesini sağlar.])[
+#kod-cikti(columns: (1.3fr, 1fr), baslik: "open(), write() ve close()", baslik-yeri: "sag")[
 ```python
 dosya = open("notlar.txt", "w", encoding="utf-8")
 dosya.write("Merhaba, dosya!\n")
@@ -57,6 +55,8 @@ Kayıt tamamlandı.
 Dosya kapalı mı? True
 ```
 ]
+
+`write()` dosyaya metin yazar. `\n`, dosyada yeni satıra geçilmesini sağlar.
 
 İşlem sonunda `notlar.txt` dosyasının içeriği `Merhaba, dosya!` olur. Buradaki `closed` özelliği dosyanın kapanıp kapanmadığını gösterir.
 
@@ -73,7 +73,7 @@ Sınıf: 9-A
 
 Dosyayı okuma modunda açıp `read()` ile bütün içeriğini alabiliriz:
 
-#kod-cikti(columns: (1.25fr, 1fr))[
+#kod-cikti(columns: (1.25fr, 1fr),)[
 ```python
 dosya = open("bilgi.txt", "r", encoding="utf-8")
 icerik = dosya.read()
@@ -93,12 +93,10 @@ Dosya kapalı mı? True
 `print()` normalde kendi satır sonunu ekler. Dosyadan okunan metnin sonunda zaten `\n` bulunduğundan fazladan boş satır oluşmaması için örnekte `end=""` kullanılmıştır.
 
 #not_block(title: "Dikkat:")[
-  Dosyayı `close()` ile kapatmayı unutmak kaynakların gereksiz yere açık kalmasına ve bazı durumlarda veri kaybına yol açabilir. Bir hata oluştuğunda kapatma satırına hiç ulaşılmayabilir. Bu nedenle günlük programlarda dosyayı otomatik kapatan `with open()` yapısı tercih edilir.
-]
-
-==== Temel Kurallar
-
-- Okuma modunda açılan dosyanın var olması gerekir; yoksa `FileNotFoundError` oluşur.
+- Dosyayı `close()` ile kapatmayı unutmak kaynakların gereksiz yere açık kalmasına ve bazı durumlarda veri kaybına yol açabilir. Bir hata oluştuğunda kapatma satırına hiç ulaşılmayabilir. Bu nedenle günlük programlarda dosyayı otomatik kapatan `with open()` yapısı tercih edilir.
 - Yazma modu mevcut dosyanın içeriğini silebildiği için dikkatli kullanılmalıdır.
 - Dosya adı ile dosya yolu aynı kavram değildir: `notlar.txt` bir dosya adıyken `veriler/notlar.txt` göreceli bir dosya yoludur.
-- Eğitim çalışmalarında `notlar.txt`, `ogrenciler.json` gibi kısa, anlamlı ve programa ait dosya adları kullanılmalı; sistem dosyaları üzerinde deneme yapılmamalıdır.
+]
+
+
+

@@ -13,7 +13,7 @@ Temel yazımı `sozluk.setdefault(anahtar, varsayilan)` biçimindedir:
 + Anahtar *yoksa* `anahtar: varsayilan` ögesini sözlüğe ekler ve varsayılan değeri döndürür.
 + Varsayılan değer verilmezse `None` kullanılır.
 
-#kod-cikti(baslik: "Var Olan ve Olmayan Anahtarlarda setdefault()", columns: (1.05fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "Var Olan ve Olmayan Anahtarlarda setdefault()", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
 ```python
 ayarlar = {"tema": "koyu"}
 mevcut = ayarlar.setdefault("tema", "açık")
@@ -40,7 +40,7 @@ Sözlük: {'tema': 'koyu', 'dil': 'tr', 'bildirim': None}
 
 İki metot da anahtar yoksa hata oluşturmak yerine bir değer döndürebilir. Temel fark, *`get()` sözlüğü değiştirmezken `setdefault()` eksik anahtarı sözlüğe eklemesidir.*
 
-#kod-cikti(baslik: "get() Okur, setdefault() Gerektiğinde Ekler", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "get() Okur, setdefault() Gerektiğinde Ekler", columns: (1.1fr, 1fr), baslik-yeri: "sag")[
 ```python
 stok = {"Kalem": 10}
 get_sonucu = stok.get("Defter", 0)
@@ -63,9 +63,9 @@ Son stok: {'Kalem': 10, 'Silgi': 0}
 #icerik-tablo(
   tablo_baslik: "get() ve setdefault() Karşılaştırması",
   sutunlar: (1fr, 1fr, 1fr),
-  sutun_basliklari: ("Durum", "`get(k, v)`", "`setdefault(k, v)`"),
+  sutun_basliklari: ("Durum", [`get(k, v)`], [`setdefault(k, v)`]),
   icerik_hizalama: (left + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 7pt,
+  dikey-bosluk: 4.7pt,
   [Anahtar varsa], [Mevcut değeri döndürür], [Mevcut değeri korur ve döndürür],
   [Anahtar yoksa], [`v` döndürür], [`k: v` ögesini ekler ve `v` döndürür],
   [Sözlüğe ekleme], [Yapmaz], [Anahtar yoksa yapar],
@@ -75,7 +75,7 @@ Son stok: {'Kalem': 10, 'Silgi': 0}
 
 Bir kelimeyle ilk kez karşılaşıldığında sayacını `0` ile başlatmak, sonraki karşılaşmalarda ise mevcut sayıyı korumak için `setdefault()` kullanılabilir:
 
-#kod-cikti(baslik: "setdefault() ile Kelime Sayacı", columns: (1fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: "setdefault() ile Kelime Sayacı", columns: (2fr, 1fr), baslik-yeri: "sag")[
 ```python
 kelimeler = ["elma", "armut", "elma", "kiraz", "armut", "elma"]
 sayac = {}

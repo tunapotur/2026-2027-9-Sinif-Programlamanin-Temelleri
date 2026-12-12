@@ -3,7 +3,7 @@
 #import "../../lib/kod-bloklari.typ": *
 #import "../../lib/icerik-tablo.typ": *
 
-=== Sözlük Yapılarını JSON Formatında Saklama ve Okuma (json.dump() ve json.load())
+=== Sözlük Yapılarını JSON Formatında Saklama ve Okuma
 
 Bir sözlüğü `write(str(ogrenci))` biçiminde dosyaya yazmak mümkün görünse de bu metin güvenilir bir veri dosyası biçimi değildir. Python sözlük gösterimindeki tek tırnak, `True` ve `None` gibi ifadeler başka programlar tarafından anlaşılmayabilir. Bunun yerine yapılandırılmış veriler için *JSON (JavaScript Object Notation)* kullanılır.
 
@@ -53,8 +53,14 @@ with open("ogrenci.json", "w", encoding="utf-8") as dosya:
 
 `json.load(dosya)`, okuma için açılmış JSON dosyasındaki veriyi Python nesnesine dönüştürür:
 
-#kod-cikti(columns: (1.35fr, 1fr), baslik: "Kaydet, geri oku ve türleri koru", aciklama: [Aynı program önce sözlüğü kaydeder, ardından dosyadan okur. Ekran çıktısında JSON'daki `true` değerinin Python'da `True` olduğuna dikkat edin.])[
-```python
+#align(center)[*Kaydet, geri oku ve türleri koru*]
+#grid(
+    columns: (1.75fr, 1fr),
+    gutter: 10pt,
+    align: horizon,
+    [
+        #kod-blok(width: 100%)[
+            ```python
 import json
 
 ogrenci = {
@@ -77,17 +83,19 @@ print("Yaşın türü:", type(okunan["yas"]))
 print("Aktif:", okunan["aktif"])
 print("Notlar türü:", type(okunan["notlar"]))
 ```
-][
-```text
+        ]
+    ],
+    [
+        #output-box()[
+            ```text
 Ad: Çağla
 Yaş: 14
 Yaşın türü: <class 'int'>
 Aktif: True
 Notlar türü: <class 'list'>
 ```
-]
-
-Oluşan dosyanın içeriği şöyledir:
+        ]
+        
 
 #output-box(title: "ogrenci.json İçeriği")[
 ```json
@@ -104,9 +112,14 @@ Oluşan dosyanın içeriği şöyledir:
 ```
 ]
 
+    ]
+)
+
+Aynı program önce sözlüğü kaydeder, ardından dosyadan okur. Ekran çıktısında JSON'daki `true` değerinin Python'da `True` olduğuna dikkat edin.
+
 ==== Sayısal Anahtarların Metne Dönüşmesi
 
-#kod-cikti(columns: (1.3fr, 1fr))[
+#kod-cikti(columns: (2fr, 1fr))[
 ```python
 import json
 

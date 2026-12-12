@@ -49,7 +49,7 @@ Köşeli parantezler soldan sağa doğru izlenir: Önce `ogrenciler` listesine, 
 
 Aşağıdaki program Mert'e yeni not ekler, listeye yeni bir öğrenci ekler, veriyi JSON dosyasına kaydeder ve dosyadan geri okuyarak ortalamaları hesaplar:
 
-#kod-cikti(columns: (1.35fr, 1fr), baslik: "İç içe veriyi güncelleme ve kalıcı saklama")[
+#kod-cikti(columns: (auto), baslik: [İç içe veriyi güncelleme ve kalıcı saklama], baslik-yeri: "sol", breakable: true)[
 ```python
 import json
 
@@ -92,10 +92,6 @@ Burada `append(100)` mevcut not listesini değiştirirken ikinci `append(...)` �
 JSON dosyası genellikle *tek bir bütün belgedir*. Yeni öğrenci eklemek için dosyanın sonuna `"a"` modunda ikinci bir sözlük yazmak, öğrenciyi mevcut listenin içine eklemez. Örneğin art arda yazılmış `{...}{...}` metni tek bir geçerli JSON belgesi değildir.
 
 Bu nedenle değişikliklerde oku — değiştir — `"w"` ile yeniden kaydet akışı kullanılır. Buradaki `"w"` kullanımı bilinçlidir: Amaç eski JSON belgesini güncel ve eksiksiz belgeyle değiştirmektir. Küçük uygulamalarda bu yöntem yeterlidir; önemli verilerde önce yedek almak iyi bir alışkanlıktır.
-
-#not_block(title: "Önemli Ayrım:")[
-  Metin günlüğüne yeni satır eklemek için `"a"` uygundur. Ancak JSON nesnesinin içindeki bir listeye kayıt eklemek için önce `json.load()`, ardından Python'da `append()`, son olarak bütün veriyle `json.dump()` gerekir.
-]
 
 ==== Eksik veya Bozuk JSON Dosyasını Yönetme
 

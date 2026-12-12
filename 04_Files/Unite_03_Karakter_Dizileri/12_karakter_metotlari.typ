@@ -7,13 +7,11 @@
 
 Metotlar, belirli bir veri türüyle birlikte çalışan hazır fonksiyonlardır. Karakter metotları `metin.metot_adi()` biçiminde nokta ile çağrılır; metne göre değişiklik yapma, arama, parçalama, biçimlendirme veya içerik kontrolü gibi işlemleri kolaylaştırır.
 
-Karakter dizileri değiştirilemez olduğu için `replace()`, `upper()` ve `strip()` gibi dönüşüm metotları asıl metni değiştirmez, yeni bir karakter dizisi döndürür. `find()` bir indeks, `count()` bir adet, `is...()` metotları ise mantıksal değer döndürür. Bu nedenle her metodun ne döndürdüğünü bilmek ve gerektiğinde sonucu bir değişkene atamak önemlidir.
+Karakter dizileri değiştirilemez olduğu için `replace()`, `upper()` ve `strip()` gibi dönüşüm metotları asıl metni değiştirmez, yeni bir karakter dizisi döndürür. Bu nedenle her metodun ne döndürdüğünü bilmek ve gerektiğinde sonucu bir değişkene atamak önemlidir.
 
 ==== format() Metodu ve f-string
 
 `format()` metodu, bir metin şablonundaki süslü parantezlerin (`{}`) yerine sırayla verilen değerleri yerleştirir. Böylece metin ve değişkenleri `+` ile parça parça birleştirmeden okunaklı bir çıktı hazırlanabilir. f-string ise karakter dizisinin başına `f` yazılarak oluşturulur ve değişkenlerin ya da ifadelerin doğrudan `{ifade}` içine yazılmasını sağlar.
-
-Her iki yöntemde de sayısal değer için `str()` yazmak gerekmez. f-string içindeki `{puan:.1f}` gibi bir biçim belirteci, ondalık sayının virgülden sonra bir basamakla gösterilmesini sağlar.
 
 #kod-cikti(baslik: "format() ve f-string", columns: (31em, auto), baslik-yeri: "sag")[
 ```python
@@ -24,16 +22,19 @@ puan = 92.5
 metin = "Öğrenci: {}, Sınıf: {}, Puan: {}".format(
     ad, sinif, puan
 )
-
 print(metin)
 print(f"Öğrenci: {ad}, Sınıf: {sinif}, Puan: {puan}")
 print(f"Yıl sonu ortalaması: {puan:.1f}")
+print("İndisli sıralama: {1}, {0}".format(ad, sinif))
+print("İsimli yer tutucu: {p}".format(p=puan))
 ```
 ][
 ```text
 Öğrenci: Ece, Sınıf: 9-A, Puan: 92.5
 Öğrenci: Ece, Sınıf: 9-A, Puan: 92.5
 Yıl sonu ortalaması: 92.5
+İndisli sıralama: 9-A, Ece
+İsimli yer tutucu: 92.5
 ```
 ]
 
@@ -143,9 +144,7 @@ Elma, Armut, Muz
 
 ==== split() Metodu
 
-`split()` metodu, bir karakter dizisini ayraçlardan bölerek parçalardan oluşan bir *liste* döndürür. Argüman verilmezse boşluk, sekme ve satır sonu gibi boşluk karakterlerine göre böler; art arda gelen boşlukları tek ayraç gibi değerlendirir.
-
-`split(ayrac)` yazımında belirtilen ayraç esas alınır. İsteğe bağlı ikinci argüman (`maxsplit`), en fazla kaç bölme işlemi yapılacağını belirler. `split()` ile `join()` bu nedenle birbirini tamamlayan metotlardır.
+`split()` metodu, argümansız kullanılırsa boşluk, sekme ve satır sonu gibi boşluk karakterlerine göre bir karakter dizisini bölerek parçalardan oluşan bir *liste* döndürür. `split(ayrac)` yazımında belirtilen ayraç esas alınır.
 
 #kod-cikti(baslik: "Metni Listeye Bölme", columns: (30em, auto), baslik-yeri: "sag")[
 ```python
@@ -173,7 +172,7 @@ print(tarih.split("-", 1))
 
 Bu metotlara isteğe bağlı bir karakter grubu da verilebilir; böylece boşluk yerine belirtilen karakterler uçlardan temizlenir. Aşağıdaki örnekte `repr()`, kalan boşlukların tırnak içinde görülmesini sağlamak için kullanılmıştır.
 
-#kod-cikti(baslik: "Baş ve Sondaki Boşlukları Temizleme", columns: (30em, auto), baslik-yeri: "sol")[
+#kod-cikti(baslik: "Baş ve Sondaki Boşlukları Temizleme", columns: (31em, auto), baslik-yeri: "sol")[
 ```python
 ham = "   Python   "
 
@@ -182,6 +181,8 @@ print("lstrip:", repr(ham.lstrip()))
 print("rstrip:", repr(ham.rstrip()))
 print("Orijinal:", repr(ham))
 print("Noktaları temizle:", "...Python...".strip("."))
+print("Köşeli parantezleri sil:", "[Python]".strip("[]"))
+print("Soldan sıfırları sil:", "00042".lstrip("0"))
 ```
 ][
 ```text
@@ -190,6 +191,8 @@ lstrip: 'Python   '
 rstrip: '   Python'
 Orijinal: '   Python   '
 Noktaları temizle: Python
+Köşeli parantezleri sil: Python
+Soldan sıfırları sil: 42
 ```
 ]
 

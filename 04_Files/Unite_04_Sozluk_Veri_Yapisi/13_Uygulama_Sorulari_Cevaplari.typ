@@ -164,6 +164,8 @@ print("9/C öğretmeni:", ogretmen)
 ```
 ]
 
+
+#block(breakable: false)[
 *Soru 10: Sözlük Listesiyle Kapsamlı Envanter Uygulaması*
 #kod-blok(width: 100%)[
 ```python
@@ -202,6 +204,7 @@ for urun in urunler:
 print("Elektronik ürünler:", elektronik)
 ```
 ]
+]
 
 *Soru 11: Referans, Sığ Kopya ve Derin Kopya*
 #kod-blok(width: 100%)[
@@ -226,6 +229,7 @@ print("sig is okul:", sig is okul)
 ```
 ]
 
+#block(breakable: false)[
 *Soru 12: setdefault() ile Sınıf Grupları Oluşturma*
 #kod-blok(width: 100%)[
 ```python
@@ -249,6 +253,8 @@ print("Sınıflar:", siniflar)
 print("Dönen mevcut liste:", mevcut)
 ```
 ]
+]
+
 
 *Soru 13: Notları ve Stok Kayıtlarını Sıralama*
 #kod-blok(width: 100%)[

@@ -56,7 +56,7 @@ Aşağıdaki çözümde dosya okuma, metin işleme, sözlüklerle gruplama, sır
 
 *1. Dosyadan Okuma ve Sınıf Verilerini Toplama*
 
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
 ```python
 import json
 from pathlib import Path
@@ -71,6 +71,7 @@ def ogrencileri_oku(yol):
     with yol.open("r", encoding="utf-8") as dosya:
         satirlar = dosya.read().splitlines()
 
+    
     for satir_no, satir in enumerate(satirlar, start=1):
         satir = satir.strip()
         if not satir:
@@ -116,7 +117,7 @@ for kayit in ogrenciler:
 
 *2. Raporu Sıralama, JSON'a Kaydetme ve Yazdırma*
 
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
 ```python
 for ozet in sinif_ozetleri.values():
     ozet["sinif_ortalamasi"] = round(
@@ -143,6 +144,8 @@ try:
 
     with RAPOR.open("r", encoding="utf-8") as dosya:
         okunan_rapor = json.load(dosya)
+
+
 except OSError as hata:
     print(f"Dosya işlemi başarısız: {hata}")
     raise SystemExit(1)

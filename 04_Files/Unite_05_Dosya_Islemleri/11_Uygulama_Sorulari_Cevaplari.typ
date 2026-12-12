@@ -53,7 +53,6 @@ print("Dosya içeriği:", icerik)
 ```
 ]
 
-#pagebreak()
 *Soru 4: readline() ve readlines() Birlikte*
 #kod-blok(width: 100%)[
 ```python
@@ -181,13 +180,11 @@ for ogrenci in okunan["ogrenciler"]:
 ```
 ]
 
-#pagebreak()
 *Soru 10: Kalıcı Kitaplık Uygulaması*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
 ```python
 import json
 from pathlib import Path
-
 
 def kitaplik_yukle(yol):
     try:
@@ -214,7 +211,6 @@ def kitaplik_yukle(yol):
     except json.JSONDecodeError:
         print("Hata: kitaplik.json bozuk; dosya korunmalıdır.")
         raise SystemExit(1)
-
 
 def kitap_ekle(kitaplik, yeni_kitap):
     for kitap in kitaplik["kitaplar"]:

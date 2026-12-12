@@ -35,7 +35,7 @@ Bilişim
 ```
 ]
 
-#kod-cikti(columns: (1.2fr, 1fr), baslik: "Blok dışında dosya kapalıdır", aciklama: [`icerik` değişkeni blok dışında kullanılabilir; ancak kapanmış dosyadan yeniden okuma yapılamaz.])[
+#kod-cikti(columns: (1.6fr, 1fr), baslik: "Blok dışında dosya kapalıdır")[
 ```python
 with open("dersler.txt", "r", encoding="utf-8") as dosya:
     icerik = dosya.read()
@@ -53,13 +53,13 @@ Blok dışında kapalı mı? True
 ```
 ]
 
-`dosya` değişkeni bloktan sonra da var olmaya devam eder; fakat temsil ettiği dosya artık kapalıdır. Bu nedenle `dosya.read()` çağrısı `ValueError: I/O operation on closed file.` hatası verir. Okunan metin ise `icerik` değişkeninde saklandığı için kullanılabilir.
+`icerik` değişkeni blok dışında kullanılabilir; ancak kapanmış dosyadan yeniden okuma yapılamaz. `dosya` değişkeni bloktan sonra da var olmaya devam eder; fakat temsil ettiği dosya artık kapalıdır. Bu nedenle `dosya.read()` çağrısı `ValueError: I/O operation on closed file.` hatası verir. Okunan metin ise `icerik` değişkeninde saklandığı için kullanılabilir.
 
 ==== Hata Oluşsa Bile Kapanış
 
 Elle kapatılan bir dosyada, hata `close()` satırından önce oluşursa dosya açık kalabilir. `with` yapısında ise bloktan hata ile çıkılsa bile kapatma işlemi gerçekleştirilir:
 
-#kod-cikti(columns: (1.25fr, 1fr))[
+#kod-cikti(columns: (1.75fr, 1fr))[
 ```python
 try:
     with open("sayi.txt", "w", encoding="utf-8") as dosya:
@@ -85,7 +85,7 @@ Dosya kapalı mı? True
 
 ==== Elle Kapatma ile Karşılaştırma
 
-#kod-cikti(columns: (1fr, 1fr), baslik: "Önerilen kısa ve güvenli kullanım", aciklama: [Aynı işi `open()` ve `close()` ile ayrı satırlarda yapmak mümkündür; ancak hata durumunda kapanışı yönetmek daha fazla kod gerektirir.])[
+#kod-cikti(columns: (1fr, 1fr), baslik: "Önerilen kısa ve güvenli kullanım",baslik-yeri: "sag", aciklama: [Aynı işi `open()` ve `close()` ile ayrı satırlarda yapmak mümkündür; ancak hata durumunda kapanışı yönetmek daha fazla kod gerektirir.])[
 ```python
 # Önerilen:
 with open("notlar.txt", "a", encoding="utf-8") as dosya:

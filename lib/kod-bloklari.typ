@@ -1,13 +1,13 @@
 #let _align = align
 
-#let output-box(title: "Ekran Çıktısı", width: 100%, content) = {
+#let output-box(title: "Ekran Çıktısı", width: 100%, breakable: false, content) = {
   block(
     fill: rgb("#F1F5F9"),
     stroke: (left: 3pt + rgb("#16A34A")),
     inset: (top: 8pt, x: 8pt, bottom: 5pt),
     radius: 3pt,
     width: width,
-    breakable: false
+    breakable: breakable
   )[
     #set block(spacing: 0pt)
     #set par(spacing: 0pt, leading: 0.7em)
@@ -36,7 +36,7 @@
   ]
 }
 
-#let kod-blok(body, ilk-satir: 1, satir-no: true, width: auto, boyut: 8pt) = {
+#let kod-blok(body, ilk-satir: 1, satir-no: true, width: auto, boyut: 8pt, breakable: false) = {
   // Satır numaralandırma (kapatılabilir, başlangıç değeri ayarlanabilir)
   show raw.line: it => {
     if satir-no {
@@ -57,7 +57,7 @@
     radius: 4pt,
     stroke: 0.5pt + rgb("#d0d7de"),
     width: width,
-    breakable: false,
+    breakable: breakable,
   )
   show raw.where(block: true): set text(size: boyut)
 
@@ -96,6 +96,7 @@
   columns: (auto, auto),
   gutter: 10pt,
   align: bottom,
+  breakable: false,
   kod,
   cikti,
 ) = {
@@ -108,18 +109,18 @@
     ]
   } else { none }
 
-  block(breakable: false)[
+  block(breakable: breakable)[
     #grid(
       columns: columns,
       gutter: gutter,
       align: align,
       [
         #if baslik-yeri == "sol" { baslik-icerik }
-        #kod-blok(width: 100%)[#kod]
+        #kod-blok(width: 100%, breakable: breakable)[#kod]
       ],
       [
         #if baslik-yeri == "sag" { baslik-icerik }
-        #output-box[#cikti]
+        #output-box(breakable: breakable)[#cikti]
       ],
     )
   ]

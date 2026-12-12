@@ -78,7 +78,7 @@ print(oge_listesi[0])
   sutunlar: (auto, 1fr, 1fr),
   sutun_basliklari: ("Metot", "Verdiği İçerik", "Tipik Kullanım"),
   icerik_hizalama: (left + horizon, left + horizon, left + horizon),
-  dikey-bosluk: 7pt,
+  dikey-bosluk: 8pt,
   ["`keys()`"], [Anahtarlar], [Ders adlarını veya ürün kodlarını gezme],
   ["`values()`"], [Değerler], [Notların toplamını veya ortalamasını bulma],
   ["`items()`"], ["(anahtar, değer) demetleri"], [Ad ve puanı aynı döngüde kullanma],

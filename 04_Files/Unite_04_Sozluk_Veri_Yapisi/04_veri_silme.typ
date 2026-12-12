@@ -61,6 +61,7 @@ Son envanter: {'Kalem': 30, 'Silgi': 10}
 ```python
 sepet = {"Kalem": 2, "Defter": 1, "Silgi": 3}
 sepet.clear()
+
 print(sepet)
 print("Öge sayısı:", len(sepet))
 ```
@@ -103,11 +104,3 @@ Bildirim ayarı zaten yok.
 Kaldırılan dil ayarı: tr
 ```
 ]
-
-==== Yaygın Hatalar
-
-- Listelerdeki gibi `remove()` kullanmaya çalışmak; sözlüklerin `remove()` metodu yoktur.
-- `pop()` metodunun silinen değeri döndürdüğünü unutup sonucu kullanmamak veya tam tersine `del` işleminden değer döndürmesini beklemek.
-- Olmayan anahtarda `del` ya da varsayılansız `pop()` kullanarak `KeyError` oluşmasına neden olmak.
-- `clear()` yerine `del sozluk` yazmak; ilki sözlüğü boşaltırken ikincisi değişken adını kaldırır.
-- `pop("anahtar", varsayilan)` işleminin varsayılan değeri sözlüğe eklediğini sanmak.

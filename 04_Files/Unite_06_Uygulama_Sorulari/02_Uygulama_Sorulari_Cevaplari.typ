@@ -30,7 +30,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 2: Güvenli Sayı Tahmin Oyunu*
 #kod-blok(width: 100%)[
   ```python
@@ -68,7 +67,7 @@
 ]
 
 *Soru 3: Öğrenci Not Listesi Analiz Fonksiyonu*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
   ```python
   def not_ozeti(notlar):
       if len(notlar) == 0:
@@ -80,6 +79,7 @@
           toplam += n
           if n > en_yuksek:
               en_yuksek = n
+
           if n < en_dusuk:
               en_dusuk = n
       ortalama = toplam / len(notlar)
@@ -94,7 +94,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 4: Alışveriş Sepeti ve İndirim Motoru*
 #kod-blok(width: 100%)[
   ```python
@@ -149,7 +148,7 @@
 ]
 
 *Soru 6: Güvenli Çarpım Tablosu Üretici*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
   ```python
   def carpim_tablosu(n):
       if n < 1 or n > 10:
@@ -168,7 +167,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 7: Rastgele Parola Önerici*
 #kod-blok(width: 100%)[
   ```python
@@ -229,7 +227,7 @@
 ]
 
 *Soru 9: Asal Sayı Kontrolü (Fonksiyon ile)*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
   ```python
   def asal_mi(sayi):
       toplam = 0
@@ -246,7 +244,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 10: Permütasyon Hesabı (Fonksiyon ile)*
 #kod-blok(width: 100%)[
   ```python
@@ -301,7 +298,6 @@
   ```
 ]
 
-#pagebreak()
 === Ünite 03: Karakter Dizileri Devam Uygulamaları
 
 *Soru 13: Kullanıcı Girişinde Metin Karşılaştırma*
@@ -319,7 +315,7 @@
   print("Bilişim < Matematik:", "Bilişim" < "Matematik")
   ```
 ]
-
+#block(breakable: false)[
 *Soru 14: Satır ve Karakter Türü Analizi*
 #kod-blok(width: 100%)[
   ```python
@@ -350,6 +346,7 @@
   print("Son kaydın tersi:", temiz_kayitlar[-1][::-1])
   ```
 ]
+]
 
 *Soru 15: casefold() ile Yinelenen Takımları Ayıklama*
 #kod-blok(width: 100%)[
@@ -378,11 +375,11 @@
   ```
 ]
 
-#pagebreak()
+
 === Ünite 04: Sözlük Veri Yapısı Devam Uygulamaları
 
 *Soru 16: Şablon Kopyalama ve İç İçe Değişiklik*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
   ```python
   sablon = {
       "rol": "öğrenci",
@@ -440,7 +437,6 @@
   ```
 ]
 
-#pagebreak()
 *Soru 18: Kulüp Kayıtlarında CRUD ve Bütçe Raporu*
 #kod-blok(width: 100%)[
   ```python
@@ -548,9 +544,9 @@
   ```
 ]
 
-#pagebreak()
+
 *Soru 21: Robotik Kulübü Envanteri ve İşlem Günlüğü*
-#kod-blok(width: 100%)[
+#kod-blok(width: 100%, breakable: true)[
   ```python
   import json
   from pathlib import Path

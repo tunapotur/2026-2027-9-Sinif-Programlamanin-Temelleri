@@ -11,7 +11,7 @@ Gerçek uygulamalarda veriler çoğu zaman tek düzeyli değildir. Bir sınıfta
 
 Her biri aynı alanlara sahip birden fazla kayıt varsa sözlüklerden oluşan bir liste kullanılabilir. Listenin her elemanı bir öğrenciyi, ürünü veya kitabı temsil eden ayrı bir sözlük olur:
 
-#kod-cikti(baslik: "Sözlük Listesinde Katman Katman Erişim", columns: (1.15fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: [Sözlük Listesinde\ Katman Katman Erişim], columns: (1.75fr, 1fr), baslik-yeri: "sag")[
 ```python
 ogrenciler = [
     {"ad": "Ali", "sinif": "9/A", "notlar": [80, 90]},
@@ -44,7 +44,7 @@ Burada ilk köşeli parantez bir *liste indisi*, ikincisi bir *sözlük anahtar�
 
 Döngü değişkeni her turda listenin bir sözlük elemanını alır. Alanlara bu sözlük üzerinden erişilir. Yeni kayıt ise sözlük olarak oluşturulup `append()` ile listeye eklenir:
 
-#kod-cikti(baslik: "Kayıtları Gezme ve Kayıt Ekleme", columns: (1.1fr, 1fr),baslik-yeri: "sag")[
+#kod-cikti(baslik: "Kayıtları Gezme ve Kayıt Ekleme", columns: (1.4fr, 1fr),baslik-yeri: "sag")[
 ```python
 ogrenciler = [
     {"ad": "Ali", "notlar": [80, 90]},
@@ -71,7 +71,7 @@ Yeni kayıt: {'ad': 'Ece', 'notlar': [70, 85]}
 
 Kayıtlara bir sınıf adı, öğrenci numarası veya ürün kodu ile hızlıca erişilmek isteniyorsa iç içe sözlük kullanılabilir. Dış sözlüğün değeri, ilgili kaydın ayrıntılarını tutan başka bir sözlüktür:
 
-#kod-cikti(baslik: "İç İçe Sözlükte Erişim ve Güncelleme", columns: (1.15fr, 1fr), baslik-yeri: "sag")[
+#kod-cikti(baslik: [İç İçe Sözlükte Erişim\ ve Güncelleme], columns: (2.26fr, 1fr), baslik-yeri: "sag")[
 ```python
 siniflar = {
     "9/A": {"ogretmen": "Ayşe Yılmaz", "ogrenci_sayisi": 30},
@@ -81,7 +81,6 @@ siniflar = {
 print(siniflar["9/B"]["ogretmen"])
 siniflar["9/A"]["ogrenci_sayisi"] += 1
 print(siniflar["9/A"])
-
 siniflar["9/C"] = {"ogretmen": "Elif Kaya", "ogrenci_sayisi": 26}
 print("Sınıf sayısı:", len(siniflar))
 ```
@@ -97,7 +96,7 @@ Sınıf sayısı: 3
 
 İç içe sözlüklerin değerlerinde listeler de bulunabilir:
 
-#kod-cikti(columns: (1fr, 1fr))[
+#kod-cikti(columns: (2.1fr, 1fr))[
 ```python
 siniflar = {
     "9/A": {"ogrenciler": ["Ali", "Ece"]},
@@ -119,7 +118,7 @@ print("9/B öğrenci sayısı:", len(siniflar["9/B"]["ogrenciler"]))
 
 İç içe kayıtlarda dış anahtarın bulunmaması durumunda boş bir sözlük varsayılanı vermek, ikinci `get()` çağrısının da güvenle yapılmasını sağlar:
 
-#kod-cikti(columns: (1fr, 1fr))[
+#kod-cikti(columns: (2fr, 1fr))[
 ```python
 siniflar = {"9/A": {"ogretmen": "Ayşe Yılmaz"}}
 ogretmen = siniflar.get("9/C", {}).get("ogretmen", "Kayıt yok")

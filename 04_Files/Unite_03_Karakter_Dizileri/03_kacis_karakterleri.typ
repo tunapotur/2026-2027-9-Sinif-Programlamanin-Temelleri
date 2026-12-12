@@ -32,8 +32,6 @@ Python'u seviyorum.
 ```
 ]
 
-Kaçış karakterleri yalnızca karakter dizisinin kaynak kodundaki yazımıdır. Örneğin kaynak kodundaki iki karakterlik `\n` ifadesi, oluşturulan metinde tek bir satır sonu karakterine dönüşür ve `print()` tarafından yeni satır olarak gösterilir.
-
 #not_block(title: "Yaygın Hata:")[
-  Windows dosya yolunu `"C:\Yeni\test.py"` biçiminde yazmak beklenmedik kaçış karakterlerine yol açabilir. Yol içindeki her ters eğik çizgiyi `\\` biçiminde yazmak güvenlidir: `"C:\\Yeni\\test.py"`.
+  Windows dosya yolunu `"C:\Yeni\test.py"` biçiminde yazarsanız `\t` sekme olarak yorumlanır ve yol bozulur. Bunun yerine `\\` kaçış karakterini kullanarak `"C:\\Yeni\\test.py"` şeklinde yazılmalıdır.
 ]

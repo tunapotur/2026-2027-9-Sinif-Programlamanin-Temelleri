@@ -11,7 +11,7 @@
 
 `for anahtar in sozluk:` yazımı her turda bir anahtar verir. Anahtar kullanılarak değere `sozluk[anahtar]` ile ulaşılabilir. `sozluk.keys()` yazmak da aynı anahtarları açıkça verir:
 
-#kod-cikti(baslik: "Anahtar ve Değere Anahtar Üzerinden Erişme", columns: (1fr, 1fr))[
+#kod-cikti(baslik: "Anahtar ve Değere Anahtar Üzerinden Erişme", columns: (1.2fr, 1fr))[
 ```python
 notlar = {"Ali": 80, "Ayşe": 90, "Mehmet": 75}
 
@@ -134,4 +134,3 @@ print(stok)
 - Anahtar-değer çiftleri için `items()` yazmayı unutmak.
 - Döngü içinde aynı sözlüğe öge eklemek veya silmek; sözlüğün boyutu değiştiği için hata oluşabilir.
 - Değerleri güncellemek amacıyla yalnızca `for deger in sozluk.values(): deger = ...` yazmak; döngü değişkenine atama yapmak sözlükteki karşılık gelen değeri değiştirmez.
-- Ekleme sırasını alfabetik sıra sanmak. Alfabetik anahtar sırası gerekiyorsa `for anahtar in sorted(sozluk):` kullanılmalıdır.

@@ -54,6 +54,6 @@ Sesli harf sayısı: 4
 ```
 ]
 
-#not_block(title: "Yöntem Seçimi:")[
+#not_block()[
   Yalnızca karakter gerekiyorsa `for karakter in metin:`, indeks de gerekiyorsa `for indeks in range(len(metin)):` kullanın. Karakter dizisi değiştirilemez olduğu için döngüde `metin[indeks] = ...` ile güncelleme yapılamaz; sonuç ayrı bir metinde oluşturulmalıdır.
 ]
