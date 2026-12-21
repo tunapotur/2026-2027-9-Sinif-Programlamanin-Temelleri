@@ -2021,6 +2021,7 @@ f-string'in avantajları:
   ```
 ]
 
+#pagebreak()
 == Çalışma Soruları
 
 === Bilgisayar Nedir?
@@ -2184,28 +2185,28 @@ f-string'in avantajları:
 #soru(39, [Python'da aynı değişkene programın farklı satırlarında farklı türlerde değerler atanabilir. #box(stroke: 0.5pt + gray, radius: 2pt, inset: (x: 6pt, y: 1.5pt))[ D / Y ]])
 
 #soru(40, [Programlamada değişken nedir? Kısaca açıklayınız.])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(41, [Bir değişkene yeni bir değer atandığında bellekteki (RAM) eski değere ne olur?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(42, [Python'da `int` ve `float` veri türleri arasındaki temel fark nedir?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(43, [Tüm sayısal verileri `float` olarak saklamak bellek ve işlemci açısından neden uygun değildir?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(44, [Python'da `input()` fonksiyonuyla alınan sayısal bir veri neden doğrudan matematiksel işlemlerde kullanılamaz?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(45, [Metin olarak alınan bir sayıyı matematiksel işleme sokabilmek için hangi fonksiyonlar kullanılır?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 #soru(46, [Python'da *`rakam = '5'`* ile *`sayi = 5`* ifadeleri arasındaki temel fark nedir?])
 #cevap-cizgisi(2)
 
 #soru(47, [Python'da yazılan *`yas = int(input("Yaşınız: "))`* kod satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 === Operatörler
 
@@ -2221,7 +2222,7 @@ f-string'in avantajları:
 #soru(51, [Python'da `=` atama operatörü, `==` ise eşitlik karşılaştırma operatörüdür. #box(stroke: 0.5pt + gray, radius: 2pt, inset: (x: 6pt, y: 1.5pt))[ D / Y ]])
 
 #soru(52, [Python'da atama operatörü (`=`) ile eşitlik karşılaştırma operatörü (`==`) arasındaki fark nedir?])
-#cevap-cizgisi(3)
+#cevap-cizgisi(1)
 
 === Fonksiyonların Kullanımı
 
@@ -2244,10 +2245,10 @@ f-string'in avantajları:
 #soru(57, [`type()` fonksiyonu bir değişkenin veya değerin veri türünü öğrenmek için kullanılır. #box(stroke: 0.5pt + gray, radius: 2pt, inset: (x: 6pt, y: 1.5pt))[ D / Y ]])
 
 #soru(58, [Programlamada fonksiyon kullanmanın sağladığı en önemli fayda nedir?])
-#cevap-cizgisi(2)
+#cevap-cizgisi(1)
 
 #soru(59, [Yazılımda *DRY (Don't Repeat Yourself)* ilkesi ne anlama gelir?])
-#cevap-cizgisi(2)
+#cevap-cizgisi(1)
 
 === Çalışma Soruları Cevapları
 
@@ -2315,7 +2316,7 @@ f-string'in avantajları:
 #cevap-acikUclu(58, [Aynı kodları tekrar tekrar yazmayı önler (kod tekrarını azaltır) ve programın daha düzenli, bakımı kolay olmasını sağlar.])
 #cevap-acikUclu(59, ["Kendini Tekrar Etme" anlamına gelir; aynı kodun veya mantığın program içinde defalarca yazılmaması gerektiğini ifade eder.])
 
-
+#pagebreak()
 == Koşul Yapıları
 
 Programlama dillerinde, belirlenen bir mantıksal koşulun sonucuna — *Doğru (`True`)* veya *Yanlış (`False`)* — göre program akışının farklı dallara ayrılmasını sağlayan kontrol mekanizmalarına *karar yapıları* (koşul yapıları) denir. Python dilinde bu süreç `if`, `elif` ve `else` anahtar kelimeleri ile yönetilir.
