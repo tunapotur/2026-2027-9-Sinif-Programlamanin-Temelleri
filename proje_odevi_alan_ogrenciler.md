@@ -32,4 +32,3 @@
    - Kullanıcı, 7 gün için her gün içtiği su miktarını girer (ör. 1. gün: 2 L, 2. gün: 1,8 L).
    - Girişler tamamlandığında program, günlük su tüketimi ortalamasını hesaplayıp ekrana yazdırır.
    - Program, ortalama tüketim ile formüle göre hesaplanan miktar arasındaki farkı gösterir.
-
