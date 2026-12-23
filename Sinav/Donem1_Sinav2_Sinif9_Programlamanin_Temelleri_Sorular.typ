@@ -2026,8 +2026,6 @@ f-string'in avantajları:
 
 === Bilgisayar Nedir?
 
-=== Bilgisayar Nedir?
-
 #soru(1, [Bilgisayarlarda elektrik akımını geçirerek veya keserek $1$ ve $0$ değerlerinin oluşmasını sağlayan temel donanım birimi ...............'dir.])
 
 #soru(2, [Bilgisayarda bilginin en küçük temel veri birimi ...............'dir; 8 bitin bir araya gelmesiyle ............... oluşur ve 1 Byte ............... bittir.])
@@ -2040,107 +2038,87 @@ f-string'in avantajları:
 #soru(5, [Yorumlayıcı (interpreter) nedir? Derleyiciden farkını kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
-#soru(6, [Bilgisayarda veri büyüklüğü birimlerini Byte'dan başlayarak küçükten büyüğe sıralayınız. Bilgisayar mimarisinde neden 1000 değil de 1024 katı kullanılır? Kısaca açıklayınız.])
+#soru(6, [Kalıcı olarak kaydedilen verilere ............... adı verilir. Bilgisayarın yapması istenen komutları içeren dosyalara ............... dosyaları, işlenen verileri içeren dosyalara ise ............... dosyaları denir.])
+
+#soru(7, [Bilgisayarın temel görevini ve gerçekleştirdiği temel işlemleri kısaca açıklayınız. Programlama neden bu temel işlemlerden biri değildir?])
 #cevap-cizgisi(1)
 
-#soru(7, [Kalıcı olarak kaydedilen verilere ............... adı verilir. Bilgisayarın yapması istenen komutları içeren dosyalara ............... dosyaları, işlenen verileri içeren dosyalara ise ............... dosyaları denir.])
-
-#soru(8, [Bilgisayarın temel görevini ve gerçekleştirdiği temel işlemleri kısaca açıklayınız. Programlama neden bu temel işlemlerden biri değildir?])
+#soru(8, [Girdi ve çıktı kavramlarını açıklayarak giriş birimi ile çıkış biriminin görevlerini kısaca yazınız.])
 #cevap-cizgisi(1)
 
-#soru(9, [Girdi ve çıktı kavramlarını açıklayarak giriş birimi ile çıkış biriminin görevlerini kısaca yazınız.])
-#cevap-cizgisi(1)
-
-#soru(10, [İşlemcinin görevini ve veri yolu (BUS) kavramını açıklayınız. Giriş biriminden gelen veriler işlemciye ulaşmadan önce nereye yazılır; işlemci RAM'deki verilere nasıl erişir? Kısaca açıklayınız.])
+#soru(9, [İşlemcinin görevini ve veri yolu (BUS) kavramını açıklayınız. Giriş biriminden gelen veriler işlemciye ulaşmadan önce nereye yazılır; işlemci RAM'deki verilere nasıl erişir? Kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
 
 === Değişkenler ve Bellek (RAM)
 
-#soru(11, [Bilgisayar çalışırken programların, verilerin ve ara sonuçların geçici olarak tutulduğu ana belleğe ............... denir. Bu bellek uçucu olduğundan bilgisayar kapanınca içindeki veriler ...............; kalıcı veriler ise ............... saklanır.])
+#soru(10, [Bilgisayar çalışırken programların, verilerin ve ara sonuçların geçici olarak tutulduğu ana belleğe ............... denir. Bu bellek uçucu olduğundan bilgisayar kapanınca içindeki veriler ...............; kalıcı veriler ise ............... saklanır.])
 
-#soru(12, [Programlama sırasında kullanılacak verileri bellekte bir isimle tutan yapıya ............... denir.])
+#soru(11, [Programlama sırasında kullanılacak verileri bellekte bir isimle tutan yapıya ............... denir.])
 
-#soru(13, [Python'da değişken adlandırma kurallarını yazınız ve kurallara uymayan bir örnek vererek nedenini kısaca açıklayınız.])
+#soru(12, [Aşağıdaki hatalı değişken adlarının düzeltilmiş hâllerini yanlarına yazınız: \ 1) `3etap_skor` → ............... \ 2) `ogrenci-no` → ............... \ 3) `doğumTarihi` → ............... \ 4) `class` → ...............])
+
+#soru(13, [Aşağıda tanımlanan değişken adlandırma standartlarının adını yazınız ve altına verilen 5 değişken adının hangi standarda dahil olduğunu belirtiniz: \ 1) Tüm harfleri küçük olup kelimeleri alt çizgiyle bağlanan standart: ............... \ 2) İlk kelimesi küçük, sonraki kelimelerin ilk harfi büyük olan standart: ............... \ Değişkenler: `kullanici_adi`, `toplamFiyat`, `ogrenciNotOrtalamasi`, `son_odeme_tarihi`, `maksimumHizSiniri`])
 #cevap-cizgisi(1)
 
-#soru(14, [Python'da değişken adlarını oluşturan kelimelerin tamamı küçük yazılıp alt çizgiyle bağlandığı adlandırma standardına ...............; ilk kelimenin küçük, sonraki kelimelerin ilk harfinin büyük yazıldığı standarda ise ............... denir.])
+#soru(14, [Yalnızca `True` veya `False` değerlerini saklayan, RAM'de 1 bayt yer kaplayan ve karşılaştırma/mantıksal işlemlerin sonucunu temsil eden mantıksal veri türü ...............'dur.])
 
-#soru(15, [Yalnızca `True` veya `False` değerlerini saklayan, RAM'de 1 bayt yer kaplayan ve karşılaştırma/mantıksal işlemlerin sonucunu temsil eden mantıksal veri türü ...............'dur.])
+#soru(15, [Tek bir karakteri (harf, rakam karakteri veya noktalama işareti) tutan ve bellekte 1 bayt yer kaplayan veri türü ...............'dir.])
 
-#soru(16, [Ders notlarında anlatılan veri türlerine göre tek bir karakteri (harf, rakam karakteri veya noktalama işareti) tutan ve bellekte 1 bayt yer kaplayan veri türü ...............'dir.])
-
-#soru(17, [`MUSTAFA` metni karakter dizisi olarak bellekte kaç bayt yer kaplar? Nedenini kısaca açıklayınız.])
+#soru(16, [`MUSTAFA` metni karakter dizisi olarak bellekte kaç bayt yer kaplar? Nedenini kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
-#soru(18, [Python'da `int` ve `float` veri türleri arasındaki temel farkı açıklayınız. Bir `int` ile `float` aritmetik işleme girdiğinde sonucun türü ne olur? Tüm sayısal verileri `float` olarak saklamak neden uygun değildir? Kısaca açıklayınız.])
+#soru(17, [Python'da `int` ve `float` veri türleri arasındaki temel farkı açıklayınız. Bir `int` ile `float` aritmetik işleme girdiğinde sonucun türü ne olur? Tüm sayısal verileri `float` olarak saklamak neden uygun değildir? Kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
-#soru(19, [Ders notlarında esas alınan 16-bit sisteme göre `int` veri türü bellekte ............... bayt, `float` veri türü ise ............... bayt yer kaplar.])
+#soru(18, [Farklı türler aynı matematiksel işleme girdiğinde, veri kaybını önlemek için küçük türün otomatik olarak daha geniş ve kapsayıcı olan türe yükseltilmesine ............... denir.])
 
-#soru(20, [Farklı türler aynı matematiksel işleme girdiğinde, veri kaybını önlemek için küçük türün otomatik olarak daha geniş ve kapsayıcı olan türe yükseltilmesine ............... denir.])
-
-#soru(21, [Python'da klavyeden kullanıcı girdisi almak için hangi fonksiyon kullanılır? Bu fonksiyon veriyi hangi türde döndürür? `'5'` ile `5` arasındaki farkı ve sayısal girişlerde neden dönüşüm yapılması gerektiğini kısaca açıklayınız.])
+#soru(19, [Python'da klavyeden kullanıcı girdisi almak için hangi fonksiyon kullanılır? Bu fonksiyon veriyi hangi türde döndürür? `'5'` ile `5` arasındaki farkı ve sayısal girişlerde neden dönüşüm yapılması gerektiğini kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
-#soru(22, [Metin biçiminde alınan sayısal bir girdiyi tam sayıya ve ondalıklı sayıya çevirmek için hangi fonksiyonlar kullanılır? `yas = int(input("Yaşınız: "))` satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
+#soru(20, [Metin biçiminde alınan sayısal bir girdiyi tam sayıya ve ondalıklı sayıya çevirmek için hangi fonksiyonlar kullanılır?])
 #cevap-cizgisi(1)
 
-#soru(23, [Python'da sayısal bir değeri metin (karakter dizisi) türüne dönüştürmek için ............... fonksiyonu kullanılır.])
+#soru(21, [`yas = int(input("Yaşınız: "))` satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
+#cevap-cizgisi(1)
 
-#soru(24, [Python'da aynı değişkene programın farklı satırlarında farklı türde değerler ...............; çünkü Python dinamik bir dildir.])
+#soru(22, [Python'da sayısal bir değeri metin (karakter dizisi) türüne dönüştürmek için ............... fonksiyonu kullanılır.])
 
-#soru(25, [Bir değişkene yeni bir değer atandığında bellekteki eski değer ............... ve yerine yeni değer yazılır.])
+#soru(23, [Python'da aynı değişkene programın farklı satırlarında farklı türde değerler ...............; çünkü Python dinamik bir dildir.])
+
+#soru(24, [Bir değişkene yeni bir değer atandığında bellekteki eski değer ............... ve yerine yeni değer yazılır.])
 
 
 === Operatörler
 
-#soru(26, [Python'da `=` atama operatörü ile `==` eşitlik karşılaştırma operatörü arasındaki farkı kısaca açıklayınız.])
+#soru(25, [Python'da `=` atama operatörü ile `==` eşitlik karşılaştırma operatörü arasındaki farkı kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
-#soru(27, [Python'da aritmetik operatörlerin neler olduğunu yazınız. `**` operatörünün görevini açıklayıp `2 ** 6` işleminin sonucunu bulunuz. `>=` operatörünün neden aritmetik operatör olmadığını kısaca belirtiniz.])
+#soru(26, [Python'da `/`, `//` ve `%` operatörlerinin görevlerini kısaca açıklayınız; `12 / 4`, `17 // 5` ve `17 % 5` işlemlerinin sonuçlarını yazınız.])
 #cevap-cizgisi(1)
 
-#soru(28, [Python'da `+=`, `-=` ve `*=` gibi atama operatörlerinin ne işe yaradığını kısaca açıklayınız ve birer örnek veriniz.])
+#soru(27, [Python'da `x = 3 + 5 * 2` satırı çalıştırıldığında `x` değişkeninin değeri ............... olur.])
+
+#soru(28, [Python'da metinlerde `+` operatörü ..............., `*` operatörü ise ............... işlemi yapar.])
+
+#soru(29, [Python'da `"elma" == "Elma"` ve `"5" == 5` karşılaştırmalarının sonucunu yazıp nedenini kısaca açıklayınız. `3 == 3.0` karşılaştırması için ne söylenebilir?])
 #cevap-cizgisi(1)
 
-#soru(29, [Python'da `/`, `//` ve `%` operatörlerinin görevlerini kısaca açıklayınız; `17 // 5` ve `17 % 5` işlemlerinin sonuçlarını yazınız.])
-#cevap-cizgisi(1)
-
-#soru(30, [Python'da `x = 3 + 5 * 2` satırı çalıştırıldığında `x` değişkeninin değeri ............... olur.])
-
-#soru(31, [Python'da metinlerde `+` operatörü ..............., `*` operatörü ise ............... işlemi yapar.])
-
-#soru(32, [Python'da `"elma" == "Elma"` ve `"5" == 5` karşılaştırmalarının sonucunu yazıp nedenini kısaca açıklayınız. `3 == 3.0` karşılaştırması için ne söylenebilir?])
-#cevap-cizgisi(1)
-
-#soru(33, [Python'da `and`, `or` ve `not` mantıksal operatörlerinin görevlerini kısaca açıklayınız.])
+#soru(30, [Python'da `and`, `or` ve `not` mantıksal operatörlerinin görevlerini kısaca açıklayınız.])
 #cevap-cizgisi(1)
 
 
 === Fonksiyonların Kullanımı
 
-#soru(34, [Python'da bir değişkenin veya değerin veri türünü öğrenmek için ............... fonksiyonu kullanılır; bu fonksiyon değerin ............... döndürür.])
+#soru(31, [Python'da metin içinde değişken değerlerini ve ifadeleri `{}` ile doğrudan biçimlendirmek için ............... kullanılır.])
 
-#soru(35, [Python'da metin içinde değişken değerlerini ve ifadeleri `{}` ile doğrudan biçimlendirmek için ............... kullanılır.])
-
-#soru(36, [Python'da hesaplanan sonuçları ekrana çıktı olarak yazdırmak için ............... fonksiyonu kullanılır.])
-
-#soru(37, [Programlamada fonksiyon kullanmanın sağladığı en önemli faydayı açıklayınız. Bu durum DRY (Don't Repeat Yourself) ilkesiyle nasıl ilişkilidir?])
+#soru(32, [Programlamada fonksiyon kullanmanın sağladığı en önemli faydayı açıklayınız. Bu durum DRY (Don't Repeat Yourself) ilkesiyle nasıl ilişkilidir?])
 #cevap-cizgisi(1)
 
-#soru(38, [Yerleşik (built-in) fonksiyon nedir? İki örnek vererek kısaca açıklayınız.])
+#soru(33, [Python'da `round(3.14159, 2)` çağrısının sonucu ...............'tür.])
+
+#soru(34, [Python'da `print(isim)` ile `print("isim")` ifadelerinin çıktılarını karşılaştırarak aralarındaki farkı kısaca açıklayınız.])
 #cevap-cizgisi(1)
-
-#soru(39, [Python'da `round(3.14159, 2)` çağrısının sonucu ...............'tür.])
-
-#soru(40, [Bir fonksiyon çağrısındaki "argüman" ve "dönüş değeri (return)" kavramlarını kısaca açıklayınız; `round(3.14159, 2)` örneği üzerinde gösteriniz.])
-#cevap-cizgisi(1)
-
-#soru(41, [Python'da `print(isim)` ile `print("isim")` ifadelerinin çıktılarını karşılaştırarak aralarındaki farkı kısaca açıklayınız.])
-#cevap-cizgisi(1)
-
-#soru(42, [Python'da `print("Merhaba", ad)` çağrısında argümanlar virgülle ayrıldığı için Python değerler arasına otomatik olarak ............... koyar.])
 
 === Çalışma Soruları Cevapları
 
@@ -2149,43 +2127,35 @@ f-string'in avantajları:
 #cevap-acikUclu(3, [ASCII tablosu, harf ve sembollere standart sayısal kodlar karşılık getirerek karakterlerin bilgisayarda sayısal olarak temsil edilmesini sağlar.])
 #cevap(4, [Derleyici (Compiler)], [Yazdığımız kaynak kodun tamamını baştan sona okuyup bir bütün halinde makine diline çeviren yazılımdır.])
 #cevap-acikUclu(5, [Yorumlayıcı, kodu satır satır okuyup anında çalıştırır; bir satırı çevirip çalıştırdıktan sonra sıradaki satıra geçer. Derleyici ise kodun tamamını baştan sona okuyup bir bütün halinde makine diline çevirir.])
-#cevap-acikUclu(6, [Byte, Kilobyte (KB), Megabyte (MB), Gigabyte (GB), Terabyte (TB), Petabyte (PB), Exabyte (EB). Bilgisayarlar ikilik (binary) sayı sistemine göre çalıştığı için her bir büyüklük basamağı bir öncekinin $2^(10) = 1024$ katı kabul edilir.])
-#cevap(7, [Dosya – program – veri], [Kalıcı olarak kaydedilen verilere dosya denir. Program dosyaları komutları ve işlem adımlarını, veri dosyaları ise işlenen verileri içerir.])
-#cevap-acikUclu(8, [Bilgisayarın temel görevi verileri depolamak, işlemek ve sonuçları çıktı olarak sunmaktır. Temel işlemler giriş, veri işleme, veri saklama ve çıkıştır; programlama bilgisayarın veri üzerinde yaptığı bir işlem değil, yazılım geliştirme etkinliğidir.])
-#cevap-acikUclu(9, [Girdi, kullanıcıdan gelen işlenmemiş ham verilerdir; çıktı ise işlem sonucunda elde edilen anlamlı değerdir. Giriş birimi dış dünyadan gelen verileri elektrik sinyaline çevirir; çıkış birimi işlenmiş sonuçları ekran, yazıcı veya hoparlör gibi aygıtlarla kullanıcıya sunar.])
-#cevap-acikUclu(10, [İşlemci aritmetiksel ve mantıksal işlemleri yapan birimdir. Veri yolu (BUS), birimler arasında veri ve komut taşır. Giriş biriminden gelen veriler işlemciye ulaşmadan önce RAM'e yazılır; işlemci RAM'deki veriyi veri yolu üzerinden alıp işler ve sonucu yeniden belleğe yazar.])
-#cevap(11, [RAM (Ana Bellek) – silinir – sabit diskte], [RAM geçici (uçucu) bellektir; bilgisayar kapanınca içerisindeki veriler silinir. Değişkenler de RAM'de tutulduğu için elektrik kesilince kaybolur. Kalıcı veriler ise sabit diskte saklanır.])
-#cevap(12, [Değişken], [Programın çalışması sırasında verilerin bellekte (RAM) geçici olarak tutulduğu alanlara verilen isimdir.])
-#cevap-acikUclu(13, [Değişken adları harf veya alt çizgi ile başlamalı; harf, rakam ve alt çizgi içerebilir; boşluk, tire gibi özel karakterler ve anahtar kelimeler kullanılamaz. Örneğin `1yazili` adı rakamla başladığı için kurallara aykırıdır; `ogrenci_no` ise geçerli bir değişken adıdır.])
-#cevap(14, [snake_case – camelCase], [snake_case standardında tüm harfler küçük yazılır ve kelimeler alt çizgiyle bağlanır (ör. `kullanici_adi`). camelCase standardında ilk kelime küçük, sonraki kelimelerin ilk harfi büyük yazılır (ör. `kullaniciAdi`).])
-#cevap(15, [bool (Boolean)], [`bool` veri türü yalnızca `True` veya `False` değerlerini alır; RAM'de 1 bayt yer kaplar ve karşılaştırma/mantıksal işlemlerin sonucunu temsil eder.])
-#cevap(16, [char], [Tek bir karakteri tutar, bellekte 1 bayt yer kaplar ve tek tırnak içinde yazılır (ör. `'A'`). Bilgisayar karakterleri ASCII tablosundaki sayısal karşılıklarıyla saklar.])
-#cevap-acikUclu(17, [`MUSTAFA` 7 karakterden oluşur; her bir karakter bellekte 1 bayt yer kapladığı için toplam 7 × 1 Byte = 7 Byte yer kaplar. Toplam bellek alanı = karakter sayısı × 1 Byte'tır.])
-#cevap-acikUclu(18, [`int` tam sayıları, `float` ise ondalıklı/kesirli sayıları temsil eder. Bir `int` ile `float` aritmetik işleme girdiğinde sonuç `float` türünde olur. Tüm sayısal verileri `float` olarak saklamak uygun değildir; `float` sayılar bellekte daha fazla yer kaplar ve işlemciyi gereksiz yere daha çok yorar.])
-#cevap(19, [2 – 4], [16-bit sistemlerde `int` 2 bayt (16 bit), `float` ise `int` türünün iki katı olan 4 bayt yer kaplar.])
-#cevap(20, [Otomatik (örtük) tür dönüşümü], [Örneğin bir `int` ile bir `float` aynı işleme girdiğinde `int` otomatik olarak `float` türüne yükseltilir.])
-#cevap-acikUclu(21, [Kullanıcıdan veri almak için `input()` fonksiyonu kullanılır. Bu fonksiyon kullanıcı ne girerse girsin veriyi her zaman metin (`str`) türünde döndürür. `'5'` metin (`str`), `5` ise tam sayı (`int`) türündedir; metinlerle doğrudan matematiksel işlem yapılamaz. Bu nedenle sayısal girişlerde `int()` veya `float()` ile dönüşüm yapılmalıdır.])
-#cevap-acikUclu(22, [Metin biçimindeki sayısal bir girdiyi tam sayıya çevirmek için `int()`, ondalıklı sayıya çevirmek için `float()` kullanılır. `yas = int(input("Yaşınız: "))` satırında önce içteki `input()` fonksiyonu çalışarak kullanıcıdan metin alır; ardından `int()` bu metni tam sayıya dönüştürür ve değer `yas` değişkenine atanır.])
-#cevap(23, [`str()`], [Sayısal veya diğer türdeki bir değeri metin (`str`) türüne çevirir; örneğin `str(25)` işleminin sonucu `"25"` olur.])
-#cevap(24, [Atanabilir], [Python dinamik bir dildir; örneğin `x = 5` satırından sonra `x = "merhaba"` yazılarak aynı değişkene farklı türde değer atanabilir.])
-#cevap(25, [Silinir], [Bir değişkene yeni bir değer atandığında bellekteki eski değer silinir, yerine yeni atanan değer yazılır.])
-#cevap-acikUclu(26, [`=` operatörü bir değişkene değer atamak için kullanılırken, `==` operatörü iki değerin birbirine eşit olup olmadığını denetler (karşılaştırır).])
-#cevap-acikUclu(27, [Aritmetik operatörler `+`, `-`, `*`, `/`, `//`, `%` ve `**` operatörleridir. `**` üs alma operatörüdür; `2 ** 6` işleminin sonucu 64'tür ($2^6 = 64$). `>=` ise iki değeri karşılaştıran bir karşılaştırma operatörüdür; aritmetik hesaplama yapmaz.])
-#cevap-acikUclu(28, [Bu operatörler bir değişkenin değerini sağdaki değerle belirtilen işleme sokup sonucu yine aynı değişkene atar. Örneğin `puan += 10` ifadesi `puan = puan + 10`; `sayi -= 3` ifadesi `sayi = sayi - 3`; `adet *= 2` ifadesi `adet = adet * 2` anlamına gelir.])
-#cevap-acikUclu(29, [`/` bölme işlemi yapar ve sonucu her zaman `float` türünde verir (ör. `10 / 5 = 2.0`); `//` tam bölme yaparak bölümün tam sayı kısmını verir; `%` ise bölmeden kalanı verir. Bu durumda `17 // 5` işleminin sonucu 3, `17 % 5` işleminin sonucu 2'dir.])
-#cevap(30, [13], [Önce çarpma işlemi yapılır: 5 \* 2 = 10; ardından toplama yapılır: 3 + 10 = 13 ve sonuç `x` değişkenine atanır.])
-#cevap(31, [Birleştirme – tekrarlama], [Metinlerde `+` operatörü metinleri birleştirir: `"Ali" + " " + "Yılmaz"` sonucu `"Ali Yılmaz"` olur. `*` operatörü ise metni tekrarlar: `"Ha" * 3` sonucu `"HaHaHa"` olur.])
-#cevap-acikUclu(32, [`"elma" == "Elma"` sonucu `False` olur; çünkü metin karşılaştırmaları büyük/küçük harfe duyarlıdır. `"5" == 5` sonucu da `False` olur; çünkü metin ile sayı aynı tür değildir. `3 == 3.0` karşılaştırmasında ise sayısal değerler eşit olduğu için sonuç `True` olur.])
-#cevap-acikUclu(33, [`and` (ve) operatörü iki koşulun da `True` olması durumunda `True` sonucu verir. `or` (veya) operatörü koşullardan en az birinin `True` olması durumunda `True` sonucu verir. `not` (değil) operatörü ise mantıksal değerin tersini alır.])
-#cevap(34, [`type()` – veri türünü], [`type()` fonksiyonu bir değişkenin veya değerin veri türünü öğrenmek için kullanılır ve bu veri türünü döndürür.])
-#cevap(35, [f-string], [Metnin tırnağının önüne `f` harfi yazılarak metin içindeki süslü parantezlerin içine değişkenler ve ifadeler yerleştirilir; böylece okunaklı biçimlendirilmiş çıktı üretilir.])
-#cevap(36, [`print()`], [Ekrana veya konsola çıktı yazdırmak için kullanılan temel Python fonksiyonudur.])
-#cevap-acikUclu(37, [Fonksiyonlar aynı kodların tekrar tekrar yazılmasını önler; program daha düzenli ve bakımı kolay olur. DRY (Don't Repeat Yourself) "Kendini Tekrar Etme" anlamına gelir; aynı kodun veya mantığın program içinde defalarca yazılmaması gerektiğini ifade eder.])
-#cevap-acikUclu(38, [Python ile birlikte hazır gelen ve doğrudan çağrılabilen fonksiyonlara yerleşik fonksiyon denir. Örnekler: `print()`, `input()`, `int()`, `float()`, `str()`, `round()`, `type()`.])
-#cevap(39, [3.14], [`round(3.14159, 2)` ifadesi 3.14159 sayısını virgülden sonra 2 basamağa yuvarlar ve 3.14 değerini döndürür.])
-#cevap-acikUclu(40, [Fonksiyonun parantezi içine verilen değerlere argüman denir; `round(3.14159, 2)` çağrısında `3.14159` ve `2` birer argümandır. Fonksiyonun işini bitirince çağrıldığı yere geri ilettiği sonuca dönüş değeri (return) denir; bu örnekte dönüş değeri `3.14`tür.])
-#cevap-acikUclu(41, [`isim` değişkeninin değeri `"Ayşe"` ise `print(isim)` ekrana değişkenin içindeki değeri yani `Ayşe` yazar. `print("isim")` ise tırnak içindeki metni olduğu gibi yani `isim` yazar.])
-#cevap(42, [Bir boşluk], [Virgülle ayrılan argümanlar arasına Python otomatik olarak bir boşluk ekler; bu nedenle `ad = "Ayşe"` için çıktı `Merhaba Ayşe` olur.])
+#cevap(6, [Dosya – program – veri], [Kalıcı olarak kaydedilen verilere dosya denir. Program dosyaları komutları ve işlem adımlarını, veri dosyaları ise işlenen verileri içerir.])
+#cevap-acikUclu(7, [Bilgisayarın temel görevi verileri depolamak, işlemek ve sonuçları çıktı olarak sunmaktır. Temel işlemler giriş, veri işleme, veri saklama ve çıkıştır; programlama bilgisayarın veri üzerinde yaptığı bir işlem değil, yazılım geliştirme etkinliğidir.])
+#cevap-acikUclu(8, [Girdi, kullanıcıdan gelen işlenmemiş ham verilerdir; çıktı ise işlem sonucunda elde edilen anlamlı değerdir. Giriş birimi dış dünyadan gelen verileri elektrik sinyaline çevirir; çıkış birimi işlenmiş sonuçları ekran, yazıcı veya hoparlör gibi aygıtlarla kullanıcıya sunar.])
+#cevap-acikUclu(9, [İşlemci aritmetiksel ve mantıksal işlemleri yapan birimdir. Veri yolu (BUS), birimler arasında veri ve komut taşır. Giriş biriminden gelen veriler işlemciye ulaşmadan önce RAM'e yazılır; işlemci RAM'deki veriyi veri yolu üzerinden alıp işler ve sonucu yeniden belleğe yazar.])
+#cevap(10, [RAM (Ana Bellek) – silinir – sabit diskte], [RAM geçici (uçucu) bellektir; bilgisayar kapanınca içerisindeki veriler silinir. Değişkenler de RAM'de tutulduğu için elektrik kesilince kaybolur. Kalıcı veriler ise sabit diskte saklanır.])
+#cevap(11, [Değişken], [Programın çalışması sırasında verilerin bellekte (RAM) geçici olarak tutulduğu alanlara verilen isimdir.])
+#cevap(12, [`etap_skor_3` – `ogrenci_no` – `dogumTarihi` – `sinif`], [Hatalı adlar sırasıyla: `3etap_skor` rakamla başlıyor; `ogrenci-no` tire içeriyor; `doğumTarihi` Türkçe karakter içeriyor; `class` ise Python'da ayrılmış anahtar kelimedir.])
+#cevap-acikUclu(13, [1) snake_case, 2) camelCase. `kullanici_adi` → snake_case; `toplamFiyat` → camelCase; `ogrenciNotOrtalamasi` → camelCase; `son_odeme_tarihi` → snake_case; `maksimumHizSiniri` → camelCase.])
+#cevap(14, [bool (Boolean)], [`bool` veri türü yalnızca `True` veya `False` değerlerini alır; RAM'de 1 bayt yer kaplar ve karşılaştırma/mantıksal işlemlerin sonucunu temsil eder.])
+#cevap(15, [char], [Tek bir karakteri tutar, bellekte 1 bayt yer kaplar ve tek tırnak içinde yazılır (ör. `'A'`). Bilgisayar karakterleri ASCII tablosundaki sayısal karşılıklarıyla saklar.])
+#cevap-acikUclu(16, [`MUSTAFA` 7 karakterden oluşur; her bir karakter bellekte 1 bayt yer kapladığı için toplam 7 × 1 Byte = 7 Byte yer kaplar. Toplam bellek alanı = karakter sayısı × 1 Byte'tır.])
+#cevap-acikUclu(17, [`int` tam sayıları, `float` ise ondalıklı/kesirli sayıları temsil eder. Bir `int` ile `float` aritmetik işleme girdiğinde sonuç `float` türünde olur. Tüm sayısal verileri `float` olarak saklamak uygun değildir; `float` sayılar bellekte daha fazla yer kaplar ve işlemciyi gereksiz yere daha çok yorar.])
+#cevap(18, [Otomatik (örtük) tür dönüşümü], [Örneğin bir `int` ile bir `float` aynı işleme girdiğinde `int` otomatik olarak `float` türüne yükseltilir.])
+#cevap-acikUclu(19, [Kullanıcıdan veri almak için `input()` fonksiyonu kullanılır. Bu fonksiyon kullanıcı ne girerse girsin veriyi her zaman metin (`str`) türünde döndürür. `'5'` metin (`str`), `5` ise tam sayı (`int`) türündedir; metinlerle doğrudan matematiksel işlem yapılamaz. Bu nedenle sayısal girişlerde `int()` veya `float()` ile dönüşüm yapılmalıdır.])
+#cevap-acikUclu(20, [Metin biçimindeki sayısal bir girdiyi tam sayıya çevirmek için `int()`, ondalıklı sayıya çevirmek için `float()` fonksiyonu kullanılır.])
+#cevap-acikUclu(21, [Önce içteki `input()` fonksiyonu çalışarak kullanıcıdan metin alır; ardından dıştaki `int()` fonksiyonu bu metni tam sayıya dönüştürür ve değer `yas` değişkenine atanır.])
+#cevap(22, [`str()`], [Sayısal veya diğer türdeki bir değeri metin (`str`) türüne çevirir; örneğin `str(25)` işleminin sonucu `"25"` olur.])
+#cevap(23, [Atanabilir], [Python dinamik bir dildir; örneğin `x = 5` satırından sonra `x = "merhaba"` yazılarak aynı değişkene farklı türde değer atanabilir.])
+#cevap(24, [Silinir], [Bir değişkene yeni bir değer atandığında bellekteki eski değer silinir, yerine yeni atanan değer yazılır.])
+#cevap-acikUclu(25, [`=` operatörü bir değişkene değer atamak için kullanılırken, `==` operatörü iki değerin birbirine eşit olup olmadığını denetler (karşılaştırır).])
+#cevap-acikUclu(26, [`/` bölme işlemi yapar ve sonucu her zaman `float` türünde verir; `12 / 4` işleminin sonucu 3.0'dır. `//` tam bölme yaparak bölümün tam sayı kısmını verir; `%` ise bölmeden kalanı verir. Bu durumda `17 // 5` işleminin sonucu 3, `17 % 5` işleminin sonucu 2'dir.])
+#cevap(27, [13], [Önce çarpma işlemi yapılır: 5 \* 2 = 10; ardından toplama yapılır: 3 + 10 = 13 ve sonuç `x` değişkenine atanır.])
+#cevap(28, [Birleştirme – tekrarlama], [Metinlerde `+` operatörü metinleri birleştirir: `"Ali" + " " + "Yılmaz"` sonucu `"Ali Yılmaz"` olur. `*` operatörü ise metni tekrarlar: `"Ha" * 3` sonucu `"HaHaHa"` olur.])
+#cevap-acikUclu(29, [`"elma" == "Elma"` sonucu `False` olur; çünkü metin karşılaştırmaları büyük/küçük harfe duyarlıdır. `"5" == 5` sonucu da `False` olur; çünkü metin ile sayı aynı tür değildir. `3 == 3.0` karşılaştırmasında ise sayısal değerler eşit olduğu için sonuç `True` olur.])
+#cevap-acikUclu(30, [`and` (ve) operatörü iki koşulun da `True` olması durumunda `True` sonucu verir. `or` (veya) operatörü koşullardan en az birinin `True` olması durumunda `True` sonucu verir. `not` (değil) operatörü ise mantıksal değerin tersini alır.])
+#cevap(31, [f-string], [Metnin tırnağının önüne `f` harfi yazılarak metin içindeki süslü parantezlerin içine değişkenler ve ifadeler yerleştirilir; böylece okunaklı biçimlendirilmiş çıktı üretilir.])
+#cevap-acikUclu(32, [Fonksiyonlar aynı kodların tekrar tekrar yazılmasını önler; program daha düzenli ve bakımı kolay olur. DRY (Don't Repeat Yourself) "Kendini Tekrar Etme" anlamına gelir; aynı kodun veya mantığın program içinde defalarca yazılmaması gerektiğini ifade eder.])
+#cevap(33, [3.14], [`round(3.14159, 2)` ifadesi 3.14159 sayısını virgülden sonra 2 basamağa yuvarlar ve 3.14 değerini döndürür.])
+#cevap-acikUclu(34, [`isim` değişkeninin değeri `"Ayşe"` ise `print(isim)` ekrana değişkenin içindeki değeri yani `Ayşe` yazar. `print("isim")` ise tırnak içindeki metni olduğu gibi yani `isim` yazar.])
 
 #pagebreak()
 == Koşul Yapıları
