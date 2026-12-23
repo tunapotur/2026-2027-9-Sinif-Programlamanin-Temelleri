@@ -2054,233 +2054,219 @@ f-string'in avantajları:
 
 === Bilgisayar Nedir?
 
-#soru(1, [Bilgisayarlarda elektrik akımını geçirerek veya keserek $1$ ve $0$ değerlerinin oluşmasını sağlayan temel donanım birimini yazınız.])
+#soru(1, [Bilgisayar, kendisine verilen bilgiler üzerinden ............................................................................................ işlemleri yaparak sonuçları ........................ birimlerine gönderen ........................ bir cihazdır.])
 
-#soru(2, [Bir Byte tam olarak kaç bitten oluşur? Yazınız.])
+#soru(2, [Bilgisayarda temel olarak hangi işlemler gerçekleştirilir?])
 
-#soru(3, [ASCII tablosunun temel amacını kısaca açıklayınız.])
+#soru(3, [*........................:* Dış dünyadan gelen verileri ve kullanıcı komutlarını, bilgisayarın anlayacağı elektrik sinyallerine dönüştürür.])
 
-#soru(4, [Yazdığımız kaynak kodun tamamını baştan sona okuyup bir bütün halinde makine diline çeviren yazılımlara ne ad verilir?])
+#soru(4, [*........................:* Gelen verileri, çalıştırılacak programın komutlarını ve ara sonuçları geçici olarak saklar.])
 
-#soru(5, [Bilgisayarın temel görevini kısaca açıklayınız.])
+#soru(5, [*........................:* Bellekten okuduğu komutları yorumlar; aritmetiksel ve mantıksal işlemleri yaparak yeni sonuçlar üretir.])
 
-#soru(6, [Kullanıcı tarafından girilen işlenmemiş ham verilere ne ad verilir?])
+#soru(6, [*........................:* İşlenmiş sonuçları ekran, yazıcı veya hoparlör gibi araçlarla insanın algılayabileceği biçime çevirir.])
 
-#soru(7, [İşlem sonucunda elde edilen ve kullanıcıya sunulan anlamlı değere ne denir?])
+#soru(7, [........................, birimler arasında veri ve komut taşıyan ortak bir otoyol gibidir. Aynı anda yalnızca sınırlı miktarda veri taşıyabildiği için bilgisayarın hızını belirleyen önemli etkenlerden biridir.])
 
-#soru(8, [Bellek biriminin görevini kısaca açıklayınız.])
+#soru(8, [Verilerin daha sonra tekrar kullanılabilmesi gerekiyorsa sabit diske kaydedilmesi gerekir. Bu şekilde kalıcı olarak kaydedilen verilere ne isim verilir? Temel anlamda kaç tip dosya vardır? İsimlerini yazınız.])
 
-#soru(9, [Aritmetiksel ve mantıksal işlemleri yapan birimi yazınız.])
+#soru(9, [En temel düzeyde gerekli olan karakterler için ........................ tablosundaki karakterlerin sayısal bir karşılığı oluşturuldu.])
 
-#soru(10, [İşlenmiş sonuçları ekran, yazıcı veya hoparlörle kullanıcıya sunan birimi yazınız.])
+#soru(10, [Bilgisayar mimarisinin temelinde 1 karakter (1 Byte) kaç bit uzunluğundadır?])
 
-#soru(11, [Veri yolu (BUS) nedir ve hangi görevi yerine getirir? Kısaca açıklayınız.])
+#soru(11, [*........................:* Programcının yazdığı kodun tamamını önce baştan sona okur, yazım hatalarını kontrol eder ve tüm kodu bir bütün olarak makine diline çevirir. Kodun yazımında (sözdiziminde) bir hata varsa derleme işlemi tamamlanmaz.])
 
-#soru(12, [`5 + 3` işlemi sırasında giriş biriminden gelen veriler, işlemciye ulaşmadan önce nereye yazılır? Yazınız.])
+#soru(12, [*........................:* Kodu satır satır okuyarak anında çalıştırır. Bir satır çevrilip çalıştırıldıktan sonra sıradaki satıra geçilir. Bu yaklaşım tıpkı bir tercümanın, konuşmacının cümlelerini anlık olarak çevirmesine benzer. Python ve Ruby, bu yaklaşımı kullanan dillere örnek gösterilebilir.])
 
-#soru(13, [RAM'in temel özelliğini ve bilgisayar kapanınca içeriğine ne olduğunu kısaca açıklayınız.])
+=== Değişkenler ve Bellek(RAM)
 
-#soru(14, [Bilgisayar kapatıldığında kaybolmaması gereken veriler nerede saklanmalıdır? Kısaca açıklayınız.])
+#soru(13, [........................; programın çalışması sırasında verilerin bilgisayarın geçici belleğinde (RAM) saklandığı alanlara verilen isimdir (etikettir). Bilgisayarlar karmaşık bellek adresleriyle çalışırken programcılar bu adresleri ezberlemek yerine verilerine anlamlı değişken isimleriyle kolayca ulaşır.])
 
-#soru(15, [Bilgisayarda bilginin en küçük temel veri birimine ............... denir.])
+#soru(14, [........................, değerleri geçici olarak RAM’de tutan etiketlerdir. Program çalıştığı sürece bu değerler kullanılabilir ve güncellenebilir.])
 
-#soru(16, [8 bitin yan yana gelmesiyle oluşan veri birimine ............... adı verilir.])
+#soru(15, [
+  #kod-cikti(baslik: [Örnek Python Kodu])[
+    ```Python
+    puan = int(input("Puan Giriniz: "))
+    print("Puanı:", puan)
+    puan = puan + 25
+    print("Güncellenmiş Puan:", puan)
+    ```
+  ][
+    ```
+    Puan Giriniz: 50
+    Puanı: 50
+    Güncellenmiş Puan: ........
+    ```
+  ] \
+  Kod çıktısında ........ ile gösterilen sonucu yazın.
+])
 
-#soru(17, [Harf ve sembolleri sayısal kodlarla temsil etmek için kullanılan standart tablonun adı ...............'dir.])
+#soru(16, [Aşağıdaki hatalı değişken adlarının hatalarını açıklayınız ve düzeltilmiş hâllerini yazınız: \
+`3etap_skor` .................................................................................................................................................... \
+`dogum tarihi` ................................................................................................................................................])
 
-=== Değişkenler ve Bellek (RAM)
+#soru(17, [Python programlama dilinde yalnızca tam sayılar için kullandığımız veri türünün adı nedir?])
 
-#soru(18, [Programlamada değişken kullanmanın temel amacını kısaca açıklayınız.])
+#soru(18, [Python programlama dilinde yalnızca ondalıklı sayılar için kullandığımız veri türünün adı nedir?])
 
-#soru(19, [Değişkenlerin elektrik kesildiğinde veriyi kalıcı olarak koruduğu ifadesi neden yanlıştır? Kısaca açıklayınız.])
+#soru(19, [Doğru veri türüyle yapılan bellek yönetiminin faydası nedir?])
 
-#soru(20, [Temel veri türleri düşünüldüğünde, yalnızca `True` veya `False` değerlerini saklayan ve RAM'de 1 bayt yer kaplayan mantıksal veri türünü yazınız.])
+#soru(20, [
+  #align(center)[
+    #kod-satiri(no: 0, size: 12pt, weight: "semibold")[
+      ```Python
+      puan = int(input("Puan Giriniz: "))
+      ```
+    ]
+  ] \
+  Üstteki kod satırında `input()` fonksiyonu neden `int()` fonksiyonunun içinde tanımlanmıştır?
+])
 
-#soru(21, [İşlemcinin RAM'deki verilere erişimi ve işleme sürecini kısaca açıklayınız.])
+#soru(21, [Python'da 17 \// 5 = ........ ve 17 % 5 = ........ işlemlerinin sonuçlarını yanlarına yazın.])
 
-#soru(22, [Python'da klavyeden veri almak için kullanılan `input()` fonksiyonu, kullanıcı rakam girse dahi veriyi hangi türde döndürür? Yazınız.])
+#soru(22, [
+`
+x = 5
+x = x * 2 + 3`
+   \
+  Üstteki Python kodundaki matematik işleminin sonucunda `x = ........` değerini yazın.
+])
 
-#soru(23, [Aşağıdaki hatalı değişken adlarının hatalarını açıklayınız ve düzeltilmiş hâllerini yazınız: \ 1) `3etap_skor` \ 2) `dogum tarihi`])
-
-#soru(24, [Python'da bir tam sayı (`int`) ile bir ondalıklı sayı (`float`) aritmetik işleme girdiğinde sonuç hangi veri türünde olur? Yazınız.])
-
-#soru(25, [Bilgisayar çalışırken programların ve verilerin geçici olarak tutulduğu ana belleğe ............... adı verilir.])
-
-#soru(26, [Python'da ondalıklı sayıları temsil etmek için kullanılan temel veri türü ...............'tır.])
-
-#soru(27, [Python'da tam sayı değerlerini temsil etmek için kullanılan temel veri türü ...............'dır.])
-
-#soru(28, [Kullanıcıdan metin biçiminde alınan sayısal bir girdiyi tam sayıya çevirmek için ............... fonksiyonu kullanılır.])
-
-#soru(29, [Programlamada değişken nedir? Kısaca açıklayınız.])
-
-#soru(30, [Bir değişkene yeni bir değer atandığında bellekteki (RAM) eski değere ne olur?])
-
-#soru(31, [Python'da `int` ve `float` veri türleri arasındaki temel fark nedir?])
-
-#soru(32, [Tüm sayısal verileri `float` olarak saklamak bellek ve işlemci açısından neden uygun değildir?])
-
-#soru(33, [Python'da `input()` fonksiyonuyla alınan sayısal bir veri neden doğrudan matematiksel işlemlerde kullanılamaz?])
-
-#soru(34, [Metin olarak alınan bir sayıyı matematiksel işleme sokabilmek için hangi fonksiyonlar kullanılır?])
-
-#soru(35, [Python'da *`rakam = '5'`* ile *`sayi = 5`* ifadeleri arasındaki temel fark nedir?])
-
-#soru(36, [Python'da yazılan *`yas = int(input("Yaşınız: "))`* kod satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
-
-=== Operatörler
-
-#soru(37, [Python'da iki değerin birbirine eşit olup olmadığını denetlemek (karşılaştırmak) için hangi operatör kullanılır? Yazınız.])
-
-#soru(38, [Python'da atama operatörü (`=`) ile eşitlik karşılaştırma operatörü (`==`) arasındaki fark nedir?])
+#soru(23, [Python'da *`=`* ile *`==`* operatörleri ne işlem yapar?])
 
 === Fonksiyonların Kullanımı
 
-#soru(39, [Python'da bir değişkenin veri türünü öğrenmek için hangi fonksiyon kullanılır? Yazınız.])
+#soru(24, [Fonksiyonların en temel amacı nedir?])
 
-#soru(40, [Python'da f-string (`f"..."`) kullanımının temel amacını kısaca açıklayınız.])
+#soru(25, [`pi = round(3.14159, 2)` işleminin sonucunu `pi = ........` olarak yazın.])
 
-#soru(41, [Python'da klavyeden kullanıcı girdisi almak için ............... fonksiyonu kullanılır.])
+#soru(26, [........................ fonksiyonu program çalışırken klavyeden veri almamızı sağlar.])
 
-#soru(42, [Python'da hesaplanan sonuçları ekrana çıktı olarak yazdırmak için ............... fonksiyonu kullanılır.])
+#soru(27, [........................ fonksiyonu, parantez içine verilen değerleri ekrana yazar ve ardından bir alt satıra geçer.])
 
-#soru(43, [Programlamada fonksiyon kullanmanın sağladığı en önemli fayda nedir?])
+#soru(28, [Alttaki kodun ekran çıktısını ........ ile belirtilen alana yazın.
+  #kod-cikti()[
+    ```python
+    ad = "Ayşe"
+    yas = 16
+    print(f"Merhaba {ad}, {yas} yaşındasın.")
+    ```
+  ][
+    ```
+    ..........................................
+    ```
+  ]
+])
 
-#soru(44, [Yazılımda *DRY (Don't Repeat Yourself)* ilkesi ne anlama gelir?])
+== Çalışma Soruları Cevapları
 
-=== Çalışma Soruları Cevapları
+=== Bilgisayar Nedir?
 
-#soru(1, [Bilgisayarlarda elektrik akımını geçirerek veya keserek $1$ ve $0$ değerlerinin oluşmasını sağlayan temel donanım birimini yazınız.])
-Cevap: Transistör.
+#soru(1, [Bilgisayar, kendisine verilen bilgiler üzerinden aritmetiksel, mantıksal ve karşılaştırma işlemleri yaparak sonuçları çıktı birimlerine gönderen elektronik bir cihazdır.])
 
-#soru(2, [Bir Byte tam olarak kaç bitten oluşur? Yazınız.])
-Cevap: 8 bit.
+#soru(2, [Bilgisayarda temel olarak giriş, veri işleme, veri saklama ve çıkış işlemleri gerçekleştirilir.])
 
-#soru(3, [ASCII tablosunun temel amacını kısaca açıklayınız.])
-Cevap: Harfleri ve sembolleri sayısal kodlarla eşleştirmek.
+#soru(3, [*Giriş Birimi:* Dış dünyadan gelen verileri ve kullanıcı komutlarını, bilgisayarın anlayacağı elektrik sinyallerine dönüştürür.])
 
-#soru(4, [Yazdığımız kaynak kodun tamamını baştan sona okuyup bir bütün halinde makine diline çeviren yazılımlara ne ad verilir?])
-Cevap: Derleyici (Compiler).
+#soru(4, [*Bellek Birimi:* Gelen verileri, çalıştırılacak programın komutlarını ve ara sonuçları geçici olarak saklar.])
 
-#soru(5, [Bilgisayarın temel görevini kısaca açıklayınız.])
-Cevap: Verileri depolamak, işlemek ve sonuçları çıktı olarak sunmak.
+#soru(5, [*İşlemci (CPU):* Bellekten okuduğu komutları yorumlar; aritmetiksel ve mantıksal işlemleri yaparak yeni sonuçlar üretir.])
 
-#soru(6, [Kullanıcı tarafından girilen işlenmemiş ham verilere ne ad verilir?])
-Cevap: Girdi.
+#soru(6, [*Çıkış Birimi:* İşlenmiş sonuçları ekran, yazıcı veya hoparlör gibi araçlarla insanın algılayabileceği biçime çevirir.])
 
-#soru(7, [İşlem sonucunda elde edilen ve kullanıcıya sunulan anlamlı değere ne denir?])
-Cevap: Çıktı.
+#soru(7, [Veri yolu (BUS), birimler arasında veri ve komut taşıyan ortak bir otoyol gibidir. Aynı anda yalnızca sınırlı miktarda veri taşıyabildiği için bilgisayarın hızını belirleyen önemli etkenlerden biridir.])
 
-#soru(8, [Bellek biriminin görevini kısaca açıklayınız.])
-Cevap: Verileri, komutları ve ara sonuçları geçici olarak saklamak.
+#soru(8, [Kalıcı olarak kaydedilen verilere *dosya* denir. Temel anlamda iki tip dosya vardır: *Program Dosyaları* ve *Veri Dosyaları*.])
 
-#soru(9, [Aritmetiksel ve mantıksal işlemleri yapan birimi yazınız.])
-Cevap: İşlemci (CPU).
+#soru(9, [En temel düzeyde gerekli olan karakterler için *ASCII* tablosundaki karakterlerin sayısal bir karşılığı oluşturuldu.])
 
-#soru(10, [İşlenmiş sonuçları ekran, yazıcı veya hoparlörle kullanıcıya sunan birimi yazınız.])
-Cevap: Çıkış birimi.
+#soru(10, [Bilgisayar mimarisinin temelinde 1 karakter (1 Byte), 8 bit uzunluğundadır.])
 
-#soru(11, [Veri yolu (BUS) nedir ve hangi görevi yerine getirir? Kısaca açıklayınız.])
-Cevap: Birimler arasında veri ve komut taşıyan ortak yol.
+#soru(11, [*Derleyici (Compiler):* Programcının yazdığı kodun tamamını önce baştan sona okur, yazım hatalarını kontrol eder ve tüm kodu bir bütün olarak makine diline çevirir. Kodun yazımında (sözdiziminde) bir hata varsa derleme işlemi tamamlanmaz.])
 
-#soru(12, [`5 + 3` işlemi sırasında giriş biriminden gelen veriler, işlemciye ulaşmadan önce nereye yazılır? Yazınız.])
-Cevap: RAM'e.
+#soru(12, [*Yorumlayıcı (Interpreter):* Kodu satır satır okuyarak anında çalıştırır. Bir satır çevrilip çalıştırıldıktan sonra sıradaki satıra geçilir. Bu yaklaşım tıpkı bir tercümanın, konuşmacının cümlelerini anlık olarak çevirmesine benzer. Python ve Ruby, bu yaklaşımı kullanan dillere örnek gösterilebilir.])
 
-#soru(13, [RAM'in temel özelliğini ve bilgisayar kapanınca içeriğine ne olduğunu kısaca açıklayınız.])
-Cevap: Geçicidir; bilgisayar kapanınca içeriği silinir.
+=== Değişkenler ve Bellek(RAM)
 
-#soru(14, [Bilgisayar kapatıldığında kaybolmaması gereken veriler nerede saklanmalıdır? Kısaca açıklayınız.])
-Cevap: Sabit diskte.
+#soru(13, [*Değişken*; programın çalışması sırasında verilerin bilgisayarın geçici belleğinde (RAM) saklandığı alanlara verilen isimdir (etikettir). Bilgisayarlar karmaşık bellek adresleriyle çalışırken programcılar bu adresleri ezberlemek yerine verilerine anlamlı değişken isimleriyle kolayca ulaşır.])
 
-#soru(15, [Bilgisayarda bilginin en küçük temel veri birimine ............... denir.])
-Cevap: Bit
+#soru(14, [*Değişkenler*, değerleri geçici olarak RAM’de tutan etiketlerdir. Program çalıştığı sürece bu değerler kullanılabilir ve güncellenebilir.])
 
-#soru(16, [8 bitin yan yana gelmesiyle oluşan veri birimine ............... adı verilir.])
-Cevap: Byte (Bayt)
+#soru(15, [
+  #kod-cikti(baslik: [Örnek Python Kodu])[
+    ```Python
+    puan = int(input("Puan Giriniz: "))
+    print("Puanı:", puan)
+    puan = puan + 25
+    print("Güncellenmiş Puan:", puan)
+    ```
+  ][
+    ```
+    Puan Giriniz: 50
+    Puanı: 50
+    Güncellenmiş Puan: 75
+    ```
+  ] \
+  Kod çıktısında ........ ile gösterilen sonucu yazın.
+])
 
-#soru(17, [Harf ve sembolleri sayısal kodlarla temsil etmek için kullanılan standart tablonun adı ...............'dir.])
-Cevap: ASCII
+#soru(16, [Aşağıdaki hatalı değişken adlarının hatalarını açıklayınız ve düzeltilmiş hâllerini yazınız: \
+`3etap_skor` değişken adları rakamla başlayamaz: *etap_skor_3* \
+`dogum tarihi` değişken adında boşluk bulunamaz: *dogum_tarihi*])
 
-#soru(18, [Programlamada değişken kullanmanın temel amacını kısaca açıklayınız.])
-Cevap: Verileri bellekte bir isimle tutmak.
+#soru(17, [Python programlama dilinde yalnızca tam sayılar için *int* veri türü kullanılır.])
 
-#soru(19, [Değişkenlerin elektrik kesildiğinde veriyi kalıcı olarak koruduğu ifadesi neden yanlıştır? Kısaca açıklayınız.])
-Cevap: RAM geçici olduğu için elektrik kesilince veriler silinir.
+#soru(18, [Python programlama dilinde yalnızca ondalıklı sayılar için *float* veri türü kullanılır.])
 
-#soru(20, [Temel veri türleri düşünüldüğünde, yalnızca `True` veya `False` değerlerini saklayan ve RAM'de 1 bayt yer kaplayan mantıksal veri türünü yazınız.])
-Cevap: `bool` (Boolean).
+#soru(19, [Doğru veri türüyle yapılan bellek yönetimi hem RAM’de tasarruf sağlar hem de işlemcinin hızını artırır.])
 
-#soru(21, [İşlemcinin RAM'deki verilere erişimi ve işleme sürecini kısaca açıklayınız.])
-Cevap: Veriyi veri yoluyla alır, işler ve sonucu belleğe yazar.
+#soru(20, [
+  #align(center)[
+    #kod-satiri(no: 0, size: 12pt, weight: "semibold")[
+      ```Python
+      puan = int(input("Puan Giriniz: "))
+      ```
+    ]
+  ] \
+  `input()` fonksiyonu kullanıcının girdiği değeri her zaman `str` (string, metin) türünde döndürür. Sayısal işlem yapılabilmesi için bu metin değerinin `int()` fonksiyonuyla tam sayıya dönüştürülmesi gerekir.
+])
 
-#soru(22, [Python'da klavyeden veri almak için kullanılan `input()` fonksiyonu, kullanıcı rakam girse dahi veriyi hangi türde döndürür? Yazınız.])
-Cevap: `str` (metin).
+#soru(21, [17 \// 5 = *3* ve 17 % 5 = *2*.])
 
-#soru(23, [Aşağıdaki hatalı değişken adlarının hatalarını açıklayınız ve düzeltilmiş hâllerini yazınız: \ 1) `3etap_skor` \ 2) `dogum tarihi`])
-Cevap: 1) `3etap_skor`: rakamla başlıyor → `etap_skor_3`. 2) `dogum tarihi`: boşluk içeriyor → `dogum_tarihi` / `dogumTarihi`.
+#soru(22, [`
+x = 5
+x = x * 2 + 3
+x = 13
+`
+])
 
-#soru(24, [Python'da bir tam sayı (`int`) ile bir ondalıklı sayı (`float`) aritmetik işleme girdiğinde sonuç hangi veri türünde olur? Yazınız.])
-Cevap: `float`.
+#soru(23, [Python'da *`=`* atama operatörüdür, *`==`* karşılaştırma operatörüdür.])
 
-#soru(25, [Bilgisayar çalışırken programların ve verilerin geçici olarak tutulduğu ana belleğe ............... adı verilir.])
-Cevap: RAM (Ana Bellek)
+=== Fonksiyonların Kullanımı
 
-#soru(26, [Python'da ondalıklı sayıları temsil etmek için kullanılan temel veri türü ...............'tır.])
-Cevap: float
+#soru(24, [Fonksiyonların en temel amacı kod tekrarını önlemek ve programı daha düzenli, bakımı kolay hâle getirmektir.])
 
-#soru(27, [Python'da tam sayı değerlerini temsil etmek için kullanılan temel veri türü ...............'dır.])
-Cevap: int
+#soru(25, [`pi = 3.14`])
 
-#soru(28, [Kullanıcıdan metin biçiminde alınan sayısal bir girdiyi tam sayıya çevirmek için ............... fonksiyonu kullanılır.])
-Cevap: `int()`
+#soru(26, [`input()` fonksiyonu program çalışırken klavyeden veri almamızı sağlar.])
 
-#soru(29, [Programlamada değişken nedir? Kısaca açıklayınız.])
-Cevap: Verilerin RAM'de saklandığı alana verilen isim.
+#soru(27, [`print()` fonksiyonu, parantez içine verilen değerleri ekrana yazar ve ardından bir alt satıra geçer.])
 
-#soru(30, [Bir değişkene yeni bir değer atandığında bellekteki (RAM) eski değere ne olur?])
-Cevap: Silinir, yerine yeni değer yazılır.
+#soru(28, [
+  #kod-cikti()[
+    ```python
+    ad = "Ayşe"
+    yas = 16
+    print(f"Merhaba {ad}, {yas} yaşındasın.")
+    ```
+  ][
+    ```
+    Merhaba Ayşe, 16 yaşındasın.
+    ```
+  ]
+])
 
-#soru(31, [Python'da `int` ve `float` veri türleri arasındaki temel fark nedir?])
-Cevap: `int` tam, `float` ondalıklı sayıları temsil eder.
-
-#soru(32, [Tüm sayısal verileri `float` olarak saklamak bellek ve işlemci açısından neden uygun değildir?])
-Cevap: `float` daha fazla bellek kaplar ve işlemciyi yorar.
-
-#soru(33, [Python'da `input()` fonksiyonuyla alınan sayısal bir veri neden doğrudan matematiksel işlemlerde kullanılamaz?])
-Cevap: `input()` her zaman metin (`str`) döndürdüğü için.
-
-#soru(34, [Metin olarak alınan bir sayıyı matematiksel işleme sokabilmek için hangi fonksiyonlar kullanılır?])
-Cevap: `int()` ve `float()`.
-
-#soru(35, [Python'da *`rakam = '5'`* ile *`sayi = 5`* ifadeleri arasındaki temel fark nedir?])
-Cevap: `'5'` metin (`str`), `5` tam sayı (`int`) türündedir.
-
-#soru(36, [Python'da yazılan *`yas = int(input("Yaşınız: "))`* kod satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
-Cevap: Önce `input()` çalışır, sonra `int()` dönüştürür ve `yas`a atanır.
-
-#soru(37, [Python'da iki değerin birbirine eşit olup olmadığını denetlemek (karşılaştırmak) için hangi operatör kullanılır? Yazınız.])
-Cevap: `==` operatörü.
-
-#soru(38, [Python'da atama operatörü (`=`) ile eşitlik karşılaştırma operatörü (`==`) arasındaki fark nedir?])
-Cevap: `=` atama, `==` karşılaştırma yapar.
-
-#soru(39, [Python'da bir değişkenin veri türünü öğrenmek için hangi fonksiyon kullanılır? Yazınız.])
-Cevap: `type()`.
-
-#soru(40, [Python'da f-string (`f"..."`) kullanımının temel amacını kısaca açıklayınız.])
-Cevap: Değişken ve ifadeleri metin içinde `{}` ile biçimlendirmek.
-
-#soru(41, [Python'da klavyeden kullanıcı girdisi almak için ............... fonksiyonu kullanılır.])
-Cevap: `input()`
-
-#soru(42, [Python'da hesaplanan sonuçları ekrana çıktı olarak yazdırmak için ............... fonksiyonu kullanılır.])
-Cevap: `print()`
-
-#soru(43, [Programlamada fonksiyon kullanmanın sağladığı en önemli fayda nedir?])
-Cevap: Kod tekrarını önler; programı düzenli ve bakımı kolay yapar.
-
-#soru(44, [Yazılımda *DRY (Don't Repeat Yourself)* ilkesi ne anlama gelir?])
-Cevap: Kendini tekrar etme; aynı kodun tekrar yazılmaması.
 
 #pagebreak()
 == Koşul Yapıları
