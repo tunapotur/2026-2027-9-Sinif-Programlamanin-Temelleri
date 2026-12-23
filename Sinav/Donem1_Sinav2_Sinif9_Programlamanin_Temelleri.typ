@@ -87,6 +87,34 @@ Verilerin daha sonra tekrar kullanılabilmesi gerekiyorsa sabit diske kaydedilme
 - *Veri Dosyaları:* Programlar çalışırken kullanılan ve işlenen verileri kapsar.
 
 
+=== Donanımın Temeli: Transistör ve İkili Sistem (Binary)
+*Transistör* elektrik akımını geçirerek ya da keserek *$1$* veya *$0$* değerini üreten bilgisayarın en temel donanım birimidir. İşlemci, hafıza gibi bilgisayar donanımlarında milyarlarca transistör bulunur.
+
+#align(center)[
+#v(0.25em)
+*Bir Transistör Elektrik Akını Geçirir veya Keser*
+#v(-0.75em)
+#grid(
+  columns: (auto, auto),
+  gutter: 5pt,
+  align: (top),
+  [
+    #image("/02_Files/Unite_01_Bilgisayar_Nedir/images/transistor-acik.svg",width: 98%)
+    #grid(columns: (auto, auto, auto),gutter: 5pt,align: (top),[- Elektrik Akımı Var (Açık)],[:],[1 (Bit)])
+  ],
+  [
+    #image("/02_Files/Unite_01_Bilgisayar_Nedir/images/transistor-kapali.svg",width: 98%)
+    #grid(columns: (auto, auto, auto),gutter: 5pt,align: (top),[- Elektrik Akımı Yok (Kapalı)],[:],[0 (Bit)])
+  ]
+)
+
+]
+
+*$1$* ve *$0$* durumunu oluşturan en küçük bilgi birimine *Bit (Binary Digit)* denir. Bilgisayar dünyasındaki tüm yazılımlar, videolar, oyunlar ve metinler fiziksel temelde sadece *$1$* ve *$0$*'lardan ibarettir.
+
+Yazılım tarihinin en başında, bilgisayarlara bir iş yaptırmak için işlemcinin tek doğal dili olan Makine Dili (*İkilik Sistem / Binary*) kullanılıyordu. Programcılar, komutları *`1011 0000`* gibi *$0$* ve *$1$* dizileri halinde delikli kartlara veya anahtarlara işliyordu. Ancak bu yöntem insan gözü için son derece yorucuydu ve tek bir rakamın yanlış yazılması tüm programı bozuyordu.
+
+
 === Metin Temsili: 8 Bit = 1 Byte ve ASCII Tablosu
 Bir harfi veya sembolü sayılarla temsil etmek için standart referans tablosu #text(weight: "semibold")[ASCII (American Standard Code for Information Interchange)] geliştirilmiştir. Böylelikle en temel düzeyde gerekli olan karakterlere için *ASCII* tablosundaki karakterin sayısal bir karşılığı oluşturuldu.
 
@@ -150,7 +178,7 @@ Güncellenmiş Puan: 75
 ]
 
 
-#let image_width = 94%
+#let image_width = 92%
 
 #let atama1 = block(
   breakable: false,
@@ -258,7 +286,7 @@ icerik-tablo(
   sutunlar:(auto, auto, auto),
   tablo_baslik:[Türkçe Karakterlerin İngilizce Karşılıkları],
   sutun-baslik-bosluk: (x:6pt, y:7pt),
-  hucre-bosluk: (x:8pt, y:7.5pt),
+  hucre-bosluk: (x:8pt, y:5.5pt),
   sutun_basliklari: ([Türkçe], [Dönüşüm], [İngilizce]),
   [ç / Ç], [#text(weight: "bold",size: 12pt)[$-->$]], [*c / C*],
   [ğ / Ğ], [#text(weight: "bold",size: 12pt)[$-->$]], [*g / G*],
@@ -271,7 +299,7 @@ icerik-tablo(
   sutunlar:(auto, auto, auto),
   tablo_baslik:[Değişken Kullanım Örnekleri],
   sutun-baslik-bosluk: (x:6pt, y:7pt),
-  hucre-bosluk: (x:8pt, y:5.34pt),
+  hucre-bosluk: (x:8pt, y:3.6pt),
   sutun_basliklari: ([Hatalı Kullanım],[Dönüşüm],[Doğru Kullanım]),
   [`doğumTarihi`],  [$-->$], [*`dogumTarihi`*],
   [`ürünFiyatı`],    [$-->$], [*`urunFiyati`*],
@@ -295,7 +323,7 @@ Değişken adları tanımlanırken kelimeler arasında *boşluk bırakılamaz*. 
   tablo_baslik: "Değişken Adlandırma Kuralları (Naming Conventions)",
   sutunlar: (auto, auto, auto),
   sutun_basliklari: ([Yanlış / Zor Okunan Biçim],[snake_case (Python)],[camelCase]),
-  dikey-bosluk: 7pt,
+  dikey-bosluk: 5pt,
     text(fill: rgb("#dc2626"))[`personelsayisi`],
     text(fill: rgb("#2563eb"), weight: "bold")[`personel_sayisi`],
     text(fill: rgb("#16a34a"), weight: "bold")[`personelSayisi`],
@@ -1252,20 +1280,20 @@ print("Güncel puan:", puan) # puan'ın gösterdiği 75 değeri bellekten çağr
     radius: 8pt,
     fill: rgb("#ffffff"),
     clip: true,
-    breakable: false,
+    breakable: true,
   )[
     // 1) Üst Başlık Bandı
     #block(
       width: 100%,
       fill: rgb("#16325c"),
-      inset: (x: 14pt, y: 10pt),
+      inset: (x: 14pt, y: 8pt),
     )[
       #align(center)[
         #text(weight: "bold", size: 11pt, fill: white)[Bölme İşleminin Temel Elemanları (Bölünen, Bölen, Bölüm, Kalan)]
       ]
     ]
 
-    #pad(x: 20pt, top: 18pt, bottom: 8pt)[
+    #pad(x: 20pt, top: 10pt, bottom: 5pt)[
 
       #align(center)[
       #bolme-sekli(17, 5, 3, 2)

@@ -2026,28 +2026,23 @@ f-string'in avantajları:
 
 === Bilgisayar Nedir?
 
-#soru(1, [Bilgisayarlarda elektrik akımını geçirerek veya keserek $1$ ve $0$ değerlerinin oluşmasını sağlayan temel donanım birimi ...............'dir.])
+#soru(1, [Bilgisayarlarda elektrik akımını geçirerek veya keserek $1$ ve $0$ değerlerinin oluşmasını sağlayan temel donanım birimi nedir?])
 
-#soru(2, [Bilgisayarda bilginin en küçük temel veri birimi ...............'dir; 8 bitin bir araya gelmesiyle ............... oluşur ve 1 Byte ............... bittir.])
+#soru(2, [Bilgisayarda bilginin en küçük temel veri birimi nedir? 8 bitin bir araya gelmesiyle ............... oluşur ve 1 Byte ............... bittir.])
 
 #soru(3, [ASCII tablosunun adını ve temel amacını kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(4, [Yazdığımız kaynak kodun tamamını baştan sona okuyup bir bütün halinde makine diline çeviren yazılımlara ............... denir.])
 
 #soru(5, [Yorumlayıcı (interpreter) nedir? Derleyiciden farkını kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(6, [Kalıcı olarak kaydedilen verilere ............... adı verilir. Bilgisayarın yapması istenen komutları içeren dosyalara ............... dosyaları, işlenen verileri içeren dosyalara ise ............... dosyaları denir.])
 
 #soru(7, [Bilgisayarın temel görevini ve gerçekleştirdiği temel işlemleri kısaca açıklayınız. Programlama neden bu temel işlemlerden biri değildir?])
-#cevap-cizgisi(1)
 
 #soru(8, [Girdi ve çıktı kavramlarını açıklayarak giriş birimi ile çıkış biriminin görevlerini kısaca yazınız.])
-#cevap-cizgisi(1)
 
 #soru(9, [İşlemcinin görevini ve veri yolu (BUS) kavramını açıklayınız. Giriş biriminden gelen veriler işlemciye ulaşmadan önce nereye yazılır; işlemci RAM'deki verilere nasıl erişir? Kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 
 === Değişkenler ve Bellek (RAM)
@@ -2055,59 +2050,47 @@ f-string'in avantajları:
 #soru(10, [Bilgisayar çalışırken programların, verilerin ve ara sonuçların geçici olarak tutulduğu ana belleğe ............... denir. Bu bellek uçucu olduğundan bilgisayar kapanınca içindeki veriler ...............; kalıcı veriler ise ............... saklanır.])
 
 #soru(11, [Programlamada değişken nedir? Kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(12, [Aşağıdaki hatalı değişken adlarının düzeltilmiş hâllerini yanlarına yazınız: \ 1) `3etap_skor` → ............... \ 2) `ogrenci-no` → ............... \ 3) `doğumTarihi` → ............... \ 4) `class` → ...............])
 
 #soru(13, [Aşağıda tanımlanan değişken adlandırma standartlarının adını yazınız ve altına verilen 5 değişken adının hangi standarda dahil olduğunu belirtiniz: \ 1) Tüm harfleri küçük olup kelimeleri alt çizgiyle bağlanan standart: ............... \ 2) İlk kelimesi küçük, sonraki kelimelerin ilk harfi büyük olan standart: ............... \ Değişkenler: `kullanici_adi`, `toplamFiyat`, `ogrenciNotOrtalamasi`, `son_odeme_tarihi`, `maksimumHizSiniri`])
-#cevap-cizgisi(1)
 
 #soru(14, [Yalnızca `True` veya `False` değerlerini saklayan, RAM'de 1 bayt yer kaplayan ve karşılaştırma/mantıksal işlemlerin sonucunu temsil eden mantıksal veri türü ...............'dur.])
 
 #soru(15, [Tek bir karakteri (harf, rakam karakteri veya noktalama işareti) tutan ve bellekte 1 bayt yer kaplayan veri türü ...............'dir.])
 
 #soru(16, [`MUSTAFA` metni karakter dizisi olarak bellekte kaç bayt yer kaplar? Nedenini kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(17, [Python'da `int` ve `float` veri türleri arasındaki temel fark nedir?])
-#cevap-cizgisi(1)
 
 #soru(18, [Farklı türler aynı matematiksel işleme girdiğinde, veri kaybını önlemek için küçük türün otomatik olarak daha geniş ve kapsayıcı olan türe yükseltilmesine ............... denir.])
 
 #soru(19, [Python'da `input()` fonksiyonuyla alınan sayısal bir veri neden doğrudan matematiksel işlemlerde kullanılamaz?])
-#cevap-cizgisi(1)
 
 #soru(20, [Metin olarak alınan bir sayıyı matematiksel işleme sokabilmek için hangi fonksiyonlar kullanılır?])
-#cevap-cizgisi(1)
 
 #soru(21, [Python'da yazılan `yas = int(input("Yaşınız: "))` kod satırında işlemlerin içten dışa çalışma sırasını kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(22, [Python'da sayısal bir değeri metin (karakter dizisi) türüne dönüştürmek için ............... fonksiyonu kullanılır.])
 
 #soru(23, [Python'da aynı değişkene programın farklı satırlarında farklı türde değerler ...............; çünkü Python dinamik bir dildir.])
 
 #soru(24, [Bir değişkene yeni bir değer atandığında bellekteki (RAM) eski değere ne olur?])
-#cevap-cizgisi(1)
 
 
 === Operatörler
 
 #soru(25, [Python'da `=` atama operatörü ile `==` eşitlik karşılaştırma operatörü arasındaki farkı kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 #soru(26, [Python'da `/`, `//` ve `%` operatörlerinin görevlerini kısaca açıklayınız; `12 / 4`, `17 // 5` ve `17 % 5` işlemlerinin sonuçlarını yazınız.])
-#cevap-cizgisi(1)
 
 #soru(27, [Python'da `x = 3 + 5 * 2` satırı çalıştırıldığında `x` değişkeninin değeri ............... olur.])
 
 #soru(28, [Python'da metinlerde `+` operatörü ..............., `*` operatörü ise ............... işlemi yapar.])
 
 #soru(29, [Python'da `"elma" == "Elma"` ve `"5" == 5` karşılaştırmalarının sonucunu yazıp nedenini kısaca açıklayınız. `3 == 3.0` karşılaştırması için ne söylenebilir?])
-#cevap-cizgisi(1)
 
 #soru(30, [Python'da `and`, `or` ve `not` mantıksal operatörlerinin görevlerini kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 
 === Fonksiyonların Kullanımı
@@ -2115,7 +2098,6 @@ f-string'in avantajları:
 #soru(31, [Python'da metin içinde değişken değerlerini ve ifadeleri `{}` ile doğrudan biçimlendirmek için ............... kullanılır.])
 
 #soru(32, [Programlamada fonksiyon kullanmanın sağladığı en önemli faydayı açıklayınız. Bu durum DRY (Don't Repeat Yourself) ilkesiyle nasıl ilişkilidir?])
-#cevap-cizgisi(1)
 
 #soru(33, [Python'da `round(3.14159, 2)` çağrısının sonucu ...............'tür.])
 
@@ -2124,7 +2106,6 @@ f-string'in avantajları:
 #soru(35, [Python'da klavyeden kullanıcı girdisi almak için ............... fonksiyonu kullanılır. Üstteki metinde ............... ile bırakılan boşluğu doldurun.])
 
 #soru(36, [Python'da `print(isim)` ile `print("isim")` ifadelerinin çıktılarını karşılaştırarak aralarındaki farkı kısaca açıklayınız.])
-#cevap-cizgisi(1)
 
 === Çalışma Soruları Cevapları
 

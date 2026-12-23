@@ -48,7 +48,7 @@
 #let bolme-sekli(bolunen, bolen, bolum, kalan) = {
   let cikarilan = bolen * bolum
   let cizgi = 1.5pt
-  let ic(l: 0pt, r: 0pt) = (left: l, right: r, top: 5pt, bottom: 5pt)
+  let ic(l: 0pt, r: 0pt) = (left: l, right: r, top: 2pt, bottom: 5pt)
 
   grid(
     columns: (auto, auto, auto, auto),
